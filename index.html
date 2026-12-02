@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Безопасность и спокойствие — умный кампус</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&family=Rajdhani:wght@500;700&display=swap">
+<style>
+* { margin:0; }
+html,body { height:100%; background:#0b1522; overflow:hidden; }
+body { font:32px/1.2 'Noto Sans','Inter',Arial,sans-serif; }
+#stage { position:absolute; left:50%; top:50%; width:1920px; height:1080px; transform-origin:0 0; }
+#stage > section { position:absolute; inset:0; width:1920px; height:1080px; box-sizing:border-box; overflow:hidden; display:none !important; }
+#stage > section.on { display:flex !important; }
+aside { display:none; }
+h1 { font-size:96px; font-weight:600; } h2 { font-size:64px; font-weight:600; } h3 { font-size:44px; font-weight:600; }
+x-icon { display:block; font-size:48px; line-height:56px; }
+x-shape { display:block; }
+#stage > section { isolation:isolate; } .cover-bg,.cover-shade,.bgx { z-index:-1; }
+table { border-collapse:collapse; } th,td { text-align:left; vertical-align:top; border-bottom:1px solid #1F4470; }
+x-shape[kind="arrow-right"] { clip-path:polygon(0 30%,60% 30%,60% 0,100% 50%,60% 100%,60% 70%,0 70%); }
+#bar { position:fixed; left:20px; bottom:10px; opacity:.5; color:#8FA6C0; font:14px sans-serif; user-select:none; }
+#notes { position:fixed; left:0; right:0; bottom:0; max-height:30%; overflow:auto; background:rgba(10,20,35,.95); color:#E3ECF6; font:18px/1.6 'Noto Sans',Arial,sans-serif; padding:16px 28px; display:none; }
+@media print {
+  html,body { overflow:visible; background:#fff; height:auto; }
+  #stage { position:static; transform:none !important; width:auto; height:auto; }
+  #stage > section { position:relative; display:flex !important; page-break-after:always; }
+  #bar,#notes { display:none !important; }
+  @page { size:1920px 1080px; margin:0; }
+}
+:root{
+  --navy:#0B2A55;
+  --ink:#EAF2FF;
+  --soft:#9FB3CC;
+  --paper:#050B18;
+  --card:#0D1F3A;
+  --line:#1F4470;
+  --blue:#3DA8FF;
+  --teal:#2DD4C8;
+  --blue-soft:#0F2B4F;
+  --teal-soft:#0B3238;
+  --lv-blue:#4C9BFF;
+  --lv-yellow:#FFC83D;
+  --lv-orange:#FF8A3D;
+  --lv-red:#FF5C5C;
+}
+body{font-family:'Noto Sans', Arial, sans-serif;color:var(--ink);}
+section{padding:128px;background:linear-gradient(135deg,#050B18,#0A1E3A);color:var(--ink);display:flex;flex-direction:column;counter-increment:page;}
+section.dark{background:linear-gradient(135deg,#061226,#0B2A55);color:var(--ink);}
+
+.bgx{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;}
+section::before{content:"";position:absolute;left:128px;bottom:104px;width:1664px;height:2px;background:linear-gradient(90deg,#3DA8FF,#1A3A6300);}
+section::after{content:"Безопасность и спокойствие · Умный кампус на базе ИИ    " counter(page);position:absolute;right:128px;bottom:56px;width:700px;text-align:right;font-size:24px;letter-spacing:2px;color:#6F8BB0;white-space:nowrap;}
+section.nofoot::before{content:none;}
+section.nofoot::after{content:none;}
+
+.eyebrow{font-size:24px;font-weight:700;color:var(--blue);letter-spacing:6px;margin:0 0 16px 0;padding:0 0 0 18px;border-left:6px solid #3DA8FF;line-height:1.2;}
+.dark .eyebrow{color:var(--blue);}
+h2{font-size:64px;font-weight:700;line-height:1.2;letter-spacing:1px;margin:0 0 44px 0;color:#FFFFFF;}
+.push{margin-top:auto;}
+.dark h2{color:#FFFFFF;}
+.lead{font-size:30px;line-height:1.6;color:var(--soft);margin:0;}
+.dark .lead{color:var(--soft);}
+
+.row{display:flex;gap:28px;}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;}
+.grid4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:28px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+.card{background:linear-gradient(180deg,#10274A,#0A1A33);border:2px solid #1B3D69;border-radius:18px;padding:40px;display:flex;flex-direction:column;box-shadow:0 12px 32px #02060EAA;}
+.card .push{margin-top:auto;}
+.card h3{font-size:40px;font-weight:700;line-height:1.3;margin:0 0 14px 0;color:#FFFFFF;}
+.card .txt{font-size:26px;line-height:1.6;color:var(--soft);margin:0;}
+.card .tag{font-size:24px;font-weight:700;color:var(--blue);margin:0 0 10px 0;}
+.card x-icon{width:56px;height:56px;color:var(--blue);margin-bottom:20px;}
+.card.hl{background:linear-gradient(135deg,#0F4F99,#0B6F88);border-color:#58B6FF;box-shadow:0 0 40px #3DA8FF44;}
+.card.hl h3{color:#FFFFFF;}
+.card.hl .txt{color:#D6E6FA;}
+.card.hl .tag{color:#A8E4FF;}
+.card.hl x-icon{color:#A8E4FF;}
+.card.teal{border-color:#17605F;}
+.card.teal x-icon{color:var(--teal);}
+.card.teal .tag{color:var(--teal);}
+
+.band{margin-top:32px;background:#0C2242;border-left:6px solid #3DA8FF;border-radius:12px;padding:22px 36px;font-size:28px;line-height:1.5;color:var(--ink);box-shadow:0 12px 32px #02060EAA;}
+.band.teal{background:var(--teal-soft);border-left:6px solid #2DD4C8;}
+.dark .band{background:var(--blue-soft);color:var(--ink);}
+
+.flow{display:flex;align-items:stretch;gap:20px;}
+.step{flex:1;background:linear-gradient(180deg,#10274A,#0A1A33);border:2px solid #1B3D69;border-radius:18px;padding:36px 32px;display:flex;flex-direction:column;box-shadow:0 12px 32px #02060EAA;}
+.step .n{font-family:'Rajdhani','Noto Sans',Arial,sans-serif;font-size:28px;font-weight:700;color:var(--teal);letter-spacing:2px;margin:0 0 8px 0;}
+.step h3{font-size:40px;font-weight:700;color:#FFFFFF;margin:0 0 12px 0;}
+.step .txt{font-size:26px;line-height:1.55;color:var(--soft);margin:0;}
+.arrow{display:flex;align-items:center;}
+.arrow x-shape{width:44px;height:28px;background:#3DA8FF;}
+
+.lvl{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:0;display:flex;flex-direction:column;overflow:hidden;}
+.lvl .bar{height:16px;}
+.lvl .in{padding:32px 32px 36px 32px;display:flex;flex-direction:column;}
+.lvl h3{font-size:40px;font-weight:700;margin:0 0 20px 0;}
+.lvl .k{font-size:24px;font-weight:700;color:var(--soft);margin:0 0 4px 0;}
+.lvl .v{font-size:26px;line-height:1.5;color:var(--ink);margin:0 0 18px 0;}
+.lvl.b .bar{background:var(--lv-blue);} .lvl.b h3{color:var(--lv-blue);}
+.lvl.y .bar{background:var(--lv-yellow);} .lvl.y h3{color:var(--lv-yellow);}
+.lvl.o .bar{background:var(--lv-orange);} .lvl.o h3{color:var(--lv-orange);}
+.lvl.r .bar{background:var(--lv-red);} .lvl.r h3{color:var(--lv-red);}
+
+.big{font-family:'Rajdhani','Noto Sans',Arial,sans-serif;font-size:104px;font-weight:700;line-height:1.1;color:var(--blue);text-shadow:0 0 32px #3DA8FF88;margin:0 0 12px 0;}
+.dark .big{color:var(--blue);}
+
+.cover-bg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;}
+.cover-shade{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg,#050B18 0%,#050B18F0 40%,#050B1840 100%);}
+.cover-title{font-size:120px;font-weight:900;line-height:1.15;margin:0 0 24px 0;color:#FFFFFF;text-shadow:0 0 48px #3DA8FF99;}
+.cover-sub{font-size:40px;line-height:1.5;color:#CFE0F5;margin:0 0 64px 0;}
+.pills{display:flex;gap:20px;}
+.pill{font-size:28px;font-weight:500;color:#FFFFFF;background:#0E3A6B;border:2px solid #3DA8FF;border-radius:40px;padding:12px 32px;margin:0;}
+.meta{position:absolute;left:128px;bottom:96px;width:1664px;font-size:24px;color:#9FB3CC;margin:0;}
+
+.list{font-size:32px;line-height:1.6;margin:0;padding-left:44px;color:var(--ink);}
+.list li{margin:0 0 18px 0;}
+
+.nd{position:absolute;box-sizing:border-box;width:420px;height:140px;padding:18px 22px;background:var(--card);border:2px solid var(--line);border-radius:14px;display:flex;flex-direction:column;}
+.nd .nt{font-size:28px;font-weight:700;line-height:1.2;color:#FFFFFF;margin:0 0 4px 0;}
+.nd .nx{font-size:24px;line-height:1.3;color:var(--soft);margin:0;}
+.nd.emo{border:2px dashed var(--teal);background:var(--teal-soft);}
+.nd.core{background:linear-gradient(135deg,#0E4C92,#0A6E86);border-color:#3DA8FF;box-shadow:0 0 56px #3DA8FF66;padding:32px 32px;justify-content:center;}
+.nd.core .nt{font-size:36px;color:#FFFFFF;margin:0 0 24px 0;}
+.nd.core .nx{color:#D6E6FA;font-size:26px;margin:0 0 16px 0;}
+.nd.mid{border:2px solid var(--teal);background:var(--teal-soft);}
+.nd.out{background:var(--blue-soft);border-color:#2A6FB8;}
+.ln{color:#3DA8FF;border-width:3px;}
+.ln.tl{color:var(--teal);}
+.el{position:absolute;width:134px;height:32px;font-size:24px;line-height:32px;font-weight:700;color:#7FC4FF;margin:0;}
+.el.tlt{color:var(--teal);}
+
+.cases{width:100%;font-size:28px;color:var(--ink);}
+.cases tr.hd{background:#12305A;}
+.cases td,.cases th{padding:22px 18px;}
+.flow.tall{flex:1;}
+.flow.tall .step{justify-content:center;padding:36px 30px;}
+.flow.tall .step .n{font-size:56px;line-height:1.1;margin:0 0 18px 0;}
+
+.bom{width:100%;font-size:24px;color:var(--ink);}
+.bom tr.hd{background:#12305A;}
+.bom td,.bom th{padding:11px 16px;}
+
+.card.pc{padding:36px;}
+.card.pc h3{font-size:36px;margin:0 0 22px 0;padding:0 0 18px 0;border-bottom:2px solid #1F4470;}
+.card.pc.hl h3{border-bottom:2px solid #58B6FF;}
+.pl{font-size:26px;line-height:1.5;color:#B9CCE4;margin:0;padding-left:30px;}
+.pl li{margin:0 0 18px 0;}
+.pl.tight{font-size:24px;line-height:1.45;}
+.pl.tight li{margin:0 0 10px 0;}
+.card .tag.push{margin-top:auto;}
+
+.pcard{background:linear-gradient(180deg,#10274A,#0A1A33);border:2px solid #1B3D69;border-radius:18px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 12px 32px #02060EAA;}
+.pcard .ph{flex:1;min-height:160px;background:linear-gradient(180deg,#F4F7FB,#DCE5F0);display:flex;align-items:center;justify-content:center;}
+.pcard .pimg{width:280px;height:150px;object-fit:contain;}
+.pcard .pin{padding:20px 26px 24px 26px;display:flex;flex-direction:column;}
+.ps{font-size:24px;line-height:1.4;color:#CFE0F5;margin:12px 0 0 0;padding:12px 0 0 26px;border-top:2px solid #1F4470;}
+.pcard .pn{font-size:30px;font-weight:700;line-height:1.25;color:#FFFFFF;margin:0 0 6px 0;}
+.pcard .pm{font-size:24px;font-weight:700;line-height:1.35;color:var(--blue);margin:0 0 10px 0;}
+.pcard .pu{font-size:24px;line-height:1.4;color:var(--soft);margin:0;}
+
+.zt{background:var(--card);border:2px solid var(--line);border-radius:18px;display:flex;flex-direction:column;overflow:hidden;}
+.zt .zimg{width:538px;height:180px;object-fit:cover;}
+.zt .zin{padding:18px 24px 20px 24px;display:flex;flex-direction:column;}
+.zt .zn{font-size:32px;font-weight:700;line-height:1.3;color:#FFFFFF;margin:0 0 4px 0;}
+.zt .zx{font-size:24px;line-height:1.45;color:var(--soft);margin:0;}
+.zt.hot{border-color:#FF5C5C;box-shadow:0 0 40px #FF5C5C55;}
+.zt.hot .zn{color:#FF8A8A;}
+.wide-shot{width:1664px;height:300px;object-fit:cover;border-radius:18px;border:2px solid #2A6FB8;margin:0 0 28px 0;}
+.side-shot{width:560px;height:300px;object-fit:cover;border-radius:14px;margin:0 0 24px 0;}
+
+.hud{background:#07162B;border:2px solid #2A6FB8;border-radius:20px;box-shadow:0 0 48px #3DA8FF44;padding:28px 32px;display:flex;flex-direction:row;gap:28px;align-items:center;}
+.hud .bars{flex:1;display:flex;flex-direction:column;}
+.hud .hl1{font-size:24px;font-weight:700;color:var(--teal);letter-spacing:2px;margin:0 0 16px 0;}
+.erow{display:flex;flex-direction:row;align-items:center;gap:14px;margin:0 0 14px 0;}
+.erow .en{font-size:24px;color:var(--ink);width:60px;margin:0;}
+.erow .et{flex:1;height:16px;background:#12305A;border-radius:8px;display:flex;}
+.erow .ef{height:16px;border-radius:8px;background:linear-gradient(90deg,#3DA8FF,#2DD4C8);}
+.erow .ev{font-family:'Rajdhani','Noto Sans',Arial,sans-serif;font-size:26px;font-weight:700;color:#FFFFFF;width:64px;margin:0;}
+.hud .hnote{font-size:24px;color:var(--soft);margin:8px 0 0 0;}
+
+.kpi{background:linear-gradient(180deg,#0B2040,#07162B);border:2px solid #2A6FB8;border-radius:18px;padding:24px 28px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 12px 32px #02060EAA;}
+.kpi .kv{font-family:'Rajdhani','Noto Sans',Arial,sans-serif;font-size:76px;font-weight:700;line-height:1.05;color:var(--blue);text-shadow:0 0 28px #3DA8FF88;margin:0;}
+.kpi .kk{font-size:24px;color:var(--soft);margin:0;}
+.panel{background:#07162B;border:2px solid #1F4470;border-radius:18px;padding:24px 28px;display:flex;flex-direction:column;}
+.panel .pt{font-size:26px;font-weight:700;color:#FFFFFF;margin:0 0 18px 0;}
+.chart{display:flex;flex-direction:row;align-items:flex-end;gap:18px;height:210px;}
+.chart .cb{flex:1;border-radius:8px 8px 0 0;background:linear-gradient(180deg,#3DA8FF,#14508F);}
+.chart .cb.peak{background:linear-gradient(180deg,#FF8A3D,#A34710);}
+.cx{display:flex;flex-direction:row;gap:18px;margin:8px 0 0 0;}
+.cx .cl{flex:1;font-size:24px;color:var(--soft);text-align:center;margin:0;}
+.arow{display:flex;flex-direction:row;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:2px solid #12305A;}
+.arow .at{font-size:24px;color:var(--ink);margin:0;}
+.arow .ap{font-size:24px;font-weight:700;border-radius:20px;padding:2px 18px;margin:0;}
+.ap.r{background:#5A1A1A;color:#FF8A8A;}
+.ap.o{background:#5A3010;color:#FFB27A;}
+.ap.y{background:#4D3D06;color:#FFD666;}
+.ap.b{background:#12305A;color:#8CC3FF;}
+
+.kpi.sm{padding:14px 24px;flex-direction:row;align-items:center;gap:18px;}
+.kpi.sm .kv{font-size:60px;}
+.panel.sm{padding:18px 24px;}
+.panel.sm .pt{margin:0 0 10px 0;}
+.panel.sm .chart{height:120px;}
+.panel.sm .arow{padding:7px 0;}
+.lc{background:var(--card);border:2px solid var(--line);border-radius:16px;display:flex;flex-direction:column;overflow:hidden;}
+.lc .lb{height:10px;}
+.lc .li{padding:14px 22px 16px 22px;display:flex;flex-direction:column;}
+.lc .ln1{font-size:30px;font-weight:700;line-height:1.3;margin:0 0 4px 0;}
+.lc .ln2{font-size:24px;line-height:1.4;color:var(--ink);margin:0;}
+.lc .ln3{font-size:24px;line-height:1.4;color:var(--soft);margin:0;}
+.lc.b .lb{background:var(--lv-blue);} .lc.b .ln1{color:var(--lv-blue);}
+.lc.y .lb{background:var(--lv-yellow);} .lc.y .ln1{color:var(--lv-yellow);}
+.lc.o .lb{background:var(--lv-orange);} .lc.o .ln1{color:var(--lv-orange);}
+.lc.r .lb{background:var(--lv-red);} .lc.r .ln1{color:var(--lv-red);}
+
+.sheet{background:#F4F7FB;border-radius:16px;box-shadow:0 0 56px #3DA8FF55;padding:36px 40px;display:grid;grid-template-columns:430px 1fr 500px;gap:40px;}
+.sheet .sc{display:flex;flex-direction:column;}
+.sheet .st{font-size:44px;font-weight:900;line-height:1.2;color:#0B2A55;margin:0 0 8px 0;}
+.sheet .ss{font-size:24px;line-height:1.45;color:#4A5B73;margin:0 0 22px 0;}
+.sheet .sh{font-size:28px;font-weight:700;color:#0B2A55;border-bottom:3px solid #1E6FD9;padding:0 0 8px 0;margin:0 0 14px 0;}
+.sheet .sp{font-size:24px;line-height:1.5;color:#1D2B3F;margin:0 0 10px 0;}
+.sheet .sk{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.sheet .skt{background:#FFFFFF;border:2px solid #D5DFEC;border-radius:12px;padding:14px 18px;display:flex;flex-direction:column;}
+.sheet .skv{font-family:'Rajdhani','Noto Sans',Arial,sans-serif;font-size:56px;font-weight:700;line-height:1.1;color:#1E6FD9;margin:0;}
+.sheet .skl{font-size:24px;color:#4A5B73;margin:0;}
+.sheet .sr{display:flex;flex-direction:row;justify-content:space-between;align-items:flex-start;gap:16px;border-bottom:2px solid #DCE4EF;padding:0 0 10px 0;margin:0 0 10px 0;}
+.sheet .srt{font-size:24px;line-height:1.45;color:#1D2B3F;margin:0;flex:1;}
+.sheet .sg{font-size:24px;font-weight:700;border-radius:18px;padding:2px 16px;margin:0;white-space:nowrap;}
+.sg.ok{background:#DDF3E6;color:#14683A;}
+.sg.go{background:#FFE9CC;color:#8A4B00;}
+.demo-shot{width:1664px;height:600px;object-fit:cover;border-radius:16px;border:2px solid #3DA8FF;box-shadow:0 0 56px #3DA8FF55;}
+.sheet-note{font-size:24px;color:var(--soft);margin:18px 0 0 0;}
+
+@keyframes rise{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+.rise{animation:rise 500ms ease-out both;animation-delay:calc(var(--i,0) * 110ms);}
+
+/* RU overrides: Cyrillic is wider than CJK */
+section::after{width:1000px;font-size:22px;letter-spacing:0;}
+.eyebrow{letter-spacing:1px;}
+h2{font-size:56px;letter-spacing:0;}
+.cover-title{font-size:92px;}
+.erow .en{width:200px;font-size:22px;}
+.step h3{font-size:34px;}
+.flow.tall .step h3{font-size:30px;}
+.el{font-size:18px;width:140px;white-space:nowrap;}
+.nd .nt{font-size:24px;}
+.nd .nx{font-size:21px;}
+.nd.core .nt{font-size:34px;}
+.nd.core .nx{font-size:24px;}
+.cases{font-size:22px;}
+.cases td,.cases th{padding:16px 14px;}
+.bom{font-size:21px;}
+.bom td,.bom th{padding:8px 14px;}
+.lc .ln1{font-size:26px;}
+.lc .ln2,.lc .ln3{font-size:22px;}
+.pcard .pn{font-size:28px;}
+.pcard .pm,.pcard .pu{font-size:22px;}
+.ps{font-size:22px;}
+.card.pc h3{font-size:32px;}
+.pl{font-size:24px;}
+.pl.tight{font-size:22px;}
+.card .txt{font-size:24px;}
+.step .txt{font-size:24px;}
+.kpi .kk{font-size:22px;}
+.hud .hl1{letter-spacing:0;}
+.step .n{letter-spacing:1px;}
+.band{font-size:24px;padding:20px 32px;}
+.zt .zimg{height:164px;}
+.zt .zx{font-size:22px;}
+.pcard .ph{min-height:140px;}
+.bom td,.bom th{padding:6px 14px;}
+#mind-camera .pl{font-size:22px;}
+#mind-camera .pl li{margin:0 0 12px 0;}
+#products .card.pc h3{font-size:28px;}
+.zt .zin{padding:14px 22px 16px 22px;}
+.pcard .ph{min-height:120px;}
+.pcard .pin{padding:16px 22px 18px 22px;}
+.ps{font-size:21px;line-height:1.35;}
+#mind-camera .pl li{margin:0 0 8px 0;}
+#roadmap .card h3{font-size:30px;}
+#roadmap .card .txt{font-size:22px;}
+#outcomes .grid4 .lead{font-size:26px;}
+#mind-camera .card.pc{padding:28px 32px;}
+#zone-center .pcard .ph{min-height:100px;}
+.nw{white-space:nowrap;}
+.bom td:last-child,.bom th:last-child{white-space:nowrap;}
+#cost-tiers .tag{font-size:22px;}
+#zone-center .pcard .pn{font-size:26px;}
+
+</style>
+</head>
+<body>
+<div id="stage">
+<section id="cover" class="dark nofoot" style="justify-content:center">
+<img class="cover-bg" src="img/bg-campus.jpg" alt="">
+<div class="cover-shade"></div>
+<p class="eyebrow">Управлению образования Жамбылской области, Республика Казахстан</p>
+<h1 class="cover-title">Безопасность и спокойствие<br>Умный кампус на базе ИИ</h1>
+<p class="cover-sub">Единая платформа для физической и психологической безопасности учащихся</p>
+<div class="pills">
+<p class="pill">① Базовая безопасность</p>
+<p class="pill">② Психологическая безопасность</p>
+<p class="pill">③ Единое управление</p>
+</div>
+<p class="meta">Декабрь 2026 г. | Презентация проекта | Основное оборудование: Dahua</p>
+<aside>Суть нашего предложения Управлению образования Жамбылской области — одна платформа решает две группы задач безопасности. Первая — физическая безопасность: проходная, общественные зоны, столовая, спортплощадка, коридоры и крыша. Вторая — психологическая безопасность учащихся: с помощью распознавания эмоций и данных из разных источников мы как можно раньше выявляем тех, кому нужна помощь. Третий модуль — единое управление, которое объединяет первые два. Решение касается только людей; управление транспортом не рассматривается.</aside>
+</section>
+
+<section id="problems">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Зачем это нужно</p>
+<h2>Безопасность — не только защита от посторонних</h2>
+<div class="grid3" style="flex:1">
+<div class="card rise" style="--i:0"><x-icon>🔒</x-icon><p class="tag push">Внешние риски</p><h3>Проникновение извне</h3><p class="txt">Проход следом за другими, перелаз через ограждение, использование чужих данных, пронос холодного оружия</p></div>
+<div class="card rise" style="--i:1"><x-icon>⚠️</x-icon><p class="tag push">Внутренние инциденты</p><h3>Происшествия внутри</h3><p class="txt">Буллинг и драки, падения при беготне, давка на лестницах, самовольный выход на крышу</p></div>
+<div class="card hl rise" style="--i:2"><x-icon>💬</x-icon><p class="tag push">Психологические риски</p><h3>Труднее всего заметить</h3><p class="txt">Затяжная подавленность, изоляция, склонность к самоповреждению — часто обнаруживаются слишком поздно</p></div>
+</div>
+<p class="band">Обычное видеонаблюдение лишь ведёт запись, которую просматривают после инцидента, и не предотвращает его. Главное преимущество решения — профилактика и своевременное вмешательство.</p>
+<aside>Три вида рисков: первые два относятся к физической безопасности, третий — к психологической. Сегодня в большинстве учебных заведений видеонаблюдение позволяет лишь просматривать записи после случившегося, а нужно выявлять угрозы заранее и вмешиваться сразу. Особенно это касается психологических рисков: вручную их своевременно обнаружить очень трудно.</aside>
+</section>
+
+<section id="approach">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Общая концепция</p>
+<h2>Одна платформа — три модуля</h2>
+<div class="grid3" style="flex:1">
+<div class="card rise" style="--i:0"><p class="big">01</p><h3 class="push">Базовая безопасность</h3><p class="txt">Шесть зон — проходная, общественные зоны, столовая, спортплощадка, коридоры, крыша: ИИ сам выявляет угрозы, оповещение за секунды</p></div>
+<div class="card teal rise" style="--i:1"><p class="big" style="color:var(--teal)">02</p><h3 class="push">Психологическая безопасность</h3><p class="txt">Распознавание эмоций + данные из разных источников: динамика состояния учащихся, уровни оповещения, контроль до результата</p></div>
+<div class="card rise" style="--i:2"><p class="big">03</p><h3 class="push">Единое управление</h3><p class="txt">Одна платформа и один экран: совместная работа служб безопасности, психолога и учебной части; отчёты — директору, вся область — Управлению образования</p></div>
+</div>
+<p class="band rise" style="--i:3"><b>Основа:</b> платформа Dahua DSS Pro + ИИ-модуль + платформа психологических данных + выделенная сеть безопасности</p>
+<aside>Архитектура — «одна сеть, одна платформа, несколько приложений». В основе — выделенная сеть безопасности и единая платформа, на которой работают три модуля. Первые два решают две группы задач безопасности, третий доставляет оповещения нужным людям.</aside>
+</section>
+
+<section id="safety-zones">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Модуль 1 · Базовая безопасность</p>
+<h2>Шесть ключевых зон под контролем ИИ</h2>
+<div class="grid3" style="gap:24px">
+<div class="zt rise" style="--i:0"><img class="zimg" src="img/bg-gate.jpg" alt="Ворота кампуса, вид сверху"><div class="zin"><p class="zn">Проходная / ворота</p><p class="zx">Идентификация по лицу, оповещение о посторонних и лицах из чёрного списка</p></div></div>
+<div class="zt rise" style="--i:1"><img class="zimg" src="img/sc-night.jpg" alt="Ночная камера распознаёт человека, перелезающего через ограждение"><div class="zin"><p class="zn">Общие зоны / периметр</p><p class="zx">Автовыявление перелаза, отпугивание светом и звуком</p></div></div>
+<div class="zt rise" style="--i:2"><img class="zimg" src="img/sc-kitchen.jpg" alt="Кухня школьной столовой"><div class="zin"><p class="zn">Столовая</p><p class="zx">Фиксация нарушений на кухне, сигнал о скоплении в час пик</p></div></div>
+<div class="zt rise" style="--i:3"><img class="zimg" src="img/sc-play.jpg" alt="Учащиеся на спортплощадке"><div class="zin"><p class="zn">Спортплощадка</p><p class="zx">Автовыявление драк, погонь и падений</p></div></div>
+<div class="zt rise" style="--i:4"><img class="zimg" src="img/sc-stairs.jpg" alt="Камера выделяет каждого учащегося на лестнице"><div class="zin"><p class="zn">Коридоры / лестницы</p><p class="zx">Давка, беготня и драки — в реальном времени</p></div></div>
+<div class="zt hot rise" style="--i:5"><img class="zimg" src="img/sc-ar.jpg" alt="Панорама кампуса с крыши"><div class="zin"><p class="zn">Крыша · высший приоритет</p><p class="zx">Выход, лазание, задержка — оповещение за 10 секунд</p></div></div>
+</div>
+<aside>У каждой из шести зон свои задачи, и все они касаются только людей. Проходная отвечает на вопрос «кто вошёл»; периметр — «кто-то перелезает через ограждение»; в столовой — соблюдение правил персоналом кухни и скопления во время обеда; на спортплощадке — травмы и драки; в коридорах — давка и скрытые места буллинга. Крыша имеет высший приоритет, так как напрямую связана с психологическими рисками: тревога на крыше одновременно запускает красный уровень в модуле психологической безопасности. Изображения взяты из реальных проектов Dahua.</aside>
+</section>
+
+<section id="safety-flow">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Модуль 1 · Базовая безопасность</p>
+<h2>Опасные события: ответственные узнают за 30 секунд</h2>
+<div class="flow">
+<div class="step rise" style="--i:0"><p class="n">ШАГ 01</p><h3>Обнаружение</h3><p class="txt" style="transform:translate(11px, 4px)">Камеры, терминалы распознавания лиц, колонны экстренного вызова — 24/7</p></div>
+<div class="arrow"><x-shape kind="arrow-right"></x-shape></div>
+<div class="step rise" style="--i:1"><p class="n">ШАГ 02</p><h3>Распознавание</h3><p class="txt">ИИ определяет драки, падения, проникновение, задержку</p></div>
+<div class="arrow"><x-shape kind="arrow-right"></x-shape></div>
+<div class="step rise" style="--i:2"><p class="n">ШАГ 03</p><h3>Оповещение</h3><p class="txt">Ответственные за безопасность и учебную работу получают сигнал сразу</p></div>
+<div class="arrow"><x-shape kind="arrow-right"></x-shape></div>
+<div class="step rise" style="--i:3"><p class="n">ШАГ 04</p><h3>Реагирование</h3><p class="txt">Ближайший сотрудник на месте, видео на экране, доказательства сохраняются</p></div>
+</div>
+<div class="row rise" style="--i:4;margin-top:36px;align-items:stretch">
+<img src="img/sc-chase.jpg" alt="Камера распознаёт учащихся, бегущих по коридору" style="width:560px;height:250px;object-fit:cover;border-radius:16px;border:2px solid #2A6FB8">
+<p class="band teal" style="margin-top:0;flex:1;align-self:center"><b>Пример:</b> учащийся один выходит на крышу → камера включает свет и звук → за 10 с оповещены ответственные за безопасность и учебную работу, психолог → в психологическом модуле — красный уровень</p>
+</div>
+<aside>Главное отличие от обычного видеонаблюдения — переход от «разбора после события» к «управлению во время события». Устройство обнаруживает, ИИ оценивает, сигнал доходит до людей, сотрудники реагируют на месте — целевое время всего цикла не более 30 секунд. Для событий высшего приоритета, таких как крыша, цель — 10 секунд. Слева внизу — реальный кадр камеры поведенческой аналитики Dahua, распознающей беготню в коридоре.</aside>
+</section>
+
+<section id="mind-data">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow" style="color:var(--teal)">Модуль 2 · Психологическая безопасность</p>
+<h2>Распознавание эмоций + данные из разных источников</h2>
+<div style="display:grid;grid-template-columns:1.1fr 1fr;gap:28px">
+<div class="hud rise" style="--i:0">
+<svg aria-label="Схема распознавания эмоций: камера выделяет лицо и отмечает ключевые точки" width="280" height="340" viewBox="0 0 280 340">
+<path d="M10 50 V10 H50 M230 10 H270 V50 M270 290 V330 H230 M50 330 H10 V290" fill="none" stroke="#2DD4C8" stroke-width="4"/>
+<ellipse cx="140" cy="165" rx="88" ry="118" fill="none" stroke="#3DA8FF" stroke-width="3"/>
+<ellipse cx="105" cy="140" rx="18" ry="9" fill="none" stroke="#3DA8FF" stroke-width="3"/>
+<ellipse cx="175" cy="140" rx="18" ry="9" fill="none" stroke="#3DA8FF" stroke-width="3"/>
+<path d="M140 150 V195 H128" fill="none" stroke="#3DA8FF" stroke-width="3"/>
+<path d="M105 228 Q140 244 175 228" fill="none" stroke="#3DA8FF" stroke-width="3"/>
+<path d="M82 118 Q105 106 126 116 M154 116 Q175 106 198 118" fill="none" stroke="#3DA8FF" stroke-width="3"/>
+<g fill="#2DD4C8"><circle cx="82" cy="118" r="5"/><circle cx="126" cy="116" r="5"/><circle cx="154" cy="116" r="5"/><circle cx="198" cy="118" r="5"/><circle cx="105" cy="140" r="5"/><circle cx="175" cy="140" r="5"/><circle cx="128" cy="195" r="5"/><circle cx="105" cy="228" r="5"/><circle cx="140" cy="237" r="5"/><circle cx="175" cy="228" r="5"/><circle cx="140" cy="282" r="5"/><circle cx="58" cy="170" r="5"/><circle cx="222" cy="170" r="5"/></g>
+<path d="M20 60 H260" stroke="#2DD4C8" stroke-width="2" stroke-dasharray="6 8" opacity="0.7"><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" values="0 0;0 220;0 0"/></path>
+</svg>
+<div class="bars">
+<p class="hl1">ИИ-анализ эмоций · пример</p>
+<div class="erow"><p class="en">Спокойствие</p><div class="et"><div class="ef" style="width:62%"></div></div><p class="ev">62%</p></div>
+<div class="erow"><p class="en">Радость</p><div class="et"><div class="ef" style="width:21%"></div></div><p class="ev">21%</p></div>
+<div class="erow"><p class="en">Грусть</p><div class="et"><div class="ef" style="width:9%"></div></div><p class="ev">9%</p></div>
+<div class="erow"><p class="en">Тревога</p><div class="et"><div class="ef" style="width:5%"></div></div><p class="ev">5%</p></div>
+<div class="erow"><p class="en">Гнев</p><div class="et"><div class="ef" style="width:3%"></div></div><p class="ev">3%</p></div>
+<p class="hnote">Обработка на месте: хранятся только метки эмоций, без фото лиц</p>
+</div>
+</div>
+<div class="grid2" style="gap:20px">
+<div class="card teal rise" style="--i:1;padding:28px"><h3 style="font-size:30px">Поведение</h3><p class="txt">Длительное одиночество, бесцельное блуждание, задержка на крыше</p></div>
+<div class="card teal rise" style="--i:2;padding:28px"><h3 style="font-size:30px">Режим и посещаемость</h3><p class="txt">Резкий рост опозданий, прогулов, поздних возвращений</p></div>
+<div class="card teal rise" style="--i:3;padding:28px"><h3 style="font-size:30px">Питание</h3><p class="txt">Пропуски приёма пищи, постоянно ест в одиночку</p></div>
+<div class="card teal rise" style="--i:4;padding:28px"><h3 style="font-size:30px">Тесты и обращения</h3><p class="txt">Психологический скрининг, сообщения сверстников и педагогов</p></div>
+</div>
+</div>
+<p class="band teal">Камеры распознавания эмоций устанавливаются в классах: Dahua DH-SDT4A404-4F-QA. Каждый учащийся сравнивается только со <b>своим обычным состоянием</b>; оповещение — лишь при устойчивом отклонении.</p>
+<aside>Слева — схема распознавания эмоций: камера находит ключевые точки лица и выдаёт доли эмоций — спокойствие, радость, грусть, тревога, гнев; цифры условные. Распознавание эмоций — ядро модуля, но само по себе не даёт оснований для выводов, поэтому его подтверждают четыре вида данных справа. Используется камера Dahua DH-SDT4A404-4F-QA; по спецификации она распознаёт 8 выражений лица, точность в спецификации не указана и должна быть проверена на пилоте. Ключевой принцип — «личная норма»: для каждого учащегося сначала 2–4 недели собираются данные и формируется его обычное состояние, затем оценивается только отклонение от него. Так человек, который просто редко улыбается, не будет ошибочно отнесён к группе риска.</aside>
+</section>
+
+<section id="mind-camera">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow" style="color:var(--teal)">Модуль 2 · Психологическая безопасность</p>
+<h2>Камера эмоций: Dahua DH-SDT4A404-4F-QA</h2>
+<div style="display:grid;grid-template-columns:520px 1fr 1fr;gap:24px;flex:1">
+<div class="pcard rise" style="--i:0"><div class="ph"><img src="img/emo-cam.png" alt="Двухобъективная камера Dahua DH-SDT4A404-4F-QA: сверху два панорамных объектива, снизу поворотный объектив детализации" style="width:400px;height:386px;object-fit:contain"></div><div class="pin"><p class="pn">Двухобъективная камера <span class="nw">X-Spans</span> WizMind</p><p class="pu">Потолочный монтаж, одна камера на класс</p></div></div>
+<div class="card pc teal rise" style="--i:1"><h3>Что распознаёт</h3><ul class="pl"><li>Лицо: 6 атрибутов, 8 выражений</li><li>7 видов поведения: чтение и письмо, вставание, поднятая рука, внимание, лежание на парте, телефон, поворот</li><li>Распознавание лиц, посещаемость</li><li>Автоприближение, когда учащийся встаёт</li></ul></div>
+<div class="card pc rise" style="--i:2"><h3>Основные параметры</h3><ul class="pl"><li>Обзор 4 Мп + детализация 4 Мп</li><li>Оптический зум 4×, автослежение</li><li>Starlight, мин. освещённость 0,001 лк</li><li>Питание PoE, в помещении от −10 до 50 °C</li></ul></div>
+</div>
+<p class="band teal"><b>Уточнить у Dahua до запуска:</b> список 8 выражений и точность; можно ли выдавать только эмоции, без снимков лиц.</p>
+<aside>Для распознавания эмоций используется камера Dahua для классов DH-SDT4A404-4F-QA; параметры взяты из спецификации Dahua. Верхний панорамный объектив охватывает весь класс, нижний объектив детализации может приблизить отдельного учащегося. По спецификации атрибуты лица включают 8 выражений; камера также анализирует 7 видов поведения на уроке и поддерживает учёт посещаемости. Важно пояснить два момента. Первое: в спецификации не перечислены названия 8 выражений и не указана точность, поэтому сначала нужно провести испытания в пилотном классе. Второе: по умолчанию камера делает снимки лиц и поддерживает базу до 10 000 лиц, а наше обязательство по конфиденциальности — хранить только метки эмоций без фотографий лиц; до запуска необходимо подтвердить у Dahua возможность такой настройки.</aside>
+</section>
+
+<section id="mind-dashboard">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow" style="color:var(--teal)">Модуль 2 · Психологическая безопасность</p>
+<h2 style="margin:0 0 32px 0">Психологический отчёт и уровни оповещения</h2>
+<div class="grid4" style="gap:20px">
+<div class="kpi sm rise" style="--i:0"><p class="kv">86.4</p><p class="kk">Индекс эмоц.<br>благополучия</p></div>
+<div class="kpi sm rise" style="--i:1"><p class="kv">23</p><p class="kk">В списке<br>наблюдения</p></div>
+<div class="kpi sm rise" style="--i:2"><p class="kv" style="color:#FF8A3D;text-shadow:0 0 28px #FF8A3D88">5</p><p class="kk">Новых оповещений<br>за неделю</p></div>
+<div class="kpi sm rise" style="--i:3"><p class="kv" style="color:#2DD4C8;text-shadow:0 0 28px #2DD4C888">96%</p><p class="kk">Оповещений<br>закрыто</p></div>
+</div>
+<div style="display:grid;grid-template-columns:1.35fr 1fr;gap:20px;margin-top:20px">
+<div class="panel sm rise" style="--i:4"><p class="pt">Доля негативных эмоций за 8 недель (рост в период экзаменов)</p>
+<div class="chart"><div class="cb" style="height:48px"></div><div class="cb" style="height:52px"></div><div class="cb" style="height:46px"></div><div class="cb" style="height:55px"></div><div class="cb" style="height:66px"></div><div class="cb peak" style="height:118px"></div><div class="cb" style="height:76px"></div><div class="cb" style="height:53px"></div></div>
+<div class="cx"><p class="cl">W1</p><p class="cl">W2</p><p class="cl">W3</p><p class="cl">W4</p><p class="cl">W5</p><p class="cl">Экзамены</p><p class="cl">W7</p><p class="cl">W8</p></div>
+</div>
+<div class="panel sm rise" style="--i:5"><p class="pt">Ожидают обработки</p>
+<div class="arow"><p class="at">Учащийся A · задержка на крыше</p><p class="ap r">Красный</p></div>
+<div class="arow"><p class="at">Учащийся B · высокий риск по тесту</p><p class="ap o">Оранжевый</p></div>
+<div class="arow"><p class="at">Учащийся C · негатив 7 дн. + прогулы</p><p class="ap y">Жёлтый</p></div>
+<div class="arow"><p class="at">Учащийся D · негатив 3 дня</p><p class="ap b">Синий</p></div>
+</div>
+</div>
+<div class="grid4" style="gap:20px;margin-top:20px">
+<div class="lc b rise" style="--i:6"><div class="lb"></div><div class="li"><p class="ln1">Синий · внимание</p><p class="ln2">Негатив выше нормы 3 дня подряд</p><p class="ln3">Кому: только психологу</p></div></div>
+<div class="lc y rise" style="--i:7"><div class="lb"></div><div class="li"><p class="ln1">Жёлтый · тревога</p><p class="ln2">7 дней подряд + прогулы и т. п.</p><p class="ln3">+ отв. за учебную работу</p></div></div>
+<div class="lc o rise" style="--i:8"><div class="lb"></div><div class="li"><p class="ln1">Оранжевый · серьёзно</p><p class="ln2">Несколько отклонений или высокий риск по тесту</p><p class="ln3">+ отв. за воспитательную работу</p></div></div>
+<div class="lc r rise" style="--i:9"><div class="lb"></div><div class="li"><p class="ln1">Красный · срочно</p><p class="ln2">Задержка на крыше, признаки самоповреждения</p><p class="ln3">Вся цепочка, за 10 с</p></div></div>
+</div>
+<p class="sheet-note" style="margin:14px 0 0 0">Условные данные, не реальная статистика. Индивидуальные сведения доступны только психологу.</p>
+<aside>Верхняя часть слайда — пример интерфейса панели психологической безопасности; все цифры условные. Руководство видит только групповые тенденции — например, заметный рост негативных эмоций в период экзаменов — и может по ним планировать психологические занятия и групповую поддержку. Индивидуальные сведения видит только психолог, имена учащихся обезличены. Нижняя часть — четыре уровня оповещения. Их цель — избежать двух крайностей: когда всё подряд направляется ответственному за учебную работу, что создаёт лишнюю нагрузку и ярлыки, и когда о серьёзной ситуации никто не знает. Синий уровень — уведомляется только психолог, учащийся включается в список наблюдения. Жёлтый — добавляется ответственный за учебную работу, беседа в течение 48 часов. Оранжевый — добавляется ответственный за воспитательную работу, профессиональная консультация в течение 24 часов. Красный — вся цепочка, включая ответственного за безопасность, получает сигнал одновременно в течение 10 секунд; немедленное вмешательство на месте и уведомление родителей.</aside>
+</section>
+
+<section id="mind-loop">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow" style="color:var(--teal)">Модуль 2 · Психологическая безопасность</p>
+<h2>У каждого оповещения — ответственный и результат</h2>
+<div class="flow tall">
+<div class="step rise" style="--i:0"><p class="n">01</p><h3>Выявление</h3><p class="txt">Сигнал системы или сообщение человека</p></div>
+<div class="step rise" style="--i:1"><p class="n">02</p><h3>Оценка</h3><p class="txt">Психолог изучает данные, подтверждает или снимает</p></div>
+<div class="step rise" style="--i:2"><p class="n">03</p><h3>Помощь</h3><p class="txt">Беседа, консультация, связь с семьёй, направление к специалисту</p></div>
+<div class="step rise" style="--i:3"><p class="n">04</p><h3>Наблюдение</h3><p class="txt">2–4 недели: восстанавливается ли состояние</p></div>
+<div class="step rise" style="--i:4"><p class="n">05</p><h3>Архив</h3><p class="txt">Зашифрованное хранение, закрытие или эскалация</p></div>
+</div>
+<div class="card hl rise" style="--i:5;margin-top:48px;flex-direction:row;align-items:center;gap:36px">
+<x-icon style="margin-bottom:0;width:72px;height:72px">👥</x-icon>
+<div style="display:flex;flex-direction:column"><h3 style="margin:0 0 6px 0">Система лишь подсказывает — решает человек</h3><p class="txt">Каждое оповещение подтверждает психолог; система не навешивает на учащихся ярлыков</p></div>
+</div>
+<aside>Это самая важная часть психологического модуля: выявление — только начало, главное — чтобы кто-то довёл дело до конца. Второй шаг, «оценка», — ключевое звено защиты от ложных срабатываний: психолог может сразу снять ошибочное оповещение. Весь процесс фиксируется, поэтому можно считать долю закрытых случаев и использовать её как показатель работы.</aside>
+</section>
+
+<section id="command">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Модуль 3 · Единое управление</p>
+<h2>Один экран — пять участников</h2>
+<img class="wide-shot" style="height:290px" src="img/sc-center.jpg" alt="Ситуационный центр: дежурные перед видеостеной">
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;gap:20px">
+<div class="card hl rise" style="--i:0;padding:26px"><h3 style="font-size:28px">Директор</h3><p class="txt" style="font-size:22px">Отчёты по заведению, видео в реальном времени, руководство реагированием</p></div>
+<div class="card rise" style="--i:1;padding:26px"><h3 style="font-size:28px">Ответственный за безопасность</h3><p class="txt" style="font-size:22px">Сигналы о проникновении, драках, выходе на крышу; направляет охрану</p></div>
+<div class="card teal rise" style="--i:2;padding:26px"><h3 style="font-size:28px">Психолог</h3><p class="txt" style="font-size:22px">Психологические оповещения и личные дела; оценка и помощь</p></div>
+<div class="card rise" style="--i:3;padding:26px"><h3 style="font-size:28px">Ответственный за учебную работу</h3><p class="txt" style="font-size:22px">Посещаемость своих групп и задания на беседы</p></div>
+<div class="card rise" style="--i:4;padding:26px"><h3 style="font-size:28px">Управление образования</h3><p class="txt" style="font-size:22px">Сводные показатели и ход внедрения по области; контроль отстающих</p></div>
+</div>
+<aside>Третий модуль доставляет оповещения первых двух модулей нужным людям. Ситуационный центр видит всё учебное заведение на карте кампуса; при тревоге автоматически выводятся ближайшие камеры. В системе пять ролей, как в демо-системе, и каждая видит только то, что ей положено. Директор видит сводный отчёт по заведению и, кроме того, обладает всеми функциями ответственного за безопасность: может смотреть видео в реальном времени и обрабатывать оповещения. Ответственный за безопасность видит события безопасности и видео с мест. Психолог — единственная роль с доступом к индивидуальным психологическим данным. Ответственный за учебную работу видит только свои группы и получает лишь сигнал «нужна беседа», без данных об эмоциях. Управление образования видит только сводные показатели на уровне учебных заведений, без персональных данных учащихся и видео. Отдельного интерфейса для родителей нет: они получают на телефон уведомления о приходе и уходе ребёнка, а при необходимости с ними связывается учебное заведение.</aside>
+</section>
+
+<section id="principal-report">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Модуль 3 · Единое управление</p>
+<h2>Отчёт директора на одной странице (пример)</h2>
+<div style="display:grid;grid-template-columns:1fr 1.15fr;gap:24px;flex:1">
+<div class="grid2" style="gap:20px">
+<div class="kpi rise" style="--i:0"><p class="kv">37</p><p class="kk">Оповещений о безопасности за неделю</p></div>
+<div class="kpi rise" style="--i:1"><p class="kv" style="color:#2DD4C8;text-shadow:0 0 28px #2DD4C888">22 с</p><p class="kk">Среднее время доставки оповещения</p></div>
+<div class="kpi rise" style="--i:2"><p class="kv" style="color:#2DD4C8;text-shadow:0 0 28px #2DD4C888">97%</p><p class="kk">Доля закрытых оповещений</p></div>
+<div class="kpi rise" style="--i:3"><p class="kv" style="color:#FF8A3D;text-shadow:0 0 28px #FF8A3D88">5</p><p class="kk">Новых психологических оповещений за неделю</p></div>
+</div>
+<div class="panel rise" style="--i:4"><p class="pt">Оповещения за неделю по зонам</p>
+<div class="erow"><p class="en">Ворота</p><div class="et"><div class="ef" style="width:31%"></div></div><p class="ev">4</p></div>
+<div class="erow"><p class="en">Периметр</p><div class="et"><div class="ef" style="width:23%"></div></div><p class="ev">3</p></div>
+<div class="erow"><p class="en">Столовая</p><div class="et"><div class="ef" style="width:46%"></div></div><p class="ev">6</p></div>
+<div class="erow"><p class="en">Спортплощадка</p><div class="et"><div class="ef" style="width:69%"></div></div><p class="ev">9</p></div>
+<div class="erow"><p class="en">Коридоры</p><div class="et"><div class="ef" style="width:100%"></div></div><p class="ev">13</p></div>
+<div class="erow"><p class="en">Крыша</p><div class="et"><div class="ef" style="width:15%;background:#FF5C5C"></div></div><p class="ev">2</p></div>
+</div>
+</div>
+<p class="band"><b>Как предоставляется:</b> формируется автоматически каждую неделю и месяц, приходит на телефон директора. Только сводные данные и тенденции — без индивидуальных психологических сведений.</p>
+<aside>Отчёт директора — это еженедельный и ежемесячный отчёт, который система формирует автоматически; цифры на слайде условные. Он состоит из трёх частей. Первая — общее число оповещений о безопасности, скорость реагирования и доля закрытых случаев. Вторая — распределение по зонам: оно помогает директору понять, где нужно усилить контроль; например, если больше всего оповещений в коридорах, следует усилить дежурство на переменах. Третья — количество и динамика психологических оповещений. Индивидуальные психологические сведения в отчёт не включаются — это принципиальная граница конфиденциальности. Сводные показатели на уровне заведения ежедневно автоматически передаются в Управление образования; об этом — на отдельном слайде далее.</aside>
+</section>
+
+<section id="principal-demo-home">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Демонстрация отчёта директора · 1 / 2</p>
+<h2>Директор сам фильтрует и ищет любые записи</h2>
+<img class="demo-shot" src="img/ru-k-p-home.jpg" alt="Страница журнала событий в демо-системе (роль директора): фильтры по зоне и статусу, строка поиска, ниже — список событий с миниатюрами снимков">
+<p class="sheet-note">Скриншот демо-системы, данные условные. Фильтр по зоне и статусу или поиск по словам «лестница», «драка».</p>
+<aside>Это скриншот страницы «Журнал событий» в демо-системе с точки зрения директора. Каждая запись содержит миниатюру снимка с места, время, зону, событие, уровень, время доставки оповещения и статус обработки. Директору не нужно запрашивать данные у сотрудников: он сам фильтрует записи по зоне и статусу или ищет по ключевым словам. В левом меню у директора, помимо общего обзора, журнала событий и еженедельных и ежемесячных отчётов, есть ещё четыре страницы — оперативное управление, видеонаблюдение, обработка оповещений и состояние устройств; они совпадают с функциями ответственного за безопасность. Внизу слева указан объём прав директора: сводные данные по заведению, все события безопасности, видео в реальном времени и архив, но без индивидуальных психологических сведений. Все цифры демонстрационные; на месте можно открыть демо-систему и показать её в работе.</aside>
+</section>
+
+<section id="principal-demo-detail">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Демонстрация отчёта директора · 2 / 2</p>
+<h2>Открыть запись: снимок + весь ход реагирования</h2>
+<img class="demo-shot" src="img/ru-k-p-detail.jpg" alt="Карточка события: снимок лестничной клетки с красной рамкой обнаружения, справа — список уведомлённых и хронология от обнаружения до сопровождения">
+<p class="sheet-note">Скриншот демо-страницы, изображение и рамки условные. По каждой записи видно, кто и когда получил уведомление и что было сделано.</p>
+<aside>Если открыть любую запись, слева будет снимок с места с отметкой положения, времени и камеры, определённых ИИ, а справа — полная хронология события. Возьмём пример: человек один задерживается на верхней лестничной клетке. В 13:36:27 камера определила, что человек долго находится там один; через 9 секунд оповещение получили ответственные за безопасность и учебную работу и психолог; в течение 2 минут охрана прибыла на место и сопроводила его; через полчаса психолог провёл первую беседу, сопровождение продолжается. Директор чётко видит, кто и когда выполнил каждый шаг. Изображение и рамка — условные; в рабочей системе директор может также просмотреть фрагменты до и после события, а на странице видеонаблюдения — видео в реальном времени и полный архив.</aside>
+</section>
+
+<section id="role-security">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Интерфейс роли · Ответственный за безопасность</p>
+<h2>Безопасность: оперативное управление</h2>
+<img class="demo-shot" src="img/ru-j-security.jpg" alt="Страница оперативного управления в демо-системе (роль ответственного за безопасность): сверху показатели — оповещения за сегодня, ожидают обработки, устройства в сети; в центре — карта кампуса, справа — список оповещений в реальном времени">
+<p class="sheet-note">Демо-система, данные условные. Доступны события, устройства, видео и архив; данные об эмоциях и психологические дела — нет.</p>
+<aside>Это страница «Оперативное управление» ответственного за безопасность в демо-системе. Вверху — число оповещений за сегодня, ожидающие обработки, в работе, устройства в сети и среднее время доставки оповещения. В центре — карта обстановки на кампусе: зона с незакрытым оповещением мигает красным. Справа — список оповещений в реальном времени: можно открыть видео и направить сотрудника. В левом меню также есть видеонаблюдение, обработка оповещений и состояние устройств. Видео в реальном времени и полный архив доступны только ответственному за безопасность и директору. Ответственный за безопасность не видит данные об эмоциях и психологические дела и получает связанное уведомление только при красном уровне, например при задержке человека на высоте. Оповещения на странице демонстрационные; количество устройств указано по спецификации Жамбылского политехнического колледжа: 15 камер TiOC на периметре, всего 74 камеры.</aside>
+</section>
+
+<section id="role-psy">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow" style="color:var(--teal)">Интерфейс роли · Психолог</p>
+<h2>Психолог: панель оповещений и ведение случаев</h2>
+<img class="demo-shot" src="img/ru-j-psy.jpg" alt="Панель оповещений психолога в демо-системе: слева — список оповещений, ожидающих обработки, справа — ход работы по учащемуся и график доли негативных эмоций за 30 дней">
+<p class="sheet-note">Демо-система, данные условные, имена обезличены. Индивидуальные психологические сведения видит только психолог.</p>
+<aside>Это «Панель оповещений» психолога в демо-системе. Слева — оповещения, ожидающие обработки, упорядоченные по четырём уровням — красный, оранжевый, жёлтый, синий; имена обезличены. Справа — данные выбранного учащегося: вверху — на каком из пяти шагов (выявление, оценка, помощь, наблюдение, архив) находится случай, внизу — график доли негативных эмоций за 30 дней в сравнении с его личной нормой. Психолог может снять ложное оповещение, повысить уровень или зафиксировать проведённую работу и перевести случай в наблюдение. В левом меню также есть личные дела и групповые тенденции. Психолог — единственная роль во всей системе, которой доступны индивидуальные психологические сведения.</aside>
+</section>
+
+<section id="role-study">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Интерфейс роли · Ответственный за учебную работу</p>
+<h2>Учебная работа: посещаемость и задания на беседы</h2>
+<img class="demo-shot" src="img/ru-j-study.jpg" alt="Обзор групп в демо-системе (роль ответственного за учебную работу): сверху — посещаемость, опоздания, прогулы, поздние возвращения и незавершённые беседы, внизу — посещаемость по группам и график опозданий и прогулов за 7 дней">
+<p class="sheet-note">Демо-система, данные условные. Только свои группы; лишь сигнал «нужна беседа» — без эмоций и психологических дел.</p>
+<aside>Это страница «Обзор групп» ответственного за учебную работу в демо-системе. Вверху — посещаемость отделения, число опозданий, прогулов, поздних возвращений и незавершённых бесед; внизу — посещаемость по группам и динамика опозданий и прогулов за 7 дней. Данные о посещаемости поступают от системы распознавания лиц на входе. В левом меню также есть посещаемость учащихся и задания на беседы. Ответственный за учебную работу видит только свои группы и получает от психолога лишь сигнал «проведите беседу» со сроком; данные об эмоциях и психологические дела ему недоступны. Так можно вовремя проявить заботу об учащемся, не навешивая на него ярлыков.</aside>
+</section>
+
+<section id="edu-view">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Модуль 3 · Единое управление</p>
+<h2>Управление образования: обзор области (пример)</h2>
+<img class="demo-shot" src="img/ru-j-edu.jpg" alt="Обзор области в демо-системе (роль Управления образования): сверху пять сводных показателей, в центре — карта подключённых школ по районам Жамбылской области, справа — список школ">
+<p class="sheet-note">Демо-система, данные условные. Только сводные показатели школ — без персональных данных учащихся и видео.</p>
+<aside>Это скриншот страницы «Обзор области» в демо-системе с точки зрения Управления образования. Каждое учебное заведение разворачивает собственную платформу и ежедневно автоматически передаёт сводные показатели на уровне заведения, а Управление видит всю область в одном интерфейсе. Вверху — сводные цифры: подключённые заведения, охват учащихся, оповещения за месяц, средняя доля закрытых случаев и индекс эмоционального благополучия. В центре — карта подключённых заведений по районам: чем больше круг, тем больше заведений. Справа — список заведений и их статус. В левом меню также есть сравнение заведений и ход внедрения; заведения с долей закрытых случаев ниже 95% автоматически попадают на контроль. Цифры условные и отражают целевое состояние после внедрения по области: из 16 заведений 11 работают, 3 в стадии строительства, 2 в плане. Важно чётко обозначить границы данных: передаются только сводные показатели на уровне заведения, Управление не может перейти к данным отдельного учащегося и не видит видео с мест — это та же граница конфиденциальности, что и отсутствие индивидуальных психологических сведений в отчёте директора. В демо-системе можно переключиться на роль Управления образования и показать её в работе.</aside>
+</section>
+
+<section id="linkage">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Структура взаимодействия системы</p>
+<h2>Логическая схема взаимодействия компонентов</h2>
+<!-- Координаты холста. Колонка A left128 w420; B1 left698 w524 top300 h440; B2 left698 w524 top798 h140; колонка C left1372 w420. -->
+<div class="nd" style="left:128px;top:300px"><p class="nt">① Входы</p><p class="nx">Терминалы распознавания лиц и посетителей · камеры входа</p></div>
+<div class="nd" style="left:128px;top:466px"><p class="nt">② Периметр / общие зоны</p><p class="nx">Камеры TiOC с активным сдерживанием · панорамы X-Spans</p></div>
+<div class="nd" style="left:128px;top:632px"><p class="nt">③ Коридоры, площадка, крыша</p><p class="nx">WizMind двухобъективные · камеры крыши и кухни</p></div>
+<div class="nd emo" style="left:128px;top:798px"><p class="nt">④ Камеры распознавания эмоций</p><p class="nx">Dahua DH-SDT4A404-4F-QA, в классах</p></div>
+<div class="nd core" style="left:698px;top:300px;width:524px;height:440px"><p class="nt">Платформа Dahua DSS Pro</p><p class="nx">① Единое подключение: видео, распознавание лиц, тревоги</p><p class="nx">② ИИ-анализ: хранилище IVSS · семантический поиск WizSeek</p><p class="nx">③ Правила: событие → действие на месте → уведомление</p></div>
+<div class="nd mid" style="left:698px;top:798px;width:524px"><p class="nt">Психологическая платформа (заказная)</p><p class="nx">Личная норма · 4 уровня оповещения · ведение случаев</p></div>
+<div class="nd out" style="left:1372px;top:300px"><p class="nt">Реагирование на месте</p><p class="nx">Свет и звук камеры · выход ближайшего сотрудника</p></div>
+<div class="nd out" style="left:1372px;top:466px"><p class="nt">Экран ситуационного центра</p><p class="nx">Матрица N70 + LED, автовывод ближайших камер</p></div>
+<div class="nd out" style="left:1372px;top:632px"><p class="nt">Сохранение доказательств</p><p class="nx">Видео + снимки + журнал действий — автоматически</p></div>
+<div class="nd out" style="left:1372px;top:798px"><p class="nt">Уведомления на телефон</p><p class="nx">Безопасность · учебная работа · психолог · родители</p></div>
+<svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#5B7390"/></marker></defs><line x1="548" y1="370" x2="698" y2="370" stroke="#5B7390" stroke-width="3" marker-end="url(#hg)"/></svg>
+<svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#5B7390"/></marker></defs><line x1="548" y1="536" x2="698" y2="536" stroke="#5B7390" stroke-width="3" marker-end="url(#hg)"/></svg>
+<svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#5B7390"/></marker></defs><line x1="548" y1="702" x2="698" y2="702" stroke="#5B7390" stroke-width="3" marker-end="url(#hg)"/></svg>
+<svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="ht" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#0E8A87"/></marker></defs><line x1="548" y1="868" x2="698" y2="868" stroke="#0E8A87" stroke-width="3" marker-end="url(#ht)"/></svg>
+<svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="ht" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#0E8A87"/></marker></defs><line x1="960" y1="740" x2="960" y2="798" stroke="#0E8A87" stroke-width="3" marker-end="url(#ht)"/></svg>
+<svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#5B7390"/></marker></defs><line x1="1222" y1="370" x2="1372" y2="370" stroke="#5B7390" stroke-width="3" marker-end="url(#hg)"/></svg>
+<svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#5B7390"/></marker></defs><line x1="1222" y1="536" x2="1372" y2="536" stroke="#5B7390" stroke-width="3" marker-end="url(#hg)"/></svg>
+<svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#5B7390"/></marker></defs><line x1="1222" y1="702" x2="1372" y2="702" stroke="#5B7390" stroke-width="3" marker-end="url(#hg)"/></svg>
+<svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="ht" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#0E8A87"/></marker></defs><line x1="1222" y1="868" x2="1372" y2="868" stroke="#0E8A87" stroke-width="3" marker-end="url(#ht)"/></svg>
+<p class="el" style="left:556px;top:328px">Проходы</p>
+<p class="el" style="left:556px;top:494px">Вторжения</p>
+<p class="el" style="left:556px;top:660px">События</p>
+<p class="el tlt" style="left:556px;top:826px">Эмоции</p>
+<p class="el tlt" style="left:976px;top:752px;width:300px">Крыша, одиночество → синхр.</p>
+<p class="el" style="left:1230px;top:328px">Свет и звук</p>
+<p class="el" style="left:1230px;top:494px">На экран</p>
+<p class="el" style="left:1230px;top:660px">Фиксация</p>
+<p class="el tlt" style="left:1230px;top:826px">По уровням</p>
+<aside>Эта схема показывает, как взаимодействуют компоненты системы. Слева — оконечные устройства Dahua, разделённые на четыре группы по зонам. В центре — платформа Dahua DSS Pro: все события стекаются сюда, а правила взаимодействия определяют, что делать. Справа — результаты взаимодействия. Синие линии — контур физической безопасности, бирюзовые — контур психологической безопасности. Ключевой момент: такие поведенческие события, как выход на крышу или длительное одиночество, одновременно передаются на платформу психологических данных, поэтому два модуля не разобщены. Камеры распознавания эмоций — Dahua DH-SDT4A404-4F-QA, устанавливаются в классах. Платформа психологических данных не является продуктом Dahua: она разрабатывается на заказ и подключается через API/SDK DSS Pro. Пример: учащийся выходит на крышу, камера крыши распознаёт это и подаёт тревогу, на месте включаются свет и звук; в течение 10 секунд платформа выводит видео на экран и отправляет уведомления ответственным за безопасность и учебную работу, а психологическая платформа одновременно формирует красное оповещение для психолога.</aside>
+</section>
+
+<section id="linkage-cases">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Сценарии взаимодействия</p>
+<h2>Шесть типовых событий: от выявления до уведомления</h2>
+<table class="cases" style="transform:translate(-20px, 38px)">
+<tr class="hd"><th style="width:19%">Ключевое событие</th><th style="width:20%">Устройство Dahua</th><th style="width:22%">Действие платформы</th><th style="width:18%">Реакция на месте</th><th style="width:21%">Кого уведомлять</th></tr>
+<tr><td>Посторонний / из чёрного списка</td><td>Терминал распознавания лиц</td><td>Сверка и оповещение</td><td>Проверка постом охраны</td><td>Отв. за безопасность</td></tr>
+<tr><td>Ночной перелаз через ограждение</td><td>Периметровая камера TiOC</td><td>Фильтр ложных тревог, слежение PTZ</td><td>Свет и звук камеры</td><td>Отв. за безопасность, экран</td></tr>
+<tr><td>Драка / погоня</td><td>WizMind двухобъективная</td><td>Вывод ближайших камер, фиксация</td><td>Ближайший педагог на месте</td><td>Отв. за безопасность и учебную работу</td></tr>
+<tr><td>Падение без подъёма</td><td>WizMind двухобъективная</td><td>Подтверждение по времени, локализация</td><td>Выход медработника</td><td>Медработник, учитель физкультуры</td></tr>
+<tr><td>Выход / задержка на крыше</td><td>Камера крыши</td><td>Красный уровень, передача в психологическую платформу</td><td>Свет и звук, выезд охраны</td><td>Отв. за безопасность и учебную работу, психолог</td></tr>
+<tr><td>Устойчивые негативные эмоции</td><td>Камера распознавания эмоций</td><td>Расчёт на платформе, уровни оповещения</td><td>Нет (учащегося не тревожат)</td><td>Психолог, далее по уровню</td></tr>
+</table>
+<aside>Этот слайд переводит схему в конкретные сценарии. Первые пять относятся к базовой безопасности: везде используются устройства Dahua и правила взаимодействия DSS Pro. Последний — психологическая безопасность: данные об эмоциях поступают только на психологическую платформу, на месте никаких действий не предпринимается, чтобы не тревожить учащегося и не навешивать ярлыков. Крыша — точка пересечения двух модулей.</aside>
+</section>
+
+<section id="products">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Выбор оборудования</p>
+<h2>Основа — оборудование Dahua</h2>
+<div class="grid4" style="flex:1">
+<div class="card pc rise" style="--i:0"><h3>Входы</h3><ul class="pl tight"><li>Терминал распознавания лиц (ASI6213S)</li><li>Камеры входа</li><li>Терминал для посетителей</li><li>Видеодомофон VTO / колонна экстренного вызова</li></ul></div>
+<div class="card pc rise" style="--i:1"><h3>Видео и ИИ-камеры</h3><ul class="pl tight"><li>Периметровые TiOC с активным сдерживанием</li><li>Панорамы X-Spans / <span class="nw">Mini Hubble</span></li><li>Двухобъективные WizMind 5 / 8</li><li>Для кухни; «рыбий глаз» для лестниц</li><li>Камеры эмоций <span class="nw">DH-SDT4A404-4F-QA</span></li></ul></div>
+<div class="card pc rise" style="--i:2"><h3>Хранение и аналитика</h3><ul class="pl tight"><li>Интеллектуальное хранилище IVSS</li><li>Видеорегистраторы <span class="nw">NVR5-XI</span></li><li>AcuPick — поиск людей по фото</li><li>WizSeek — семантический поиск по тексту</li></ul></div>
+<div class="card pc rise" style="--i:3"><h3>Платформа и управление</h3><ul class="pl tight"><li>Платформа DSS Pro</li><li>Видеоматрица N70 + пульт NKB5000</li><li>Видеостена LED / LCD</li><li>Оповещения на телефон</li></ul></div>
+</div>
+<p class="band teal"><b>Не Dahua:</b> заказной разработки требуют только платформа психологических данных и ролевые приложения; подключение через API / SDK DSS Pro. Камеры распознавания эмоций — тоже Dahua.</p>
+<aside>Все модели взяты из материалов Dahua Smart Campus Solution V2.5; точные модели и количество определяются после обследования объекта. Камера распознавания эмоций — Dahua DH-SDT4A404-4F-QA; по спецификации она распознаёт 8 выражений лица, точность необходимо проверить на пилоте.</aside>
+</section>
+
+<section id="zone-gate">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Оборудование по зонам · 1 / 7</p>
+<h2>Проходная / ворота</h2>
+<div class="grid3" style="flex:1">
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/gate-fac2.png" alt="Терминал распознавания лиц Dahua на стойке"></div><div class="pin"><p class="pn">Терминал распознавания лиц</p><p class="pm">Серия ASI6213S</p><p class="pu">Учёт посещаемости по лицу на главном входе, сигнал о посторонних и чёрном списке</p><ul class="ps"><li>Лица 6 000 · карты 10 000 · пароли 6 000</li><li>Дистанция 0,3–1,5 м, проверка «живости»</li><li>Монтаж на стойку или стену</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/gate-visitor.png" alt="Терминал для посетителей Dahua"></div><div class="pin"><p class="pn">Терминал для посетителей</p><p class="pm">Запись и регистрация посетителей</p><p class="pu">Онлайн-запись и проверка на месте</p><ul class="ps"><li>Онлайн-запись, сверка документа при входе</li><li>Сверка с чёрным списком, учёт времени входа и выхода</li><li>Данные передаются ответственному за безопасность</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/can-ir.png" alt="Цилиндрическая камера Dahua WizSense"></div><div class="pin"><p class="pn">Камера входа</p><p class="pm">Цилиндрические WizSense 3</p><p class="pu">Снимки входящих у дверей корпусов и ворот</p><ul class="ps"><li>Распознавание людей SMD, фильтр ложных тревог</li><li>Поддержка поиска AcuPick</li><li>Модель уточняется после обследования</li></ul></div></div>
+</div>
+<p class="band"><b>Взаимодействие:</b> посторонний или человек из чёрного списка → сигнал терминала → оповещение на телефон ответственного за безопасность → проверка постом охраны</p>
+<aside>На входе контролируются только люди: учащиеся и сотрудники отмечаются по лицу, посетители проходят предварительную запись и регистрацию. Турникеты в решении не предусмотрены: при появлении постороннего система подаёт сигнал и оповещение, на место выходит сотрудник поста охраны; физической блокировки прохода нет. Параметры терминала распознавания лиц взяты со страницы продукта на официальном сайте Dahua. Для терминала посетителей и камер входа конкретные модели ещё не выбраны, здесь указаны функции.</aside>
+</section>
+
+<section id="zone-perimeter">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Оборудование по зонам · 2 / 7</p>
+<h2>Общие зоны / периметр</h2>
+<div class="grid4" style="flex:1">
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/per-tioc.png" alt="Цилиндрическая камера Dahua TiOC с активным сдерживанием"></div><div class="pin"><p class="pn">Камера TiOC</p><p class="pm">IPC-HFW3849T1-AS-PV-PRO</p><p class="pu">Выявление перелаза, отпугивание светом и звуком</p><ul class="ps"><li>8 Мп · 1/1.8″</li><li>ИК 60 м · тёплый свет 50 м</li><li>Красно-синие огни + голос, связь</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/per-ptz.png" alt="PTZ-камера Dahua с активным сдерживанием"></div><div class="pin"><p class="pn">PTZ с активным сдерживанием</p><p class="pm">Двойная подсветка · WizTracking</p><p class="pu">Автослежение за подозрительными лицами</p><ul class="ps"><li>Оптический зум до 60×</li><li>Слежение и после перекрытия</li><li>Ложные срабатывания &lt; 5%</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/per-xspans.png" alt="Панорамная камера Dahua X-Spans"></div><div class="pin"><p class="pn">Панорамная X-Spans</p><p class="pm">SDT4E425-4F-GB-A-PV1</p><p class="pu">Панорама и детализация в одной камере</p><ul class="ps"><li>Обзор 4 Мп + детализация 4 Мп</li><li>Оптический зум 25×</li><li>ИК-подсветка 100 м</li></ul></div></div>
+<div class="pcard rise" style="--i:3"><div class="ph"><img class="pimg" src="img/per-hubble.png" alt="Многообъективная панорамная камера Dahua Mini Hubble"></div><div class="pin"><p class="pn">Панорамная Mini Hubble</p><p class="pm">PSDW81642S-A360-D425</p><p class="pu">Обзор больших территорий</p><ul class="ps"><li>8 объективов, панорама 360°</li><li>Панорама 8192×1800</li><li>PTZ 4 Мп · 25×</li></ul></div></div>
+</div>
+<p class="band"><b>Эффект на периметре (данные Dahua):</b> точность выявления вторжений 98%, ложных тревог от кошек и птиц на 92% меньше, дальность 60 м. Перелаз → свет и звук → слежение PTZ → выход ответственного за безопасность</p>
+<aside>На периметре главное — распознавание вторжения людей. Параметры камер TiOC, X-Spans и Mini Hubble взяты со страниц продуктов на официальном сайте Dahua; 60-кратный зум и уровень ложных срабатываний PTZ-камеры — из материалов решений Dahua. Указанные модели X-Spans и Mini Hubble на сайтах некоторых регионов отмечены как снятые с производства; при закупке нужно уточнить у Dahua актуальные замены.</aside>
+</section>
+
+<section id="zone-canteen">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Оборудование по зонам · 3 / 7</p>
+<h2>Столовая</h2>
+<div class="grid3" style="flex:1">
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/can-corner.png" alt="Угловая камера Dahua с защитой от жира"></div><div class="pin"><p class="pn">Камера с защитой от жира</p><p class="pm">Специально для кухни</p><p class="pu">Фиксация нарушений: работа без головного убора, маски и т. п.</p><ul class="ps"><li>Устойчива к жиру и копоти кухни</li><li>IP67 · антивандальная IK10</li><li>Starlight · True WDR</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/can-count.png" alt="Двухобъективная камера подсчёта людей Dahua WizMind 5"></div><div class="pin"><p class="pn">Двухобъективный счётчик людей</p><p class="pm">Двухобъективные WizMind 5</p><p class="pu">Подсчёт посетителей, сигнал о скоплении в час пик</p><ul class="ps"><li>Два объектива — меньше пропусков</li><li>Точность до 98–99% (по данным Dahua)</li><li>Длина очереди, число людей в зоне</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/can-dome.png" alt="Купольная камера Dahua"></div><div class="pin"><p class="pn">Купольная камера</p><p class="pm">Двухсенсорная / с ИК</p><p class="pu">Полный охват зала, выявление конфликтов и драк</p><ul class="ps"><li>Распознавание людей SMD Plus</li><li>Кодек Smart H.265+ экономит место</li><li>IP67 · IK10</li></ul></div></div>
+</div>
+<p class="band"><b>Взаимодействие:</b> нарушение на кухне → снимок ответственному за хозяйственную часть; скопление или конфликт в зале → вызов дежурного педагога</p>
+<aside>В столовой контролируется только поведение людей: соблюдает ли персонал кухни правила и нет ли в зале скоплений и конфликтов. Класс защиты, кодек и параметры распознавания людей на этом слайде взяты из общих описаний сценарных камер в материалах решений Dahua; точность подсчёта — заявленное значение с официального сайта Dahua; реальный результат зависит от высоты установки и освещения.</aside>
+</section>
+
+<section id="zone-playground">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Оборудование по зонам · 4 / 7</p>
+<h2>Спортплощадка</h2>
+<div class="grid3" style="flex:1">
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/per-xspans.png" alt="Панорамная камера Dahua X-Spans"></div><div class="pin"><p class="pn">Панорамная X-Spans</p><p class="pm">SDT4E425-4F-GB-A-PV1</p><p class="pu">Вся площадка на одном экране, детализация по клику</p><ul class="ps"><li>Обзор 4 Мп + детализация 4 Мп</li><li>Оптический зум 25×, ИК 100 м</li><li>Панорама обнаруживает, PTZ следит</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/wiz5.png" alt="Двухобъективная цилиндрическая камера Dahua WizMind 5"></div><div class="pin"><p class="pn">Камера поведенческой аналитики</p><p class="pm">Двухобъективные WizMind 5</p><p class="pu">Выявление драк, погонь и падений</p><ul class="ps"><li>Анализ: драки, погони, скопления</li><li>Атрибуты людей, поиск AcuPick</li><li>Модель уточняется после обследования</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/per-dualptz.png" alt="PTZ-камера Dahua с двойной подсветкой"></div><div class="pin"><p class="pn">PTZ с двойной подсветкой</p><p class="pm">Интеллектуальная двойная подсветка</p><p class="pu">Чёткое изображение ночью, автослежение</p><ul class="ps"><li>Белый свет + ИК-подсветка</li><li>Цвет при появлении людей, иначе ИК</li><li>Автослежение за людьми</li></ul></div></div>
+</div>
+<p class="band"><b>Взаимодействие:</b> человек упал и не встаёт → медработник и учитель физкультуры; драка → ответственный за безопасность и ближайший педагог</p>
+<aside>Площадка большая: общий обзор даёт панорамная камера, а углы и трибуны, где чаще случается буллинг, охватывают камеры поведенческой аналитики. Параметры X-Spans — с официального сайта Dahua; для двухобъективной цилиндрической камеры и PTZ-камеры с двойной подсветкой модели ещё не выбраны, указаны функции; модели определяются после обследования.</aside>
+</section>
+
+<section id="zone-corridor">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Оборудование по зонам · 5 / 7</p>
+<h2>Коридоры / лестницы</h2>
+<div class="grid4" style="flex:1">
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/cor-stereo.png" alt="Стереокамера поведенческой аналитики Dahua WizMind 8"></div><div class="pin"><p class="pn">Стереокамера аналитики</p><p class="pm">IPC-HDW8441X-BV-3D</p><p class="pu">Выявление драк, падений, погонь</p><ul class="ps"><li>Два сенсора по 4 Мп</li><li>Стереозрение + глубокое обучение</li><li>IP67 · IK10 · ИК 20 м</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/can-count.png" alt="Двухобъективная камера подсчёта людей Dahua WizMind 5"></div><div class="pin"><p class="pn">Счётчик людей</p><p class="pm">Двухобъективные WizMind 5</p><p class="pu">Контроль плотности, защита от давки</p><ul class="ps"><li>Меньше пропусков при перекрытии</li><li>Точность до 98–99%</li><li>Тревога при превышении плотности</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/cor-fisheye.png" alt="Камера Dahua «рыбий глаз»"></div><div class="pin"><p class="pn">Камера «рыбий глаз»</p><p class="pm">Панорамная серия Fisheye</p><p class="pu">Повороты лестниц и холлы без слепых зон</p><ul class="ps"><li>Панорама 360° одной камерой</li><li>Распознавание людей SMD Plus</li><li>Smart H.265+ экономит место</li></ul></div></div>
+<div class="pcard rise" style="--i:3"><div class="ph"><img class="pimg" src="img/can-dome.png" alt="Мини-купольная камера Dahua"></div><div class="pin"><p class="pn">Мини-купольная камера</p><p class="pm">Серия Mini Dome</p><p class="pu">Охват коридоров и углов</p><ul class="ps"><li>IP67 · антивандальная IK10</li><li>Starlight · True WDR</li><li>SMD Plus против ложных тревог</li></ul></div></div>
+</div>
+<p class="band"><b>Взаимодействие:</b> давка на лестнице → дежурный педагог; драка → ответственные за учебную работу и безопасность, видео выводится на экран</p>
+<aside>Коридоры — зона повышенного риска буллинга и давки. Стереокамера по двум объективам определяет трёхмерную позу человека и точнее обычной камеры отличает драку и падение от обычной игры; сенсоры, класс защиты и дальность ИК взяты с официального сайта Dahua и из материалов дистрибьюторов. Параметры камер «рыбий глаз» и мини-купольных — из общих описаний сценарных камер в материалах решений Dahua.</aside>
+</section>
+
+<section id="zone-rooftop">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Оборудование по зонам · 6 / 7</p>
+<h2>Крыша · высший приоритет</h2>
+<div class="grid3" style="flex:1">
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/per-tioc.png" alt="Цилиндрическая камера Dahua TiOC с активным сдерживанием"></div><div class="pin"><p class="pn">Камера TiOC</p><p class="pm">WizSense 3 · IPC-HFW3849T1-AS-PV-PRO</p><p class="pu">Человек на крыше — сразу свет и звук</p><ul class="ps"><li>8 Мп · сенсор 1/1.8″</li><li>ИК 60 м · тёплый свет 50 м, ночью чётко</li><li>Красно-синие огни + голос, двусторонняя связь</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/wiz5.png" alt="Двухобъективная цилиндрическая камера Dahua WizMind 5"></div><div class="pin"><p class="pn">Камера поведенческой аналитики</p><p class="pm">Двухобъективные WizMind 5</p><p class="pu">Лазание через ограждение, долгое пребывание в одиночку</p><ul class="ps"><li>Вторжение в зону, пересечение линии, время пребывания</li><li>Анализ лазания через ограждение</li><li>Модель уточняется после обследования</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/per-ptz.png" alt="PTZ-камера Dahua с активным сдерживанием"></div><div class="pin"><p class="pn">PTZ с активным сдерживанием</p><p class="pm">Двойная подсветка · WizTracking</p><p class="pu">Охват всей крыши, автослежение за людьми</p><ul class="ps"><li>Оптический зум до 60×</li><li>Слежение и после перекрытия</li><li>Ложные срабатывания &lt; 5%</li></ul></div></div>
+</div>
+<p class="band teal"><b>Взаимодействие:</b> человек на крыше → за 10 с оповещены ответственные за безопасность и учебную работу, психолог → выход охраны → красный уровень психологического оповещения</p>
+<aside>Крыша — точка пересечения базовой и психологической безопасности, у неё высший приоритет. Дверные датчики и электрозамки в решении не предусмотрены: тревога срабатывает, как только человек попадает в кадр камеры. Параметры камеры TiOC взяты с официального сайта Dahua; через встроенный динамик камеры можно разговаривать с человеком на крыше.</aside>
+</section>
+
+<section id="zone-center">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Оборудование по зонам · 7 / 7</p>
+<h2>Ситуационный центр / серверная</h2>
+<div class="grid4" style="flex:1">
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/cc-dss.png" alt="Сервер платформы Dahua DSS Pro"></div><div class="pin"><p class="pn">Платформа управления</p><p class="pm">DSS Pro</p><p class="pu">Единая связка видео, лиц и тревог</p><ul class="ps"><li>2000 каналов · 1000 дверей</li><li>До 20 000 каналов в кластере</li><li>Резерв N+M · открытый API</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/cc-ivss.png" alt="Интеллектуальное видеохранилище Dahua IVSS"></div><div class="pin"><p class="pn">Видеохранилище</p><p class="pm">Серия IVSS51 / 71-I</p><p class="pu">Хранение записей и умный поиск</p><ul class="ps"><li>AcuPick: поиск на 90% быстрее</li><li>WizSeek: 400+ классов объектов</li><li>Текстовый запрос — ответ за секунды</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/cc-n70.png" alt="Видеоматрица Dahua DHI-N70"></div><div class="pin"><p class="pn">Видеоматрица + пульт</p><p class="pm">DHI-N70 · NKB5000(-F)</p><p class="pu">Переключение изображений на экране</p><ul class="ps"><li>Все сигналы — на одну стену</li><li>Свободная раскладка окон</li><li>Переключение с пульта</li></ul></div></div>
+<div class="pcard rise" style="--i:3"><div class="ph"><img class="pimg" src="img/cc-led.png" alt="LED-экран Dahua с малым шагом пикселя"></div><div class="pin"><p class="pn">LED-экран</p><p class="pm">PHSIA0.9-CH</p><p class="pu">Карта, тревоги и видео на одном экране</p><ul class="ps"><li>COB LED с малым шагом</li><li>Опционально — LCD видеостена</li><li>55″, шов 1,7 мм</li></ul></div></div>
+</div>
+<p class="band"><b>Назначение:</b> события всех зон стекаются сюда, при тревоге выводятся ближайшие камеры. Хранение: 200 ТБ на сервер, до 2 ПБ в кластере.</p>
+<aside>Модели и параметры на этом слайде взяты непосредственно из материалов Dahua Smart Campus Solution V2.5. Модель LCD-панели видеостены — LS550UDM-UF, 55 дюймов, шов 1,7 мм. Платформа психологических данных разрабатывается на заказ, размещается в той же серверной и подключается через API/SDK DSS Pro. Если масштаб не превышает 256 каналов, на первом этапе можно использовать DSS Express — 64 канала бесплатно.</aside>
+</section>
+
+<section id="cost-tiers">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Контроль затрат</p>
+<h2>Дорогое оборудование — только в ключевых точках</h2>
+<div class="grid3" style="flex:1">
+<div class="card pc rise" style="--i:0"><p class="tag">Стандарт · массовый охват</p><h3>Экономичная серия WizSense</h3><ul class="pl tight"><li>Периметр и общие зоны: камеры TiOC WizSense 3 (IPC-HFW3849T1-AS-PV-PRO)</li><li>Коридоры, обеденный зал: купольные WizSense</li><li>Запись: NVR5-EI (напр. NVR5432-EI, 32 канала, поиск AcuPick)</li><li>Платформа: DSS Express — 64 канала бесплатно, до 256</li></ul></div>
+<div class="card pc hl rise" style="--i:1"><p class="tag">Ключевые точки · премиум</p><h3>Аналитика WizMind</h3><ul class="pl tight" style="color:#BFD0E3"><li>Лестницы, скрытые углы, крыша: двухобъективные WizMind 5 / 8 — драки, падения, задержка</li><li>Главный вход: терминал ASI6213S, учёт посещаемости по лицу</li><li>Только там, где нужно «понимать поведение»</li></ul></div>
+<div class="card pc rise" style="--i:2"><p class="tag">Опционально · по бюджету</p><h3>Последующая модернизация</h3><ul class="pl tight"><li>Панорамы X-Spans, Mini Hubble: сначала обычные PTZ-камеры</li><li>LED-экран: сначала LCD видеостена (LS550UDM-UF)</li><li>IVSS + текстовый поиск WizSeek</li><li>DSS Pro: при более чем 256 каналах или нескольких кампусах</li></ul></div>
+</div>
+<aside>ИИ-камеры Dahua делятся на два класса. WizSense — экономичная серия со встроенным распознаванием людей (SMD), которое отсекает ложные тревоги от животных и теней деревьев; она подходит для массового охвата. WizMind — проектный премиум-класс с поведенческой аналитикой, дороже. Подход такой: основная площадь — WizSense, а WizMind — только там, где нужно распознавать драки и падения: лестницы, углы, крыша. Что касается платформы, DSS Express даёт 64 канала бесплатно, лицензия — до 256 каналов, в дальнейшем возможен переход на DSS Pro. Важно: поддерживает ли DSS Express все необходимые правила взаимодействия и подключение сторонних систем, нужно уточнить у Dahua.</aside>
+</section>
+
+<section id="privacy" class="dark">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Конфиденциальность и соответствие требованиям</p>
+<h2>Четыре принципа — прежде технологий</h2>
+<div class="grid2" style="flex:1;gap:24px">
+<div class="card hl rise" style="--i:0;background:#17385C;border-color:#24507E;padding:36px"><h3>① Информированное согласие</h3><p class="txt">До начала учебного года информировать учащихся и родителей и получить письменное согласие; несогласные не включаются в анализ эмоций</p></div>
+<div class="card hl rise" style="--i:1;background:#17385C;border-color:#24507E;padding:36px"><h3>② Только метки, без изображений лиц</h3><p class="txt">Распознавание эмоций выполняется на устройстве; платформа получает лишь категорию эмоции и время</p></div>
+<div class="card hl rise" style="--i:2;background:#17385C;border-color:#24507E;padding:36px"><h3>③ Только для поддержки</h3><p class="txt">Данные об эмоциях нельзя использовать для взысканий, поощрений или оценки успеваемости</p></div>
+<div class="card hl rise" style="--i:3;background:#17385C;border-color:#24507E;padding:36px"><h3>④ Разграничение доступа и журнал</h3><p class="txt">Минимальные права по ролям, каждый просмотр фиксируется; камеры в туалетах и спальнях запрещены</p></div>
+</div>
+<aside>Данные об эмоциях крайне чувствительны: если не обеспечить конфиденциальность, родители могут выступить против, и проект будет остановлен. В материалах Dahua есть пример из Сингапура: при расширении сети камер в школах более половины родителей и сотрудников выступили против, и продвинуть проект удалось только благодаря размытию лиц ИИ в реальном времени. При внедрении в Казахстане необходимо также соблюдать местный закон о персональных данных и их защите и хранить данные на территории страны. Рекомендуется создать группу по этике данных из представителей руководства, психологов и родителей.</aside>
+</section>
+
+<section id="roadmap">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">План внедрения</p>
+<h2>Сначала безопасность, затем психология</h2>
+<img class="wide-shot" style="height:200px" src="img/sc-stadium.jpg" alt="Школьный стадион, снятый панорамной камерой">
+<div class="grid4">
+<div class="card rise" style="--i:0"><p class="tag">Этап 1 · ок. 2 мес.</p><h3>Запуск базовой безопасности</h3><p class="txt">Обследование; ворота, периметр, крыша, коридоры; платформа и ситуационный центр</p></div>
+<div class="card rise" style="--i:1"><p class="tag">Этап 2 · ок. 1 мес.</p><h3 class="nw">ИИ-взаимодействие</h3><p class="txt">ИИ для площадки и столовой; оповещения и правила взаимодействия; учения</p></div>
+<div class="card teal rise" style="--i:2"><p class="tag">Этап 3 · ок. 1 семестра</p><h3>Пилот психологической безопасности</h3><p class="txt">1–2 курса; информированное согласие; личная норма, калибровка порогов</p></div>
+<div class="card hl rise" style="--i:3"><p class="tag">Этап 4 · постоянно</p><h3>Полное внедрение</h3><p class="txt">Всё заведение; интеграция с учебной системой и картами; тиражирование по области</p></div>
+</div>
+<aside>Модуль психологической безопасности обязательно нужно сначала испытать в пилотном режиме, по двум причинам. Во-первых, точность распознавания эмоций нужно проверить в реальных условиях конкретного заведения. Во-вторых, пороги оповещений психолог должен откалибровать с учётом реальной ситуации. После успешного пилота — внедрение во всём заведении. На этапе 4, когда решение отработано в одном заведении, оно тиражируется на другие учебные заведения области, а их данные сводятся в интерфейсе Управления образования. Интерфейс Управления в демо-системе показывает целевое состояние после внедрения по области; заведения и цифры условные.</aside>
+</section>
+
+<section id="outcomes" class="dark">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Цели проекта</p>
+<h2>Четыре измеримые цели</h2>
+<div class="grid4" style="align-items:start;margin-bottom:28px">
+<div class="rise" style="--i:0;display:flex;flex-direction:column"><p class="big">100%</p><p class="lead" style="color:var(--ink)">Видеоохват шести ключевых зон</p></div>
+<div class="rise" style="--i:1;display:flex;flex-direction:column"><p class="big">≤30 с</p><p class="lead" style="color:var(--ink)">Доставка оповещения об опасном событии</p></div>
+<div class="rise" style="--i:2;display:flex;flex-direction:column"><p class="big">≥90%</p><p class="lead" style="color:var(--ink)">Снижение ложных тревог на периметре</p></div>
+<div class="rise" style="--i:3;display:flex;flex-direction:column"><p class="big" style="color:var(--teal)">100%</p><p class="lead" style="color:var(--ink)">Психологических оповещений с закрытым циклом</p></div>
+</div>
+<img src="img/sc-iso-t.png" alt="Трёхмерная модель кампуса" style="width:1664px;height:300px;object-fit:contain;margin:0 0 16px 0">
+<p class="lead" style="font-size:24px">Целевые показатели, уточняются по итогам пилота. ИИ отсекает кошек, птиц и тени деревьев; по данным Dahua, с большой моделью ИИ ложных тревог на 92% меньше.</p>
+<aside>Четыре показателя отражают охват, скорость, точность и замкнутый цикл. Первые три — показатели базовой безопасности, последний — психологической. Все это целевые значения, окончательные результаты определит пилот.</aside>
+</section>
+
+<section id="case-cover">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Пример внедрения</p>
+<h2>Жамбылский политехнический колледж</h2>
+<div style="display:grid;grid-template-columns:960px 1fr;gap:32px;flex:1">
+<img src="img/case-sat.jpg" alt="Спутниковый снимок Жамбылского политехнического колледжа: слева вверху — П-образный главный учебный корпус, в центре — вытянутый учебный корпус, справа — стадион, слева внизу — общежитие" style="width:960px;height:634px;object-fit:cover;border-radius:18px;border:2px solid #3DA8FF;box-shadow:0 0 40px #3DA8FF44">
+<div style="display:flex;flex-direction:column;gap:18px">
+<div class="card rise" style="--i:0;padding:26px 30px"><p class="tag">Адрес</p><p class="txt" style="color:var(--ink)">Казахстан, г. Тараз, ул. Домалақ ана, 268</p></div>
+<div class="card rise" style="--i:1;padding:26px 30px"><p class="tag">Масштаб</p><p class="txt" style="color:var(--ink)">Около 1 600 человек; участок ок. 243 × 170 м, ограждение ок. 812 м, 3 входа</p></div>
+<div class="card rise" style="--i:2;padding:26px 30px"><p class="tag">Здания</p><p class="txt" style="color:var(--ink)">Корпус A — главный учебный (3 эт., спортзал и актовый зал), Б — учебно-производственный (2 эт.), В — общежитие (3 эт.), стадион и спортплощадка</p></div>
+<p class="sheet-note" style="margin:0">Спутниковый снимок: Google Earth, 19 апреля 2026 г. Размеры — по плану, предоставленному колледжем.</p>
+</div>
+</div>
+<aside>На следующих трёх слайдах решение показано на конкретном примере — Жамбылском политехническом колледже, чтобы применить предложенный подход к реальному учебному заведению. Колледж находится в Таразе, в нём около 1600 человек. Территория небольшая, примерно 243 на 170 метров, три основных здания: П-образный корпус A — главный учебный, в нём спортзал и актовый зал; вытянутый корпус Б в центре — учебно-производственный; корпус В слева внизу — общежитие. Справа — стадион. Спутниковый снимок взят из Google Earth, размеры и этажность зданий — по плану, предоставленному колледжем.</aside>
+</section>
+
+<section id="case-map">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Пример внедрения · схема размещения</p>
+<h2 style="margin:0 0 32px 0">29 камер снаружи, 45 внутри</h2>
+<div style="display:grid;grid-template-columns:1010px 1fr;gap:32px;flex:1">
+<img src="img/case-map2.jpg" alt="Схема размещения камер в Жамбылском политехническом колледже: красные точки по ограждению — камеры периметра, синие квадраты у дверей — камеры наружных дверей, во внутреннем дворе и на стадионе — по одной PTZ-камере" style="width:1010px;height:666px;object-fit:contain;border-radius:18px;border:2px solid #3DA8FF;box-shadow:0 0 40px #3DA8FF44">
+<div class="panel" style="padding:26px 30px">
+<p class="pt">Условные обозначения</p>
+<div class="arow"><p class="at"><span style="color:#FF4848">●</span> Красные точки: TiOC, периметр и входы</p><p class="ev" style="margin:0">15</p></div>
+<div class="arow"><p class="at"><span style="color:#2D8CFF">■</span> Синие квадраты: двери и площадки</p><p class="ev" style="margin:0">11</p></div>
+<div class="arow"><p class="at"><span style="color:#B060FF">◆</span> Фиолетовые ромбы: PTZ со слежением</p><p class="ev" style="margin:0">2</p></div>
+<div class="arow"><p class="at"><span style="color:#FFD028">★</span> Жёлтая звезда: поведенческая аналитика</p><p class="ev" style="margin:0">1</p></div>
+<div class="arow"><p class="at"><span style="color:#28C882">✚</span> Зелёные кресты: колонны вызова</p><p class="ev" style="margin:0">2</p></div>
+<div class="arow"><p class="at">Внутри: A — 29, Б — 8, В (общежитие) — 8</p><p class="ev" style="margin:0">45</p></div>
+<p class="sheet-note" style="margin:16px 0 0 0">Расположение условное, уточняется при обследовании. Скатная кровля — оборудование для крыши не требуется. Подложка: Google Earth.</p>
+</div>
+</div>
+<aside>Это схема размещения для Жамбылского политехнического колледжа, нанесённая на спутниковый снимок Google Earth. Синяя пунктирная линия — ограждение. Красные точки — камеры TiOC по периметру и на трёх входах, примерно одна на 65 метров, всего 15. Синие квадраты — камеры у основных наружных дверей корпусов и на площадках, всего 11. Фиолетовые ромбы — PTZ-камеры со слежением во внутреннем дворе и на стадионе. Жёлтая звезда — камера поведенческой аналитики на стадионе. Зелёные кресты — колонны экстренного вызова. 45 внутренних камер на схеме по отдельности не показаны: это купольные камеры в коридорах, двухобъективные камеры поведенческой аналитики на лестницах, камеры в столовой и классах. У колледжа скатная кровля, плоской крыши нет, поэтому оборудования для крыши на схеме нет. Расположение условное и будет уточнено после обследования.</aside>
+</section>
+
+<section id="case-bom">
+<img class="bgx" src="img/bg-tech.jpg" alt="">
+<p class="eyebrow">Пример внедрения · спецификация</p>
+<h2 style="margin:0 0 30px 0">74 камеры, 32 позиции оборудования</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+<table class="bom">
+<tr class="hd"><th style="width:44%">Камеры</th><th style="width:42%">Модель / серия</th><th style="width:14%;text-align:right">Кол-во</th></tr>
+<tr><td>Купольные WizSense</td><td>Серия WizSense</td><td style="text-align:right">24</td></tr>
+<tr><td>TiOC с активным сдерживанием</td><td>IPC-HFW3849T1-AS-PV-PRO</td><td style="text-align:right">15</td></tr>
+<tr><td>WizSense для наружных дверей</td><td>Серия WizSense 3</td><td style="text-align:right">11</td></tr>
+<tr><td>Стереокамеры аналитики</td><td>IPC-HDW8441X-BV-3D</td><td style="text-align:right">10</td></tr>
+<tr><td>Камеры распознавания эмоций</td><td>DH-SDT4A404-4F-QA</td><td style="text-align:right">6</td></tr>
+<tr><td>Двухобъективные с аналитикой</td><td>Двухобъективные WizMind 5</td><td style="text-align:right">2</td></tr>
+<tr><td>PTZ со слежением и сдерживанием</td><td>PTZ WizTracking</td><td style="text-align:right">2</td></tr>
+<tr><td>Камеры для кухни</td><td>Кухонная серия</td><td style="text-align:right">2</td></tr>
+<tr><td>«Рыбий глаз», счётчик людей</td><td>Fisheye / WizMind 5</td><td style="text-align:right">2</td></tr>
+</table>
+<table class="bom">
+<tr class="hd"><th style="width:44%">Прочее оборудование</th><th style="width:42%">Модель / серия</th><th style="width:14%;text-align:right">Кол-во</th></tr>
+<tr><td>Терминал распознавания лиц</td><td>Серия ASI6213S</td><td style="text-align:right">4</td></tr>
+<tr><td>Терминал посетителей, колонна вызова</td><td>Терминал / серия VTO</td><td style="text-align:right">3</td></tr>
+<tr><td>Сетевой видеорегистратор</td><td>NVR5432-EI (32 канала)</td><td style="text-align:right">3</td></tr>
+<tr><td>Жёсткие диски для видео</td><td>10 ТБ, хранение 30 дней</td><td style="text-align:right">12</td></tr>
+<tr><td>Платформа управления</td><td>DSS Express или DSS Pro</td><td style="text-align:right">1 компл.</td></tr>
+<tr><td>Панели LCD видеостены</td><td>LS550UDM-UF, 2×2</td><td style="text-align:right">4</td></tr>
+<tr><td>PoE-коммутаторы</td><td>4 × 24 порта, 4 × 8 портов (уличн.)</td><td style="text-align:right">8</td></tr>
+<tr><td>Платформа психологических данных</td><td>Заказная разработка</td><td style="text-align:right">1 компл.</td></tr>
+<tr><td>Отчёт директора и ролевые приложения</td><td>Заказная разработка</td><td style="text-align:right">1 компл.</td></tr>
+</table>
+</div>
+<ul style="flex:0 0 auto; margin:24px 0 0 0; padding:18px 36px 18px 76px; font-family:'Noto Sans', Arial, sans-serif; font-size:22px; line-height:1.45; background:#0c2242; border-left:6px solid #3da8ff; border-radius:12px; transform:translate(0, 8px)" class="band">
+    <li>Расчёт на ок. 1 600 человек, количество оценено по планам; кровля скатная — без оборудования для крыши; не включены транспорт, громкоговорящее оповещение, турникеты и дверные датчики.</li>
+    <li>При внедрении существующее оборудование интегрируется в систему, чтобы избежать повторных закупок.</li>
+  </ul>
+<aside>Это краткая спецификация для Жамбылского политехнического колледжа; полная спецификация с перечнем всех точек по корпусам и этажам — в файле Excel. Слева — 74 камеры: больше всего купольных WizSense для коридоров и камер TiOC для периметра — обе из экономичной серии. Дорогие стереокамеры поведенческой аналитики установлены только на лестницах, в спортзале и на спортплощадке. У колледжа скатная кровля, поэтому оборудование для крыши не предусмотрено. Камеры распознавания эмоций сначала устанавливаются в 6 классах в пилотном режиме. Справа — прочее оборудование: для хранения записей 30 дней предусмотрено 3 видеорегистратора и 12 жёстких дисков; 74 канала укладываются в возможности DSS Express, поэтому на первом этапе можно использовать Express; видеостена — из 4 LCD-панелей. Платформа психологических данных и ролевые приложения разрабатываются на заказ и не являются продуктами Dahua. Количество оценено по чертежам и будет уточнено после обследования; открытых цен найти не удалось, нужно запросить коммерческое предложение у дистрибьютора Dahua.</aside>
+</section>
+
+<section id="thanks" class="dark nofoot" style="justify-content:center">
+<img class="cover-bg" src="img/bg-campus.jpg" alt="">
+<div class="cover-shade"></div>
+<p class="eyebrow">Безопасность и спокойствие · Умный кампус на базе ИИ</p>
+<h1 class="cover-title">Спасибо за внимание</h1>
+<p class="cover-sub" style="margin:0 0 40px 0">Приглашаем опробовать демо-систему с разными ролями</p>
+<div class="card" style="width:1000px;padding:32px 40px">
+<p class="tag">Ссылка на демо-систему</p>
+<p class="txt" style="color:#FFFFFF;font-size:30px;margin:0 0 20px 0"><a href="https://dlliudi49-del.github.io/smart-campus-ru/demo.html" style="color:#7FC4FF">https://dlliudi49-del.github.io/smart-campus-ru/demo.html</a></p>
+<div style="display:flex;flex-direction:row;gap:64px">
+<div style="display:flex;flex-direction:column"><p class="tag">Логин</p><p class="txt" style="color:#FFFFFF;font-size:34px">admin</p></div>
+<div style="display:flex;flex-direction:column"><p class="tag">Пароль</p><p class="txt" style="color:#FFFFFF;font-size:34px">admin123</p></div>
+</div>
+</div>
+<p class="meta" style="bottom:99px;left:128px">Функции системы могут регулярно обновляться. Демо-доступ предназначен только для ознакомления; все цифры, люди и события в системе условные.</p>
+<aside>Благодарю за внимание. Демо-систему можно открыть прямо сейчас: после входа под демонстрационной учётной записью можно переключаться между пятью ролями — директор, ответственный за безопасность, психолог, ответственный за учебную работу и Управление образования. Все данные в системе условные; количество устройств соответствует спецификации Жамбылского политехнического колледжа.</aside>
+</section>
+
+</div>
+<div id="notes"></div>
+<div id="bar"></div>
+<script>
+const S=[...document.querySelectorAll('#stage > section')];
+let i=Math.max(0,Math.min(S.length-1,(parseInt(location.hash.slice(1))||1)-1));
+const stage=document.getElementById('stage'),bar=document.getElementById('bar'),notes=document.getElementById('notes');
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='scale('+k+') translate(-50%,-50%)';stage.style.transformOrigin='0 0';stage.style.transform='translate(-50%,-50%) scale('+k+')';stage.style.transformOrigin='center center';}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));S.forEach((s,j)=>s.style.counterSet='page '+(j+1));bar.textContent='← → листать · F полный экран · N заметки';const a=S[i].querySelector('aside');notes.textContent=a?a.textContent:'';history.replaceState(null,'','#'+(i+1));}
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key))show(i+1);else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key))show(i-1);else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}else if(e.key==='n'||e.key==='N'){notes.style.display=notes.style.display==='block'?'none':'block';}});
+addEventListener('click',e=>{if(e.target.closest('#notes'))return;show(e.clientX<innerWidth/3?i-1:i+1);});
+addEventListener('resize',fit);fit();show(i);
+</script>
+</body>
+</html>
