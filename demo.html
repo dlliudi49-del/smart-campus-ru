@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Безопасность и спокойствие · AI Умный кампус · Демо</title>
 <style>
-:root{--bg:#050B18;--bg2:#0A1E3A;--card:#0D1F3A;--panel:#07162B;--line:#1F4470;--line2:#2A6FB8;--ink:#EAF2FF;--soft:#9FB3CC;--mute:#6F87A6;--blue:#3DA8FF;--teal:#2DD4C8;--orange:#FF8A3D;--red:#FF5C5C;--yellow:#FFC83D;--green:#3DDC97;--lvb:#8CC3FF}
+:root{--bg:#FFFFFF;--bg2:#FFFFFF;--card:#FFFFFF;--panel:#F5F7FA;--line:#E3E8EF;--line2:#CBD3DE;--ink:#1B2330;--soft:#5B6675;--mute:#8A94A3;--blue:#2F6FED;--teal:#2F6FED;--orange:#E07B1A;--red:#DC3B45;--yellow:#D69A00;--green:#1E9E63;--lvb:#2F6FED}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Inter","Noto Sans",Arial,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,var(--bg),var(--bg2)) fixed;color:var(--ink);font-size:14px;line-height:1.55;overflow:hidden}
@@ -15,34 +15,34 @@ button{cursor:pointer}
 
 /* ---------- Каркас ---------- */
 .app{display:grid;grid-template-columns:240px 1fr;height:100vh}
-aside{background:rgba(5,14,30,.85);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:16px 12px;min-height:0}
+aside{background:rgba(255,255,255,.85);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:16px 12px;min-height:0}
 .logo{display:flex;align-items:center;gap:10px;padding:4px 6px 16px;border-bottom:1px solid var(--line)}
-.logo i{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#0E6BD6,#16C5B5);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:17px;box-shadow:0 0 18px rgba(61,168,255,.5)}
+.logo i{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#0E6BD6,#16C5B5);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:17px;box-shadow:0 0 18px rgba(47,111,237,.5)}
 .logo b{font-size:13px;letter-spacing:0;display:block;line-height:1.2}
 .logo span{font-size:11px;color:var(--soft)}
 nav{margin-top:14px;display:flex;flex-direction:column;gap:4px;flex:1}
 nav .cap{font-size:11px;color:var(--mute);padding:6px 10px 2px;letter-spacing:.3px}
 nav button{display:flex;align-items:center;gap:10px;background:transparent;border:1px solid transparent;border-radius:10px;padding:9px 10px;color:var(--soft);text-align:left;width:100%;line-height:1.25}
-nav button:hover{background:#0C2444;color:#fff}
-nav button.on{background:linear-gradient(90deg,rgba(14,76,146,.9),rgba(10,110,134,.45));color:#fff;font-weight:700;border-color:var(--line2);box-shadow:inset 3px 0 0 var(--blue)}
+nav button:hover{background:#EEF2F7;color:var(--ink)}
+nav button.on{background:linear-gradient(90deg,rgba(14,76,146,.9),rgba(10,110,134,.45));color:var(--ink);font-weight:700;border-color:var(--line2);box-shadow:inset 3px 0 0 var(--blue)}
 nav button em{margin-left:auto;font-style:normal;font-size:11px;background:var(--red);color:#fff;border-radius:10px;padding:0 7px;font-weight:700}
 .me{border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;gap:10px;align-items:center;background:var(--panel)}
-.me .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:18px;background:#12305A;border:1px solid var(--line2);flex:none}
+.me .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:18px;background:#E9EEF5;border:1px solid var(--line2);flex:none}
 .me b{display:block;font-size:13px}.me span{font-size:11px;color:var(--soft)}
 .scope{margin-top:10px;font-size:11px;color:var(--soft);border:1px dashed var(--line2);border-radius:10px;padding:8px 10px;line-height:1.5}
 .scope b{color:var(--teal);font-weight:600}
 
 .main{display:flex;flex-direction:column;min-width:0;min-height:0}
-.top{display:flex;align-items:center;gap:14px;padding:10px 20px;border-bottom:1px solid var(--line);background:rgba(5,14,30,.6);flex-wrap:wrap}
-.top h1{font-size:18px;margin:0;font-weight:800;letter-spacing:0;text-shadow:0 0 22px rgba(61,168,255,.55);white-space:nowrap}
+.top{display:flex;align-items:center;gap:14px;padding:10px 20px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.6);flex-wrap:wrap}
+.top h1{font-size:18px;margin:0;font-weight:800;letter-spacing:0;white-space:nowrap}
 .top .sub{color:var(--soft);font-size:12px;white-space:nowrap}
 .sp{flex:1}
 .badge{font-size:11px;padding:2px 9px;border-radius:20px;border:1px solid var(--orange);color:var(--orange);white-space:nowrap}
 .roles{display:flex;border:1px solid var(--line2);border-radius:10px;overflow:hidden;background:var(--panel)}
 .roles button{background:transparent;border:0;padding:7px 10px;font-size:13px;color:var(--soft);white-space:nowrap;border-right:1px solid var(--line)}
 .roles button:last-child{border-right:0}
-.roles button:hover{color:#fff;background:#0C2444}
-.roles button.on{background:linear-gradient(135deg,#0E4C92,#0A6E86);color:#fff;font-weight:700}
+.roles button:hover{color:var(--ink);background:#EEF2F7}
+.roles button.on{background:linear-gradient(135deg,#0E4C92,#0A6E86);color:var(--ink);font-weight:700}
 .clock{font-variant-numeric:tabular-nums;color:var(--teal);font-size:13px;white-space:nowrap}
 .view{flex:1;overflow:auto;padding:16px 20px 28px;min-height:0}
 .view.fade>*{animation:in .35s ease both}
@@ -51,9 +51,9 @@ nav button em{margin-left:auto;font-style:normal;font-size:11px;background:var(-
 /* ---------- Общие компоненты ---------- */
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:14px}
 .kpi{background:var(--panel);border:1px solid var(--line2);border-radius:14px;padding:13px 16px;position:relative;overflow:hidden}
-.kpi::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(61,168,255,.22),transparent 70%)}
-.kpi .v{font-size:32px;font-weight:800;line-height:1.15;color:var(--ink);text-shadow:0 0 20px rgba(61,168,255,.6);font-variant-numeric:tabular-nums}
-.kpi .v small{font-size:14px;font-weight:600;color:var(--soft);margin-left:2px;text-shadow:none}
+.kpi::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(47,111,237,.22),transparent 70%)}
+.kpi .v{font-size:32px;font-weight:800;line-height:1.15;color:var(--ink);font-variant-numeric:tabular-nums}
+.kpi .v small{font-size:14px;font-weight:600;color:var(--soft);margin-left:2px;}
 .kpi .k{color:var(--soft);font-size:12px}
 .kpi .d{font-size:11px;margin-top:3px;color:var(--soft)}
 .good{color:var(--green)}.bad{color:var(--orange)}
@@ -67,40 +67,40 @@ nav button em{margin-left:auto;font-style:normal;font-size:11px;background:var(-
 .panel h2 .r{margin-left:auto;display:flex;gap:8px;align-items:center}
 .hint{color:var(--soft);font-size:12px}
 .btn{background:var(--card);border:1px solid var(--line2);border-radius:8px;padding:5px 12px;font-size:13px;white-space:nowrap}
-.btn:hover{border-color:var(--blue);color:#fff;background:#12305A}
+.btn:hover{border-color:var(--blue);color:var(--ink);background:#E9EEF5}
 .btn.pri{background:linear-gradient(135deg,#0E4C92,#0A6E86);border-color:var(--blue);font-weight:600}
-.btn.warn{border-color:var(--red);color:#FFB3B3}
+.btn.warn{border-color:var(--red);color:#B4232D}
 .btn:focus-visible,nav button:focus-visible,.roles button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
 select,input[type=text]{background:var(--card);border:1px solid var(--line2);border-radius:8px;padding:6px 10px}
 table{width:100%;border-collapse:collapse}
 th{font-size:12px;color:var(--soft);text-align:left;font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
-td{padding:8px;border-bottom:1px solid #12305A;vertical-align:middle}
-tr.click{cursor:pointer}tr.click:hover,tr.on{background:#0F2B4F}
+td{padding:8px;border-bottom:1px solid #E9EEF5;vertical-align:middle}
+tr.click{cursor:pointer}tr.click:hover,tr.on{background:#EEF3FA}
 td img{width:78px;height:46px;object-fit:cover;border-radius:6px;display:block;border:1px solid var(--line2)}
 .tr{text-align:right;font-variant-numeric:tabular-nums}
 .tag{font-size:12px;padding:1px 9px;border-radius:20px;white-space:nowrap;display:inline-block}
-.s-ok{background:#0F3A2A;color:var(--green)}.s-go{background:#4D3410;color:#FFC078}.s-new{background:#5A1A1A;color:#FFB3B3}.s-plan{background:#1A2C4A;color:var(--soft)}
-.p-h{background:#5A1A1A;color:#FFB3B3}.p-m{background:#4D3410;color:#FFC078}.p-l{background:#12305A;color:#A9D4FF}
-.lv-b{background:#12305A;color:var(--lvb)}.lv-y{background:#4A3C0C;color:var(--yellow)}.lv-o{background:#4D2A10;color:#FFB07A}.lv-r{background:#5A1A1A;color:#FFB3B3}
+.s-ok{background:rgba(30,158,99,.15);color:var(--green)}.s-go{background:rgba(224,123,26,.16);color:#A85A0A}.s-new{background:rgba(220,59,69,.16);color:#B4232D}.s-plan{background:#E9EEF5;color:var(--soft)}
+.p-h{background:rgba(220,59,69,.16);color:#B4232D}.p-m{background:rgba(224,123,26,.16);color:#A85A0A}.p-l{background:#E9EEF5;color:#2456B8}
+.lv-b{background:#E9EEF5;color:var(--lvb)}.lv-y{background:rgba(214,154,0,.16);color:var(--yellow)}.lv-o{background:rgba(224,123,26,.16);color:#A85A0A}.lv-r{background:rgba(220,59,69,.16);color:#B4232D}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
 
 /* Графики */
 svg.ch{width:100%;display:block;overflow:visible}
 svg.ch text{fill:var(--soft);font-size:11px}
 svg.ch .val{fill:var(--ink);font-size:11px;font-weight:600}
-svg.ch .grid{stroke:#14335C;stroke-width:1}
+svg.ch .grid{stroke:#E3E8EF;stroke-width:1}
 .legend{display:flex;gap:14px;font-size:12px;color:var(--soft);flex-wrap:wrap;margin-bottom:4px}
 .legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
 .hb{display:grid;grid-template-columns:var(--lw,72px) 1fr 44px;gap:10px;align-items:center;padding:5px 6px;border-radius:8px;border:1px solid transparent}
-.hb.click{cursor:pointer}.hb.click:hover,.hb.on{background:#0F2B4F;border-color:var(--line2)}
-.hb .t{height:8px;background:#12305A;border-radius:4px;overflow:hidden}
+.hb.click{cursor:pointer}.hb.click:hover,.hb.on{background:#EEF3FA;border-color:var(--line2)}
+.hb .t{height:8px;background:#E9EEF5;border-radius:4px;overflow:hidden}
 .hb .t i{display:block;height:100%;border-radius:0 4px 4px 0;background:var(--blue);transition:width .6s}
 .hb.hot .t i{background:var(--red)}
 .hb b{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
 .hb span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stack{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:2px;background:var(--panel)}
 .stack i{display:block;height:100%}
-#tip{position:fixed;z-index:99;pointer-events:none;background:#0B2140;border:1px solid var(--line2);border-radius:8px;padding:6px 10px;font-size:12px;box-shadow:0 6px 20px rgba(0,0,0,.5);display:none;max-width:260px}
+#tip{position:fixed;z-index:99;pointer-events:none;background:#FFFFFF;border:1px solid var(--line2);border-radius:8px;padding:6px 10px;font-size:12px;box-shadow:0 6px 20px rgba(20,28,40,.14);display:none;max-width:260px}
 #tip b{font-variant-numeric:tabular-nums}
 
 .lv4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
@@ -110,16 +110,16 @@ svg.ch .grid{stroke:#14335C;stroke-width:1}
 .lock{font-size:12px;color:var(--soft);border:1px dashed var(--line2);border-radius:10px;padding:8px 10px;margin-top:10px}
 .list{display:flex;flex-direction:column;gap:8px}
 .item{border:1px solid var(--line);border-radius:10px;padding:9px 11px;background:var(--card);display:flex;gap:10px;align-items:center}
-.item.click{cursor:pointer}.item.click:hover,.item.on{border-color:var(--blue);background:#0F2B4F}
+.item.click{cursor:pointer}.item.click:hover,.item.on{border-color:var(--blue);background:#EEF3FA}
 .item .g{flex:1;min-width:0}.item .g b{display:block}.item .g span{font-size:12px;color:var(--soft)}
 .item.flash{animation:flash 1.6s ease}
-@keyframes flash{0%{background:#5A1A1A;border-color:var(--red)}100%{background:var(--card)}}
+@keyframes flash{0%{background:rgba(220,59,69,.16);border-color:var(--red)}100%{background:var(--card)}}
 .steps{display:flex;gap:0;margin:6px 0 2px}
 .steps div{flex:1;text-align:center;font-size:12px;color:var(--mute);position:relative;padding-top:22px}
-.steps div::before{content:"";position:absolute;top:6px;left:0;right:0;height:2px;background:#14335C}
-.steps div::after{content:"";position:absolute;top:1px;left:50%;margin-left:-6px;width:12px;height:12px;border-radius:50%;background:#14335C;border:2px solid var(--panel)}
+.steps div::before{content:"";position:absolute;top:6px;left:0;right:0;height:2px;background:#E3E8EF}
+.steps div::after{content:"";position:absolute;top:1px;left:50%;margin-left:-6px;width:12px;height:12px;border-radius:50%;background:#E3E8EF;border:2px solid var(--panel)}
 .steps div.done{color:var(--soft)}.steps div.done::before,.steps div.done::after{background:var(--teal)}
-.steps div.now{color:#fff;font-weight:700}.steps div.now::after{background:var(--blue);box-shadow:0 0 0 4px rgba(61,168,255,.3)}
+.steps div.now{color:var(--ink);font-weight:700}.steps div.now::after{background:var(--blue);box-shadow:0 0 0 4px rgba(47,111,237,.3)}
 .tl{list-style:none;margin:0;padding:0}
 .tl li{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:5px 0 5px 14px;border-left:2px solid var(--line2);position:relative;font-size:13px}
 .tl li::before{content:"";position:absolute;left:-5px;top:11px;width:8px;height:8px;border-radius:50%;background:var(--teal)}
@@ -133,18 +133,18 @@ svg.ch .grid{stroke:#14335C;stroke-width:1}
 .cam .rec{position:absolute;top:6px;left:8px;font-size:10px;color:#fff;background:rgba(0,0,0,.5);padding:0 6px;border-radius:4px}
 .cam .rec::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);margin-right:4px;animation:blink 1s infinite}
 @keyframes blink{50%{opacity:.2}}
-.box{position:absolute;border:2px solid var(--red);box-shadow:0 0 10px rgba(255,92,92,.8);border-radius:3px}
+.box{position:absolute;border:2px solid var(--red);box-shadow:0 0 10px rgba(220,59,69,.8);border-radius:3px}
 .box span{position:absolute;top:-19px;left:-2px;background:var(--red);color:#fff;font-size:10px;padding:0 5px;white-space:nowrap;border-radius:2px}
-.cam.alarm{border-color:var(--red);box-shadow:0 0 16px rgba(255,92,92,.6)}
-.cam::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(61,168,255,.04) 3px 4px);pointer-events:none}
+.cam.alarm{border-color:var(--red);box-shadow:0 0 16px rgba(220,59,69,.6)}
+.cam::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(47,111,237,.04) 3px 4px);pointer-events:none}
 svg.map{width:100%;display:block}
-svg.map .z{fill:#0D274A;stroke:var(--line2);stroke-width:1.5;cursor:pointer;transition:fill .3s}
-svg.map g:hover .z{fill:#12386A}
+svg.map .z{fill:#FFFFFF;stroke:var(--line2);stroke-width:1.5;cursor:pointer;transition:fill .3s}
+svg.map g:hover .z{fill:#E3E8EF}
 svg.map text{fill:var(--ink);font-size:13px;text-anchor:middle;pointer-events:none}
 svg.map text.s{fill:var(--soft);font-size:10px}
 svg.map .camdot{fill:var(--teal)}
-svg.map g.alarm .z{fill:#4A1620;stroke:var(--red);animation:zp 1.1s infinite}
-@keyframes zp{50%{fill:#6B1B28}}
+svg.map g.alarm .z{fill:#FDE3E5;stroke:var(--red);animation:zp 1.1s infinite}
+@keyframes zp{50%{fill:#F9C9CD}}
 svg.map .ring{fill:none;stroke:var(--red);stroke-width:2;opacity:0}
 svg.map g.alarm .ring{animation:ring 1.4s infinite}
 @keyframes ring{0%{r:4;opacity:.9}100%{r:26;opacity:0}}
@@ -157,18 +157,18 @@ svg.map .bub.off{opacity:.3}
 .vbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
 .seg2{display:flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
 .seg2 button{background:transparent;border:0;padding:5px 12px;color:var(--soft);font-size:13px}
-.seg2 button.on{background:linear-gradient(135deg,#0E4C92,#0A6E86);color:#fff;font-weight:700}
+.seg2 button.on{background:linear-gradient(135deg,#0E4C92,#0A6E86);color:var(--ink);font-weight:700}
 .vgrid{display:grid;gap:6px;background:#02060E;padding:6px;border-radius:10px;border:1px solid var(--line)}
 .vgrid.g1{grid-template-columns:1fr}.vgrid.g4{grid-template-columns:repeat(2,1fr)}.vgrid.g9{grid-template-columns:repeat(3,1fr)}
 .vgrid:fullscreen{align-content:center;padding:10px}
-.vw{position:relative;aspect-ratio:16/9;background:#000;border:2px solid #12305A;border-radius:6px;overflow:hidden;cursor:pointer;display:grid;place-items:center;color:var(--mute);font-size:12px}
-.vw.sel{border-color:var(--blue);box-shadow:0 0 14px rgba(61,168,255,.55)}
+.vw{position:relative;aspect-ratio:16/9;background:#000;border:2px solid #E9EEF5;border-radius:6px;overflow:hidden;cursor:pointer;display:grid;place-items:center;color:var(--mute);font-size:12px}
+.vw.sel{border-color:var(--blue);box-shadow:0 0 14px rgba(47,111,237,.55)}
 .vw.alarm{border-color:var(--red)}
 .vw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 16s ease-in-out infinite alternate;transition:transform .5s}
 .vw.ptz img{animation:none}
 .vw.pb img{filter:saturate(.75)}
 @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.09) translate(-1.5%,1%)}}
-.vw::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(61,168,255,.035) 3px 4px);pointer-events:none}
+.vw::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(47,111,237,.035) 3px 4px);pointer-events:none}
 .vw .rec{position:absolute;top:6px;right:8px;font-size:10px;color:#fff;background:rgba(0,0,0,.55);padding:0 6px;border-radius:4px;z-index:1}
 .vw .rec::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);margin-right:4px;animation:blink 1s infinite}
 .vw.pb .rec::before{background:var(--yellow);animation:none}
@@ -176,20 +176,20 @@ svg.map .bub.off{opacity:.3}
 .vw .ai{position:absolute;left:6px;bottom:6px;max-width:calc(100% - 12px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px;color:var(--teal);background:rgba(0,0,0,.55);padding:0 6px;border-radius:4px;z-index:1}
 .ctree .cap{font-size:11px;color:var(--mute);margin:8px 0 2px;letter-spacing:.3px}
 .ctree button{display:flex;align-items:center;gap:6px;width:100%;text-align:left;background:transparent;border:1px solid transparent;border-radius:8px;padding:5px 8px;font-size:13px;color:var(--soft)}
-.ctree button:hover{background:#0C2444;color:#fff}.ctree button.on{border-color:var(--line2);background:#0F2B4F;color:#fff}
+.ctree button:hover{background:#EEF2F7;color:var(--ink)}.ctree button.on{border-color:var(--line2);background:#EEF3FA;color:var(--ink)}
 .ctree button i{width:7px;height:7px;border-radius:50%;background:var(--green);flex:none}.ctree button.off i{background:var(--mute)}
 .pad{display:grid;grid-template-columns:repeat(3,40px);gap:4px;justify-content:center;margin:6px 0}
-.pad button{height:36px;border-radius:8px;background:var(--card);border:1px solid var(--line2)}.pad button:hover{border-color:var(--blue);background:#12305A}
-.tlb{position:relative;height:34px;background:#0A1B33;border:1px solid var(--line);border-radius:6px;cursor:pointer;margin-top:10px}
-.tlb .rg{position:absolute;top:10px;height:14px;background:rgba(61,168,255,.45);border-radius:3px}
+.pad button{height:36px;border-radius:8px;background:var(--card);border:1px solid var(--line2)}.pad button:hover{border-color:var(--blue);background:#E9EEF5}
+.tlb{position:relative;height:34px;background:#E9EEF5;border:1px solid var(--line);border-radius:6px;cursor:pointer;margin-top:10px}
+.tlb .rg{position:absolute;top:10px;height:14px;background:rgba(47,111,237,.45);border-radius:3px}
 .tlb .mk{position:absolute;top:2px;width:10px;height:30px;margin-left:-5px;background:var(--red);border-radius:3px;opacity:.9}
-.tlb .ph{position:absolute;top:-4px;bottom:-4px;width:2px;background:#fff;box-shadow:0 0 8px #fff;pointer-events:none}
+.tlb .ph{position:absolute;top:-4px;bottom:-4px;width:2px;background:#1B2330;pointer-events:none}
 .tlh{display:flex;justify-content:space-between;font-size:10px;color:var(--mute);margin-top:3px;font-variant-numeric:tabular-nums}
 
 /* Модальные окна и уведомления */
-.mask{position:fixed;inset:0;background:rgba(2,6,14,.75);backdrop-filter:blur(3px);display:none;z-index:50;align-items:center;justify-content:center;padding:20px}
+.mask{position:fixed;inset:0;background:rgba(20,28,40,.45);backdrop-filter:blur(3px);display:none;z-index:50;align-items:center;justify-content:center;padding:20px}
 .mask.on{display:flex}
-.modal{background:var(--panel);border:1px solid var(--line2);border-radius:16px;max-width:980px;width:100%;max-height:92vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 40px rgba(61,168,255,.15)}
+.modal{background:var(--panel);border:1px solid var(--line2);border-radius:16px;max-width:980px;width:100%;max-height:92vh;overflow:auto;box-shadow:0 20px 60px rgba(20,28,40,.2),0 0 40px rgba(47,111,237,.15)}
 .modal header{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .modal header h3{margin:0;font-size:17px}
 .modal .bd{padding:16px 18px;display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
@@ -202,27 +202,174 @@ svg.map .bub.off{opacity:.3}
 .kv dt{color:var(--soft)}.kv dd{margin:0}
 .modal footer{display:flex;gap:8px;justify-content:flex-end;padding:12px 18px;border-top:1px solid var(--line);flex-wrap:wrap}
 #toast{position:fixed;right:20px;top:66px;z-index:80;display:flex;flex-direction:column;gap:8px}
-#toast div{background:#0B2140;border:1px solid var(--line2);border-left:4px solid var(--teal);border-radius:10px;padding:9px 14px;font-size:13px;box-shadow:0 8px 24px rgba(0,0,0,.5);animation:in .3s ease;max-width:340px}
+#toast div{background:#FFFFFF;border:1px solid var(--line2);border-left:4px solid var(--teal);border-radius:10px;padding:9px 14px;font-size:13px;box-shadow:0 8px 24px rgba(20,28,40,.14);animation:in .3s ease;max-width:340px}
 #toast div.red{border-left-color:var(--red)}
 
 /* Вход */
-.gate{position:fixed;inset:0;z-index:60;background:linear-gradient(rgba(5,11,24,.82),rgba(5,11,24,.95)),url('img/bg-campus.jpg') center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;overflow:auto}
+.gate{position:fixed;inset:0;z-index:60;background:linear-gradient(rgba(255,255,255,.86),rgba(255,255,255,.97)),url('img/bg-campus.jpg') center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;overflow:auto}
 .gate.off{display:none}
-.gate h1{font-size:36px;margin:0;letter-spacing:.5px;line-height:1.2;text-shadow:0 0 36px rgba(61,168,255,.8);text-align:center}
+.gate h1{font-size:36px;margin:0;letter-spacing:.5px;line-height:1.2;text-align:center}
 .gate p{color:var(--soft);margin:8px 0 28px;font-size:15px;text-align:center}
 .cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;max-width:1180px;width:100%}
 @media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}}
-.rc{background:rgba(7,22,43,.85);border:1px solid var(--line2);border-radius:16px;padding:20px 16px;text-align:left;transition:.25s;display:flex;flex-direction:column;gap:6px}
-.rc:hover{transform:translateY(-6px);border-color:var(--blue);box-shadow:0 12px 36px rgba(61,168,255,.3)}
+.rc{background:rgba(255,255,255,.85);border:1px solid var(--line2);border-radius:16px;padding:20px 16px;text-align:left;transition:.25s;display:flex;flex-direction:column;gap:6px}
+.rc:hover{transform:translateY(-6px);border-color:var(--blue);box-shadow:0 12px 36px rgba(47,111,237,.3)}
 .rc .ic{font-size:34px}.rc b{font-size:18px}.rc span{font-size:12px;color:var(--soft);line-height:1.6}
 .rc em{font-style:normal;font-size:12px;color:var(--teal);margin-top:6px}
-.login{width:360px;max-width:100%;background:rgba(7,22,43,.88);border:1px solid var(--line2);border-radius:16px;padding:26px 26px 22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 12px 40px rgba(0,0,0,.5),0 0 40px rgba(61,168,255,.15)}
+.login{width:360px;max-width:100%;background:rgba(255,255,255,.88);border:1px solid var(--line2);border-radius:16px;padding:26px 26px 22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 12px 40px rgba(20,28,40,.12),0 0 40px rgba(47,111,237,.15)}
 .login label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--soft)}
 .login input{padding:10px 12px;font-size:15px;color:var(--ink);width:100%;background:var(--card);border:1px solid var(--line2);border-radius:8px}
 .login .btn{padding:10px;font-size:15px;letter-spacing:.5px}
-.login .err{color:#FFB3B3;font-size:13px;min-height:18px}
+.login .err{color:#B4232D;font-size:13px;min-height:18px}
 [hidden]{display:none!important}
 .gate small{margin-top:24px;color:var(--mute)}
+
+body{background:var(--bg)}
+.app{grid-template-columns:208px 1fr}
+aside{background:#F8FAFC;padding:18px 12px}
+.logo{border-bottom:0;padding:2px 8px 10px}
+.logo i{box-shadow:none;background:var(--blue);color:#FFFFFF;border-radius:8px;width:32px;height:32px;font-size:15px}
+.logo b{letter-spacing:0}
+nav{gap:2px;margin-top:0}
+nav .cap{margin-top:14px;letter-spacing:0}
+nav button{border:0;border-radius:8px;padding:8px 10px}
+nav button.on{background:#E9EEF5;border:0;box-shadow:inset 3px 0 0 var(--blue)}
+.me{border:0;background:transparent;padding:8px}
+.me .av{width:32px;height:32px;font-size:14px;font-weight:700;border:0;background:#E9EEF5;color:var(--blue)}
+.scope{border:0;border-top:1px solid var(--line);border-radius:0;margin-top:6px;padding:10px 8px 0}
+.scope summary{cursor:pointer;color:var(--soft)}
+.scope summary:hover{color:var(--ink)}
+.scope div{margin-top:6px}
+.top{background:transparent;padding:14px 28px;gap:12px}
+.top h1{font-size:20px;letter-spacing:0}
+.badge{border-color:var(--line2);color:var(--soft)}
+.clock{color:var(--soft);font-size:12px}
+.roles{border-color:var(--line);border-radius:8px;background:transparent}
+.roles button{padding:6px 13px}
+.roles button.on,.seg2 button.on{background:var(--blue);color:#FFFFFF;font-weight:700}
+.view{padding:20px 28px 40px}
+.kpis,.row{gap:16px;margin-bottom:16px}
+.kpi{border:0;border-radius:12px;padding:16px 18px}
+.kpi::after{display:none}
+.kpi .v{font-size:30px}
+.kpi.warn{box-shadow:inset 0 3px 0 var(--yellow)}
+.kpi.warn .v{color:var(--yellow)}
+.kpi.bad{box-shadow:inset 0 3px 0 var(--red);background:#FDECEE}
+.kpi.bad .v{color:var(--red)}
+.kpi .d b{color:var(--red)}
+.panel{border:0;border-radius:12px;padding:18px 20px}
+.panel h2{margin-bottom:12px}
+.panel h2::before{display:none}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+.btn.pri:hover{background:#1F5AD0;color:#FFFFFF}
+.cam::after,.vw::after{display:none}
+.vw.sel{box-shadow:none}
+.cam.alarm{box-shadow:none}
+.modal{box-shadow:0 20px 60px rgba(20,28,40,.2)}
+.login{box-shadow:0 12px 40px rgba(20,28,40,.12)}
+.login .btn{letter-spacing:2px}
+.gate h1{font-size:34px;letter-spacing:1px}
+.rc{padding:18px 16px}
+.rc:hover{box-shadow:none}
+.lock{border:0;border-left:2px solid var(--line2);border-radius:0;padding:2px 0 2px 10px}
+
+tr.hot{background:rgba(220,59,69,.08)}
+tr.hot td:first-child{box-shadow:inset 3px 0 0 var(--red)}
+.item.hot{border-color:var(--red);background:rgba(220,59,69,.08)}
+
+.attn{border:1px solid rgba(220,59,69,.5);background:rgba(220,59,69,.07);border-radius:12px;padding:14px 16px;margin-bottom:16px}
+.attn.mild{border-color:rgba(224,123,26,.5);background:rgba(224,123,26,.06)}
+.attn.ok{border-color:rgba(30,158,99,.4);background:rgba(30,158,99,.06);color:var(--green);font-weight:600}
+.attn h2{font-size:15px;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.attn h2 em{font-style:normal;font-size:12px;background:var(--red);color:#fff;border-radius:10px;padding:0 8px;font-weight:700}
+.attn.mild h2 em{background:var(--orange);color:#FFFFFF}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--red);animation:pulse 1.4s infinite;flex:none}
+.attn.mild .pulse{background:var(--orange);animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(220,59,69,.7)}100%{box-shadow:0 0 0 10px rgba(220,59,69,0)}}
+.attn-list{display:grid;gap:8px}
+.at{display:flex;align-items:center;gap:14px;background:var(--panel);border-radius:10px;padding:10px 14px;border-left:4px solid var(--yellow);min-width:0}
+.at .lvl{font-size:12px;font-weight:700;flex:none;width:32px;color:var(--yellow)}
+.at.a-r{border-left-color:var(--red)}.at.a-r .lvl{color:var(--red)}
+.at.a-o{border-left-color:var(--orange)}.at.a-o .lvl{color:var(--orange)}
+.at.a-d{border-left-color:var(--green);opacity:.7}.at.a-d .lvl{color:var(--green)}
+.at .g{flex:1;min-width:0}
+.at .g b{display:block}
+.at .g span{font-size:12px;color:var(--soft)}
+.at .go{font-size:13px;color:var(--blue);white-space:nowrap;font-weight:600}
+.at.click{cursor:pointer}
+.at.click:hover{background:#E9EEF5}
+.at:focus-visible,.tabs button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 14px;color:var(--soft)}
+.tabs button:hover{color:var(--ink)}
+.tabs button.on{color:var(--ink);font-weight:700;border-bottom-color:var(--blue)}
+.tabs em{font-style:normal;font-size:11px;background:var(--red);color:#fff;border-radius:10px;padding:0 7px;font-weight:700;margin-left:4px}
+
+.rep{max-width:980px;margin:0 auto;background:var(--panel);border-radius:14px;padding:28px 32px}
+.rep-h{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;margin-bottom:18px}
+.rep-h h2{margin:0 0 2px;font-size:22px}
+.verdict{display:flex;gap:16px;align-items:center;border:1px solid;border-radius:12px;padding:16px 18px;margin-bottom:26px}
+.verdict span{flex:none;font-weight:800;font-size:13px;padding:4px 12px;border-radius:20px;color:#FFFFFF;white-space:nowrap}
+.verdict p{margin:0;font-size:17px;line-height:1.6}
+.verdict p b{color:var(--ink);background:linear-gradient(transparent 62%,rgba(214,154,0,.4) 62%)}
+.verdict.ok{border-color:rgba(30,158,99,.45);background:rgba(30,158,99,.07)}.verdict.ok span{background:var(--green)}
+.verdict.warn{border-color:rgba(214,154,0,.5);background:rgba(214,154,0,.07)}.verdict.warn span{background:var(--yellow)}
+.verdict.bad{border-color:rgba(220,59,69,.55);background:rgba(220,59,69,.09)}.verdict.bad span{background:var(--red);color:#fff}
+.verdict.bad p b{background:linear-gradient(transparent 62%,rgba(220,59,69,.45) 62%)}
+.rep section{margin-bottom:26px}
+.rep h3{font-size:15px;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.rep h3 i{font-style:normal;width:22px;height:22px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;font-size:12px;color:var(--blue);flex:none}
+.rep .kpi,.rep .at{background:var(--card)}
+.rep .kpis{margin-bottom:0}
+.rep .row{margin-bottom:10px}
+.next{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.next li{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:8px 12px;background:var(--card);border-radius:8px}
+.next li b{color:var(--teal);font-weight:600}
+@media(max-width:700px){.verdict{flex-direction:column;align-items:flex-start}.next li{grid-template-columns:1fr;gap:2px}.rep{padding:20px 16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{body{overflow:visible;background:#fff}aside,.top,#toast,.rep-h .btn{display:none!important}.app{display:block;height:auto}.view{overflow:visible;padding:0}}
+
+.vgrid.g16{grid-template-columns:repeat(4,1fr);gap:4px}
+.vgrid.g16 .ai{display:none}
+.vgrid.g16 .osd2,.vgrid.g16 .rec{font-size:10px;padding:0 4px}
+.ctree{max-height:calc(100vh - 110px);overflow:auto}
+.vw img,.cam img{filter:saturate(.82) contrast(1.06) brightness(.97)}
+.vgrid.g9 .osd2,.vgrid.g16 .osd2{max-width:calc(100% - 12px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vgrid.g9 .rec,.vgrid.g16 .rec{top:auto;bottom:6px}
+:root{color-scheme:light}
+.shot .osd,.cam .lb{color:#fff}
+.at{background:var(--card)}
+.panel .item,.rep .kpi,.rep .next li{border:1px solid var(--line)}
+.rep .at{box-shadow:0 0 0 1px var(--line)}
+.vw .ai{color:#A9C8FF}
+.kpi,.panel,.rep{border:1px solid var(--line)}
+.kpi.bad,.kpi.warn{border-color:transparent}
+.verdict span,.attn.mild h2 em{color:#fff}
+.kpi.warn .v{color:#B07A00}.at .lvl{color:#B07A00}
+svg.map text{fill:var(--ink)}
+.attn,.attn.mild{border:1px solid var(--line);background:var(--card);padding:0;overflow:hidden}
+.attn h2{margin:0;padding:14px 18px 12px;font-size:15px;gap:10px}
+.attn h2 small{font-weight:400;font-size:12px;color:var(--soft)}
+.attn h2 small b{color:var(--red);font-weight:600}
+.attn-list{gap:0}
+.at{border-left:0;border-radius:0;border-top:1px solid var(--line);padding:12px 18px;gap:14px}
+.at.click:hover{background:#F5F7FA}
+.at .lvl{width:auto;min-width:44px;text-align:center;font-size:12px;font-weight:600;padding:2px 0;border-radius:20px;background:#EEF1F5;color:var(--soft)}
+.at.a-r .lvl{background:var(--red);color:#fff}
+.at.a-o .lvl{background:rgba(224,123,26,.14);color:#A85A0A}
+.at.a-d .lvl{background:rgba(30,158,99,.14);color:#1E9E63}
+.at .go{border:1px solid var(--line2);border-radius:8px;padding:4px 14px;font-size:13px;font-weight:500;color:var(--ink);background:var(--card)}
+.at.click:hover .go{border-color:var(--blue);color:var(--blue)}
+.at.a-r .go{background:var(--blue);border-color:var(--blue);color:#fff}
+.at.a-r.click:hover .go{color:#fff}
+.attn.ok{padding:14px 18px;color:#1E9E63}
+.rep .attn-list{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.rep .at{box-shadow:none}
+.rep .attn-list .at:first-child{border-top:0}
+.bub+text{fill:#fff}
+.at .lvl{min-width:92px;padding:2px 8px}
+.tabs button,.roles button{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -238,7 +385,7 @@ svg.map .bub.off{opacity:.3}
   </form>
   <div class="cards" id="cards" hidden></div>
   <button class="btn" id="lout" data-act="logout" hidden style="margin-top:18px">Выйти из системы</button>
-  <small>Демо-система · все цифры, люди и события условные, изображения взяты из материалов Dahua</small>
+  <small>Демо-система · все цифры, люди и события условные, изображения условные</small>
 </div>
 
 <div class="app">
@@ -246,7 +393,7 @@ svg.map .bub.off{opacity:.3}
     <div class="logo"><i>AI</i><div><b>Безопасность и спокойствие</b><span>AI Умный кампус</span></div></div>
     <nav id="nav"></nav>
     <div class="me" id="me"></div>
-    <div class="scope" id="scope"></div>
+    <details class="scope"><summary>🔐 Права доступа</summary><div id="scope"></div></details>
   </aside>
   <div class="main">
     <div class="top">
@@ -298,6 +445,7 @@ let LIVE=[
  {id:99,t:'07:51:12',area:'Вход',type:'Посторонний проходит следом',lv:'Средний',st:'Закрыто',img:'bg-gate.jpg',box:[52,22,16,56],cam:'Корпус A, главный вход · терминал распознавания лиц',who:'Ответственный за безопасность',steps:[['07:51:12','AI: проход постороннего следом'],['07:51:19','Уведомлён ответственный за безопасность'],['07:54:00','Пост охраны проверил, закрыто']]},
 ];
 const SIM=[
+ {area:'Спортплощадка',type:'Один на поле после занятий',lv:'Низкий',img:'cam/yard-37.jpg',box:[79,48,10,50],cam:'Футбольное поле · бинокулярная аналитика',who:'Дежурный преподаватель'},
  {area:'Коридоры',type:'Беготня в коридоре',lv:'Низкий',img:'sc-chase.jpg',box:[24,36,30,44],cam:'Корпус Б · коридор, 1 эт.',who:'Дежурный преподаватель'},
  {area:'Коридоры',type:'Один на верхней лестнице',lv:'Высокий',img:'sc-stairs.jpg',box:[40,30,24,56],cam:'Корпус A, лестница 3 эт. · бинокулярная аналитика',who:'Ответственный за безопасность, ответственный за учебную работу, психолог'},
  {area:'Столовая',type:'Кухня: без маски',lv:'Низкий',img:'sc-kitchen.jpg',box:[30,30,22,50],cam:'Кухня столовой · цех',who:'Ответственный за хозчасть'},
@@ -332,7 +480,7 @@ let PSY=[
   s:[12,13,14,13,12,14,13,12,13,14,13,12,14,13,14,13,12,13,14,15,14,13,15,14,15,16,15,17,16,18],
   ev:[['Обращение','Сосед по комнате через форму помощи сообщил: «в последнее время почти не разговаривает»']],log:[['30.11 20:10','Система: ручное сообщение, ожидает оценки']]},
 ];
-const EMO=[['Спокойствие','#3DA8FF'],['Радость','#2DD4C8'],['Грусть','#7C8CF8'],['Тревога','#FFC83D'],['Гнев','#FF8A3D']];
+const EMO=[['Спокойствие','#2F6FED'],['Радость','#1E9E63'],['Грусть','#8E97E8'],['Тревога','#D69A00'],['Гнев','#E07B1A']];
 const STAGES=['Выявление','Оценка','Вмешательство','Наблюдение','Архив'];
 const GRADE=[['Набор 2023',13.2],['Набор 2024',15.8],['Набор 2025',12.4],['Набор 2026',14.1]];
 
@@ -384,23 +532,10 @@ const MONTHS=[['Июль',2,0],['Август',4,96],['Сентябрь',8,412],
 const ALTYPE=[['Скопление / беготня',106],['Драка / падение',66],['Нарушения в столовой',47],['Посторонние на входе',36],['Вторжение по периметру',30],['Пребывание на высоте',19]];
 
 /* ================= Роли ================= */
-const ROLES={
- principal:{name:'Директор',short:'Директор',ic:'🎓',user:'Директор · демо-аккаунт',org:SCHOOL,desc:'Безопасность и психологические тренды по колледжу, недельные и месячные отчёты, а также оперативный центр, видеонаблюдение и обработка тревог',scope:'<b>Доступно:</b> сводка по колледжу, журнал событий, общие тренды, все события безопасности, состояние устройств, видео онлайн и архив.<br><b>Недоступно:</b> личные психологические данные студентов.',
-  pages:[['Обзор колледжа','📊',pOverview],['Журнал событий','🗂',pEvents],['Отчёты','📄',pReport],['Оперативный центр','🚨',sLive],['Видеонаблюдение','🎥',sVideo],['Обработка тревог','✅',sHandle],['Оборудование','📹',sDevice]]},
- security:{name:'Ответственный за безопасность',short:'Безопасность',ic:'🛡',user:'Ответственный за безопасность · демо-аккаунт',org:SCHOOL,desc:'Тревоги в реальном времени, карта кампуса, связка с видео, отправка охраны',scope:'<b>Доступно:</b> все события безопасности, состояние устройств, видео онлайн и архив.<br><b>Недоступно:</b> данные об эмоциях и психологические карты (приходит только связанный красный сигнал).',
-  pages:[['Оперативный центр','🚨',sLive],['Видеонаблюдение','🎥',sVideo],['Обработка тревог','✅',sHandle],['Оборудование','📹',sDevice]]},
- psy:{name:'Психолог',short:'Психолог',ic:'💙',user:'Психолог · демо-аккаунт',org:SCHOOL,desc:'Четыре уровня сигналов, сравнение с личной нормой, сопровождение случая до закрытия',scope:'<b>Доступно:</b> психологические сигналы, карточки случаев, данные из разных источников (имена скрыты).<br><b>Единственная</b> роль с доступом к личным психологическим данным.',
-  pages:[['Сигналы','🔔',yDesk],['Карточки случаев','📁',yCases],['Общие тренды','📈',yTrend]]},
- study:{name:'Ответственный за учебную работу',short:'Учебная работа',ic:'📚',user:'Отделение ИТ · учебная работа',org:SCHOOL+' · отделение ИТ',desc:'Посещаемость и режим закреплённых групп, задачи по беседам, состояние групп',scope:'<b>Доступно:</b> посещаемость, режим и задачи по беседам для 6 групп отделения.<br><b>Недоступно:</b> данные об эмоциях и психологические карты — только пометка «нужна беседа».',
-  pages:[['Обзор групп','🏫',lOverview],['Посещаемость','🧑‍🎓',lStudents],['Беседы','💬',lTasks]]},
- edu:{name:'Управление образования',short:'Управление обр.',ic:'🏛',user:'Управление образования · демо-аккаунт',org:'Управление образования Жамбылской области',desc:'Подключённые учреждения области, сравнение районов, ход внедрения',scope:'<b>Доступно:</b> сводные показатели и рейтинг учреждений, ход внедрения.<br><b>Недоступно:</b> любые личные данные студентов и видео с объектов.',
-  pages:[['Обзор области','🗺',eOverview],['Сравнение учреждений','🏫',eSchools],['Ход внедрения','🚧',eProgress]]},
-};
 let role='principal',page=0,liveTimer=null,st={};
 
 /* ================= Утилиты ================= */
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function kpi(v,k,d='',unit=''){return `<div class="kpi"><div class="k">${k}</div><div class="v"><span class="cnt" data-v="${v}">${v}</span>${unit?`<small>${unit}</small>`:''}</div><div class="d">${d}</div></div>`}
 function countUp(){ $$('.cnt').forEach(el=>{const to=+el.dataset.v;if(isNaN(to))return;const dec=(el.dataset.v.split('.')[1]||'').length;const t0=performance.now();
   (function f(t){const p=Math.min(1,(t-t0)/600);el.textContent=(to*(1-Math.pow(1-p,3))).toFixed(dec);if(p<1)requestAnimationFrame(f)})(t0)})}
 function nice(m){const p=Math.pow(10,Math.floor(Math.log10(m||1)));const n=m/p;return (n<=1?1:n<=2?2:n<=5?5:10)*p}
@@ -435,21 +570,6 @@ function eventModal(e,foot=''){modal(`<header><h3>${e.area} · ${e.type}</h3>${p
  <footer>${foot}<button class="btn" data-act="toast" data-arg="Демо: в рабочей системе можно просмотреть фрагмент за 30 секунд до и после события">Видео события</button></footer>`)}
 
 /* ================= Директор ================= */
-function pOverview(){const key=EVENTS.filter(e=>e.lv==='Высокий'||e.st==='На контроле').slice(-4).reverse();
- return `<div class="kpis">${kpi(37,'Тревог за неделю','<span class="good">▼ на 5</span> к прошлой неделе')}${kpi(22,'Среднее время доставки','Цель ≤ 30 с','с')}${kpi(97,'Доля закрытых тревог','<span class="good">▲ 2%</span> к прошлой неделе','%')}${kpi(5,'Новые психол. сигналы','Красн. 1 · оранж. 1 · жёлт. 2 · син. 1')}${kpi(96.4,'Посещаемость по колледжу','Среднее за неделю','%')}</div>
- <div class="row c2">
-  <div class="panel"><h2>Тревоги за 7 дней <small>количество</small></h2>${vbar(WEEK,{hot:3})}<p class="hint">Максимум 28.11: в этот день было два события высокого уровня — пребывание на верхней лестнице и ночное проникновение через забор.</p></div>
-  <div class="panel"><h2>По зонам <small>нажмите на зону, чтобы открыть журнал</small></h2>${hbars(Object.entries(AREA_N),{lw:112,act:'pArea',hot:'Коридоры'})}<p class="hint">Больше всего тревог в коридорах, в основном на лестнице 2 эт. корпуса A на переменах → рекомендуется усилить дежурство на переменах.</p></div>
- </div>
- <div class="row c2">
-  <div class="panel"><h2>Психологическая безопасность <small>только групповые данные</small></h2>
-   <div class="lv4"><div><b style="color:var(--lvb)">12</b><span>Синий · внимание</span></div><div><b style="color:var(--yellow)">7</b><span>Жёлтый · тревога</span></div><div><b style="color:var(--orange)">3</b><span>Оранжевый · серьёзно</span></div><div><b style="color:var(--red)">1</b><span>Красный · срочно</span></div></div>
-   <p class="hint" style="margin:10px 0 2px">Доля негативных эмоций по колледжу за 8 недель</p>${line([{n:'Колледж',c:'var(--blue)',v:NEG8}],['Н1','Н2','Н3','Н4','Н5','Сессия','Н7','Н8'],{h:140,mark:5})}
-   <div class="lock">🔒 В режиме директора не показываются имена студентов и личные психологические данные. Личные данные видит только психолог.</div></div>
-  <div class="panel"><h2>Важные события <small>высокий уровень или на контроле</small><span class="r"><button class="btn" data-act="go" data-arg="1">Весь журнал →</button></span></h2>
-   <div class="list">${key.map(e=>`<div class="item click" data-act="pEvent" data-arg="${e.id}" tabindex="0"><img src="${IMG+e.img}" alt="" style="width:78px;height:46px;object-fit:cover;border-radius:6px"><div class="g"><b>${e.area} · ${e.type}</b><span>${e.d} ${e.t} · доставка ${e.push} с</span></div>${sta(e.st)}</div>`).join('')}</div>
-   <h2 style="margin-top:14px">Рекомендации системы</h2><div class="list"><div class="item"><div class="g"><b>Дежурство на лестнице 2 эт. корпуса A на переменах</b><span>4 скопления на лестнице за неделю, все около 10:05</span></div></div><div class="item"><div class="g"><b>Групповая психологическая работа перед сессией</b><span>По истории во время сессии доля негативных эмоций растёт примерно на 4 п. п.</span></div></div></div></div>
- </div>`}
 function pEvents(){const f=st.pf||(st.pf={area:'',q:'',s:''});const q=f.q.toLowerCase();
  const rows=EVENTS.filter(e=>(!f.area||e.area===f.area)&&(!f.s||e.st===f.s)&&(!q||(e.area+' '+e.type+' '+e.note).toLowerCase().includes(q))).slice().reverse();
  return `<div class="panel"><h2>Журнал событий <small>всего ${rows.length} · нажмите на строку, чтобы открыть снимок и ход обработки</small></h2>
@@ -457,21 +577,14 @@ function pEvents(){const f=st.pf||(st.pf={area:'',q:'',s:''});const q=f.q.toLowe
  <select data-chg="pf.s" aria-label="Статус"><option value="">Все статусы</option>${['Обработано','На контроле'].map(a=>`<option ${f.s===a?'selected':''}>${a}</option>`).join('')}</select>
  <input type="text" id="pq" placeholder="Поиск: драка, кухня, забор…" value="${esc(f.q)}" style="flex:1;min-width:180px" aria-label="Поиск"><button class="btn" data-act="pClear">Сбросить фильтры</button></div>
  <table><thead><tr><th>Снимок</th><th>Время</th><th>Зона</th><th>Событие</th><th>Уровень</th><th class="tr">Доставка</th><th>Статус</th></tr></thead><tbody>
- ${rows.map(e=>`<tr class="click" data-act="pEvent" data-arg="${e.id}" tabindex="0"><td><img src="${IMG+e.img}" alt=""></td><td class="num" style="white-space:nowrap">${e.d} ${e.t}</td><td>${e.area}</td><td>${e.type}</td><td>${pri(e.lv)}</td><td class="tr" style="white-space:nowrap">${e.push} с</td><td>${sta(e.st)}</td></tr>`).join('')||'<tr><td colspan="7" class="hint">Нет подходящих записей — попробуйте сбросить фильтры.</td></tr>'}
+ ${rows.map(e=>`<tr class="click ${e.st==='На контроле'?'hot':''}" data-act="pEvent" data-arg="${e.id}" tabindex="0"><td><img src="${IMG+e.img}" alt=""></td><td class="num" style="white-space:nowrap">${e.d} ${e.t}</td><td>${e.area}</td><td>${e.type}</td><td>${pri(e.lv)}</td><td class="tr" style="white-space:nowrap">${e.push} с</td><td>${sta(e.st)}</td></tr>`).join('')||'<tr><td colspan="7" class="hint">Нет подходящих записей — попробуйте сбросить фильтры.</td></tr>'}
  </tbody></table></div>`}
-function pReport(){return `<div class="row c21"><div class="panel"><h2>Недельный отчёт по безопасности <small>25.11 – 01.12 · сформирован автоматически</small><span class="r"><button class="btn" data-act="toast" data-arg="Демо: отчёт отправлен на телефон директора">На телефон</button><button class="btn pri" data-act="print">Печать / PDF</button></span></h2>
- <h3 style="font-size:14px;color:var(--teal);margin:6px 0">1. Базовая безопасность</h3><p style="margin:0 0 8px">За неделю зафиксировано <b>37 тревог</b>, на 5 меньше, чем неделей ранее; среднее время доставки уведомления <b>22 с</b>, доля закрытых тревог <b>97%</b>. Событий высокого уровня — 3 (драка на спортплощадке, пребывание на верхней лестнице, ночное проникновение через забор); во всех случаях люди были на месте в течение 2 минут.</p>
- ${hbars(Object.entries(AREA_N),{lw:112})}
- <h3 style="font-size:14px;color:var(--teal);margin:14px 0 6px">2. Психологическая безопасность (группа)</h3><p style="margin:0 0 8px">Индекс эмоционального благополучия по колледжу — <b>86,4</b>, в списке наблюдения 23 человека, за неделю 5 новых сигналов, доля закрытых сигналов — 96%. Доля негативных эмоций снизилась на 5,3 п. п. по сравнению с неделей сессии.</p>
- <h3 style="font-size:14px;color:var(--teal);margin:14px 0 6px">3. Вопросы на решение директора</h3><div class="list"><div class="item"><div class="g"><b>① Скопление на лестнице 2 эт. корпуса A на переменах</b><span>Тревоги несколько дней подряд: предлагается разнести перемены по времени или усилить дежурство</span></div><button class="btn" data-act="toast" data-arg="Демо: резолюция наложена, передано ответственному за безопасность">Резолюция</button></div><div class="item"><div class="g"><b>② Ночные проникновения через северное ограждение</b><span>Второй случай за месяц: предлагается установить ещё одну камеру TiOC для слепой зоны</span></div><button class="btn" data-act="toast" data-arg="Демо: резолюция наложена, передано ответственному за хозчасть">Резолюция</button></div></div></div>
- <div class="panel"><h2>Архив отчётов</h2><div class="list">${[['Неделя','25.11 – 01.12','Текущий'],['Месяц','ноябрь 2026','Сформирован'],['Неделя','18.11 – 24.11','Прочитан'],['Неделя','11.11 – 17.11','Прочитан'],['Месяц','октябрь 2026','Прочитан']].map(r=>`<div class="item click" data-act="toast" data-arg="Демо: открыт отчёт «${r[0]} · ${r[1]}»"><div class="g"><b>${r[0]} · ${r[1]}</b><span>${r[2]}</span></div>📄</div>`).join('')}</div>
- <div class="lock">Отчёты можно использовать как источник данных для доклада в управление образования; передаются только сводные показатели по учреждению.</div></div></div>`}
 
 /* ================= Ответственный за безопасность ================= */
 function campusMap(){const hot=new Set(LIVE.filter(a=>a.st!=='Закрыто').map(a=>a.area));
  const z=(k,shape,tx,ty,sub,cams)=>`<g class="${hot.has(k)?'alarm':''}" data-act="sZone" data-arg="${k}" data-tip="<b>${k}</b><br>${sub}${hot.has(k)?'<br>⚠ Есть незакрытая тревога':''}">${shape}<text x="${tx}" y="${ty}">${k}</text><text class="s" x="${tx}" y="${ty+15}">${sub}</text>${cams.map(c=>`<circle class="camdot" cx="${c[0]}" cy="${c[1]}" r="3"/>`).join('')}<circle class="ring" cx="${tx}" cy="${ty-22}" r="4"/></g>`;
  return `<svg class="map" viewBox="0 0 600 380" role="img" aria-label="Схема кампуса">
- <defs><pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#0E2A4D" stroke-width="1"/></pattern></defs><rect width="600" height="380" fill="url(#gr)" rx="10"/>
+ <defs><pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#EEF1F5" stroke-width="1"/></pattern></defs><rect width="600" height="380" fill="url(#gr)" rx="10"/>
  ${z('Периметр','<rect class="z" x="16" y="16" width="568" height="348" rx="14" style="fill:transparent;stroke-dasharray:8 6"/>',300,40,'Камеры TiOC: 15 шт.',[[16,100],[16,260],[584,120],[584,250],[150,16],[430,16]])}
  ${z('Коридоры','<rect class="z" x="56" y="72" width="330" height="96" rx="8"/>',150,112,'Корп. A / Б · купол. + бинокул.',[[90,150],[250,150],[360,150]])}
  ${z('Общежитие','<rect class="z" x="266" y="82" width="106" height="52" rx="6"/>',319,106,'Корп. В',[[360,92]])}
@@ -480,17 +593,7 @@ function campusMap(){const hot=new Set(LIVE.filter(a=>a.st!=='Закрыто').m
  <g><rect class="z" x="376" y="196" width="100" height="62" rx="8" style="cursor:default"/><text x="426" y="224" style="font-size:12px">Ситуац. центр</text><text class="s" x="426" y="240">Видеостена DSS Pro</text></g>
  ${z('Вход','<rect class="z" x="420" y="296" width="130" height="50" rx="8"/>',485,320,'Распознавание лиц',[[440,340],[530,340]])}
  </svg>`}
-function sLive(){const pend=LIVE.filter(a=>a.st==='Ожидает').length,doing=LIVE.filter(a=>a.st==='В работе').length;const hotA=LIVE.find(a=>a.st!=='Закрыто');
- const cams=[['sc-chase.jpg','Общежитие','Корпус В · коридор, 2 эт.'],['sc-stairs.jpg','Коридоры','Корпус A · лестница, 2 эт.'],['sc-play.jpg','Спортплощадка','Спортплощадка, восток'],['bg-gate.jpg','Вход','Корпус A, главный вход']];
- return `<div class="kpis">${kpi(LIVE.length+4,'Тревог сегодня','на текущий момент')}${kpi(pend,'Ожидают','<span class="'+(pend?'bad':'good')+'">'+(pend?'Срочно назначьте охрану':'Очередь пуста')+'</span>')}${kpi(doing,'В работе','люди на месте или в пути')}${kpi(88,'Устройства онлайн','Всего 89 · онлайн 98,9%','шт.')}${kpi(19,'Среднее время доставки','Цель ≤ 30 с','с')}</div>
- <div class="row c32"><div class="panel"><h2>Ситуация на кампусе <small>мигает красным = есть незакрытая тревога · нажмите на зону</small></h2>${campusMap()}</div>
- <div class="panel"><h2>Тревоги онлайн <small>новая тревога имитируется каждые несколько секунд</small><span class="r"><button class="btn" data-act="sSim">Имитировать тревогу</button></span></h2><div class="list" id="feed" style="max-height:372px;overflow:auto">${LIVE.map(feedItem).join('')}</div></div></div>
- <div class="panel"><h2>Связанные камеры <small>при тревоге автоматически выводятся ближайшие камеры · изображения из материалов Dahua</small></h2><div class="wall" style="grid-template-columns:repeat(4,1fr)">${cams.map(c=>{const a=LIVE.find(x=>x.area===c[1]&&x.st!=='Закрыто');return `<div class="cam ${a?'alarm':''}" ${a?`data-act="sOpen" data-arg="${a.id}"`:`data-act="vOpen" data-arg="${c[0]}"`}><img src="${IMG+c[0]}" alt="${c[2]}"><span class="rec">LIVE</span>${a?`<div class="box" style="left:${a.box[0]}%;top:${a.box[1]}%;width:${a.box[2]}%;height:${a.box[3]}%"><span>${a.type}</span></div>`:''}<div class="lb"><span>${c[2]}</span><span>${a?'⚠ Тревога':'Норма'}</span></div></div>`}).join('')}</div></div>`}
 function feedItem(a){return `<div class="item click ${a.fresh?'flash':''}" data-act="sOpen" data-arg="${a.id}" tabindex="0"><div class="g"><b>${a.area} · ${a.type}</b><span class="num">${a.t} · ${a.cam}</span></div>${pri(a.lv)}${sta(a.st)}</div>`}
-function sHandle(){return `<div class="panel"><h2>Обработка тревог за сегодня <small>нажмите, чтобы открыть снимок, назначить охрану или закрыть</small></h2><table><thead><tr><th>Снимок</th><th>Время</th><th>Зона</th><th>Событие</th><th>Уровень</th><th>Уведомлены</th><th>Статус</th><th>Действие</th></tr></thead><tbody>
- ${LIVE.map(a=>`<tr class="click" data-act="sOpen" data-arg="${a.id}" tabindex="0"><td><img src="${IMG+a.img}" alt=""></td><td class="num">${a.t}</td><td>${a.area}</td><td>${a.type}</td><td>${pri(a.lv)}</td><td>${a.who}</td><td>${sta(a.st)}</td><td>${a.st==='Ожидает'?`<button class="btn pri" data-act="sDispatch" data-arg="${a.id}">Направить охрану</button>`:a.st==='В работе'?`<button class="btn" data-act="sClose" data-arg="${a.id}">Закрыть</button>`:'<span class="hint">Доказательства в архиве</span>'}</td></tr>`).join('')}</tbody></table></div>
- <div class="panel"><h2>Правила реагирования <small>событие → действие на месте → уведомление</small></h2><table><thead><tr><th>Событие</th><th>Устройство</th><th>Действие на месте</th><th>Кого уведомить</th><th class="tr">Срок</th></tr></thead><tbody>
- ${[['Посторонний / лицо из чёрного списка на входе','Терминал распознавания лиц','Предупреждение терминала, проверка постом охраны','Ответственный за безопасность','30 с'],['Ночное проникновение через забор','Периметральная камера TiOC','Свет и звук с камеры, слежение PTZ-камерой','Ответственный за безопасность, видеостена','30 с'],['Драка / беготня','Бинокулярная камера WizMind','Ближайший преподаватель на место','Ответственный за безопасность, ответственный за учебную работу','30 с'],['Упал и не встаёт','Бинокулярная камера WizMind','Медработник на место','Медработник, преподаватель физкультуры','30 с'],['Один на верхней лестнице','Бинокулярная аналитика поведения','Охрана на месте, сопровождает студента','Ответственный за безопасность, ответственный за учебную работу, психолог','10 с']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td class="tr">${r[4]}</td></tr>`).join('')}</tbody></table></div>`}
 function sDevice(){const tot=DEVICES.reduce((a,d)=>a+d[2],0),on=DEVICES.reduce((a,d)=>a+d[3],0);
  return `<div class="kpis">${kpi(tot,'Всего устройств','оборудование Dahua + платформа','шт.')}${kpi(on,'Онлайн','контроль в реальном времени','шт.')}${kpi(tot-on,'Офлайн','<span class="bad">Заявка на ремонт создана</span>','шт.')}${kpi((on/tot*100).toFixed(1),'Доля онлайн','Цель ≥ 98%','%')}</div>
  <div class="panel"><h2>Состояние устройств по зонам</h2><table><thead><tr><th>Зона</th><th>Тип устройств</th><th class="tr">Всего</th><th class="tr">Онлайн</th><th style="width:26%">Доля онлайн</th><th>Статус</th></tr></thead><tbody>
@@ -499,7 +602,7 @@ function sDevice(){const tot=DEVICES.reduce((a,d)=>a+d[2],0),on=DEVICES.reduce((
 function simAlarm(){const t=SIM[Math.floor(Math.random()*SIM.length)],n=new Date(),id=Math.max(...LIVE.map(a=>a.id))+1,ts=n.toTimeString().slice(0,8);
  const a={...t,id,t:ts,st:'Ожидает',fresh:true,steps:[[ts,'AI: '+t.type],[ts,(t.area==='Периметр'?'Камера: свет и звук; ':'')+'уведомлены: '+t.who]]};
  LIVE.unshift(a);if(LIVE.length>9)LIVE.pop();toast(`🚨 <b>${a.area} · ${a.type}</b><br>Уведомлены: ${a.who}`,true);
- if(ROLES[role].pages.some(p=>p[2]===sHandle)){render(false);a.fresh=false}}
+ if(ROLES[role].pages.some(p=>p[2]===sOps)){render(false);a.fresh=false}}
 
 /* ---------- Видеонаблюдение ---------- */
 const CAMS=[
@@ -513,11 +616,43 @@ const CAMS=[
  {n:'Спортплощадка, восток',z:'Спортплощадка',img:'sc-play.jpg',t:'Бинокулярная аналитика поведения'},
  {n:'Кухня столовой',z:'Столовая',img:'sc-kitchen.jpg',t:'Маслостойкая камера'},
  {n:'Западное ограждение',z:'Периметр',img:'',t:'Камера TiOC с активным сдерживанием',off:1},
+ {n:'Главные ворота',z:'Вход',img:'cam/gate-1.jpg',t:'Камера TiOC с активным сдерживанием'},
+ {n:'Восточные ворота (въезд)',z:'Вход',img:'cam/fenceb-3.jpg',t:'Уличная камера',warn:1},
+ {n:'Южное ограждение',z:'Периметр',img:'cam/fenceb-10.jpg',t:'Камера TiOC с активным сдерживанием',warn:1},
+ {n:'Сетка у спортплощадки',z:'Периметр',img:'cam/fenceb-11.jpg',t:'Камера TiOC с активным сдерживанием',warn:1},
+ {n:'Корпус A · вестибюль',z:'Коридоры',img:'cam/canteen-38.jpg',t:'Купольная камера с распознаванием лиц'},
+ {n:'Корпус A · коридор, 1 эт.',z:'Коридоры',img:'cam/corridor-10.jpg',t:'Купольная камера WizSense'},
+ {n:'Корпус A · коридор, 3 эт.',z:'Коридоры',img:'cam/corridor-12.jpg',t:'Купольная камера WizSense'},
+ {n:'Корпус Б · коридор, 2 эт.',z:'Коридоры',img:'cam/corridor-0.jpg',t:'Купольная камера WizSense'},
+ {n:'Корпус Б · холл',z:'Коридоры',img:'cam/corridor-1.jpg',t:'Купольная камера WizSense'},
+ {n:'Корпус Б · лестница',z:'Коридоры',img:'cam/stairs-1.jpg',t:'Бинокулярная аналитика поведения'},
+ {n:'Коридор у раздевалок',z:'Коридоры',img:'cam/canteen-33.jpg',t:'Купольная камера WizSense'},
+ {n:'Переход между корпусами',z:'Коридоры',img:'cam/corridor-16.jpg',t:'Купольная камера WizSense'},
+ {n:'Общежитие · вестибюль',z:'Общежитие',img:'cam/dorm-23.jpg',t:'Купольная камера с распознаванием лиц'},
+ {n:'Общежитие · коридор, 1 эт.',z:'Общежитие',img:'cam/dorm-24.jpg',t:'Купольная камера WizSense'},
+ {n:'Общежитие · коридор, 2 эт.',z:'Общежитие',img:'cam/dorm-0.jpg',t:'Купольная камера WizSense'},
+ {n:'Общежитие · коридор, 3 эт.',z:'Общежитие',img:'cam/dorm-1.jpg',t:'Купольная камера WizSense'},
+ {n:'Внутренний двор',z:'Спортплощадка',img:'cam/yard-16.jpg',t:'Панорамная камера',ptz:1},
+ {n:'Площадь перед корпусом',z:'Спортплощадка',img:'cam/yard-2.jpg',t:'PTZ-камера слежения с активным сдерживанием',ptz:1},
+ {n:'Двор за корпусом',z:'Спортплощадка',img:'cam/yard-7.jpg',t:'Камера TiOC с активным сдерживанием'},
+ {n:'Футбольное поле',z:'Спортплощадка',img:'cam/yard-37.jpg',t:'Бинокулярная аналитика поведения'},
+ {n:'Уличная площадка',z:'Спортплощадка',img:'cam/yard-25.jpg',t:'Уличная камера'},
+ {n:'Вход на спортплощадку',z:'Спортплощадка',img:'cam/yard-30.jpg',t:'Уличная камера'},
+ {n:'Спортзал · основной зал',z:'Спортзал',img:'cam/gymb-7.jpg',t:'Бинокулярная аналитика поведения'},
+ {n:'Спортзал · тренировочный зал',z:'Спортзал',img:'cam/gymb-8.jpg',t:'Купольная камера WizSense'},
+ {n:'Спортзал · малый зал',z:'Спортзал',img:'cam/gymb-12.jpg',t:'Купольная камера WizSense'},
+ {n:'Столовая · зал A',z:'Столовая',img:'cam/canteen-29.jpg',t:'Купольная камера WizSense'},
+ {n:'Столовая · зал B',z:'Столовая',img:'cam/canteen-26.jpg',t:'Купольная камера WizSense'},
+ {n:'Столовая для сотрудников',z:'Столовая',img:'cam/canteen-24.jpg',t:'Купольная камера WizSense'},
+ {n:'Заготовочный цех',z:'Столовая',img:'cam/canteen-1.jpg',t:'Маслостойкая камера'},
+ {n:'Учебная мастерская',z:'Учебная зона',img:'cam/class-0.jpg',t:'Купольная камера WizSense'},
+ {n:'Библиотека · читальный зал',z:'Учебная зона',img:'cam/lib-5.jpg',t:'Купольная камера WizSense'},
+ {n:'Библиотека · абонемент',z:'Учебная зона',img:'cam/lib-1.jpg',t:'Купольная камера WizSense'},
 ];
 const hms=s=>[s/3600,s/60%60,s%60].map(x=>String(Math.floor(x)).padStart(2,'0')).join(':');
 const sec=t=>t.split(':').reduce((a,x)=>a*60+ +x,0);
 const nowSec=()=>{const d=new Date();return d.getHours()*3600+d.getMinutes()*60+d.getSeconds()};
-function V(){return st.v||(st.v={mode:'live',layout:4,sel:0,wins:[7,3,5,1,0,2,4,6,8],ptz:{},pb:Math.max(0,nowSec()-1800),play:true,speed:1,day:TODAY,tour:false,tick:0})}
+function V(){return st.v||(st.v={mode:'live',layout:9,sel:0,wins:[7,3,5,10,26,14,29,35,22,1,0,2,4,6,8,12],ptz:{},pb:Math.max(0,nowSec()-1800),play:true,speed:1,day:TODAY,tour:false,tick:0})}
 function camEvents(c){return LIVE.filter(a=>a.img===c.img).map(a=>({s:sec(a.t),a})).sort((x,y)=>x.s-y.s)}
 function vwin(i){const v=V(),ci=v.wins[i],c=CAMS[ci],live=v.mode==='live',cls=i===v.sel?'sel':'';
  if(!c)return `<div class="vw ${cls}" data-act="vSel" data-arg="${i}">Свободное окно · выберите камеру слева</div>`;
@@ -527,12 +662,12 @@ function vwin(i){const v=V(),ci=v.wins[i],c=CAMS[ci],live=v.mode==='live',cls=i=
 function sVideo(){const v=V(),live=v.mode==='live',c=CAMS[v.wins[v.sel]],zs=[...new Set(CAMS.map(x=>x.z))],show=v.layout===1?[v.sel]:[...Array(v.layout).keys()];
  const ev=c&&!c.off?camEvents(c):[],lim=v.day===TODAY?nowSec():86400;
  return `<div class="vwrap">
- <div class="panel ctree"><h2>Камеры <small>${CAMS.filter(x=>!x.off).length}/${CAMS.length} онлайн</small></h2>${zs.map(z=>`<div class="cap">${z}</div>`+CAMS.map((x,i)=>x.z===z?`<button class="${x.off?'off':''} ${v.wins[v.sel]===i?'on':''}" data-act="vCam" data-arg="${i}" data-tip="${x.t}${x.off?' · офлайн':''}"><i></i>${x.n}</button>`:'').join('')).join('')}<p class="hint" style="margin:10px 0 0">В демо 10 камер; в рабочей системе все 74 камеры показываются деревом по зонам.</p></div>
+ <div class="panel ctree"><h2>Камеры <small>${CAMS.filter(x=>!x.off).length}/${CAMS.length} онлайн</small></h2>${zs.map(z=>`<div class="cap">${z}</div>`+CAMS.map((x,i)=>x.z===z?`<button class="${x.off?'off':''} ${v.wins[v.sel]===i?'on':''}" data-act="vCam" data-arg="${i}" data-tip="${x.t}${x.off?' · офлайн':''}"><i></i>${x.n}</button>`:'').join('')).join('')}<p class="hint" style="margin:10px 0 0">В демо ${CAMS.length} камеры; в рабочей системе все 74 камеры показываются деревом по зонам.</p></div>
  <div class="panel"><div class="vbar"><div class="seg2"><button class="${live?'on':''}" data-act="vMode" data-arg="live">● Онлайн</button><button class="${live?'':'on'}" data-act="vMode" data-arg="pb">⏪ Архив</button></div>
-  <div class="seg2">${[1,4,9].map(n=>`<button class="${v.layout===n?'on':''}" data-act="vLayout" data-arg="${n}" title="${n} окн.">${{1:'1×1',4:'2×2',9:'3×3'}[n]}</button>`).join('')}</div>
+  <div class="seg2">${[1,4,9,16].map(n=>`<button class="${v.layout===n?'on':''}" data-act="vLayout" data-arg="${n}" title="${n} окн.">${{1:'1×1',4:'2×2',9:'3×3',16:'4×4'}[n]}</button>`).join('')}</div>
   <button class="btn ${v.tour?'pri':''}" data-act="vTour">${v.tour?'■ Стоп обход':'⟳ Обход'}</button><span class="sp"></span><button class="btn" data-act="vSnap">📷 Снимок</button><button class="btn" data-act="vFull" title="На весь экран">⛶ Экран</button></div>
   <div class="vgrid g${v.layout}" id="vgrid">${show.map(vwin).join('')}</div>
-  ${live?'<p class="hint" style="margin:8px 0 0">Щёлкните по окну, чтобы выбрать его, затем выберите камеру слева; двойной щелчок разворачивает / сворачивает окно. Изображения — статичные кадры из материалов Dahua, для иллюстрации.</p>':`
+  ${live?'<p class="hint" style="margin:8px 0 0">Щёлкните по окну, чтобы выбрать его, затем выберите камеру слева; двойной щелчок разворачивает / сворачивает окно. Изображения — статичные условные кадры, не съёмка данного учреждения; источники и авторы указаны в файле «img/cam/credits.md».</p>':`
   <div class="vbar" style="margin:10px 0 0"><button class="btn pri" data-act="vPlay">${v.play?'⏸ Пауза':'▶ Воспроизвести'}</button><button class="btn" data-act="vJump" data-arg="-30">« 30 с</button><button class="btn" data-act="vJump" data-arg="30">30 с »</button>
    <div class="seg2">${[1,2,4,8].map(n=>`<button class="${v.speed===n?'on':''}" data-act="vSpeed" data-arg="${n}">${n}×</button>`).join('')}</div>
    <select data-chg="v.day" aria-label="Дата">${[[TODAY,'Сегодня, 01.12'],['30.11','Вчера, 30.11'],['29.11','29.11'],['28.11','28.11']].map(d=>`<option value="${d[0]}" ${v.day===d[0]?'selected':''}>${d[1]}</option>`).join('')}</select>
@@ -570,20 +705,6 @@ document.addEventListener('click',e=>{const tl=e.target.closest('#vtl');if(!tl)r
  if(e.target.dataset.sec)v.pb=Math.max(0,+e.target.dataset.sec-10);else{const r=tl.getBoundingClientRect();v.pb=Math.round((e.clientX-r.left)/r.width*86400);if(v.pb>lim){v.pb=lim-5;toast('На это время записи ещё нет, переход к последней позиции')}}v.play=true;vTick()});
 
 /* ================= Психолог ================= */
-function yDesk(){const order={r:0,o:1,y:2,b:3};const list=PSY.slice().sort((a,b)=>order[a.lv]-order[b.lv]);const cur=PSY.find(p=>p.id===st.psy)||list[0];
- if(!cur)return `<div class="panel"><h2>Сигналы</h2><p class="hint">Нет сигналов, ожидающих обработки</p></div>`;
- const days=cur.s.map((_,i)=>{const d=new Date(2026,10,2+i);return String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')});
- return `<div class="kpis">${kpi(86.4,'Индекс эмоц. благополучия','<span class="good">▲ 1,2</span> к прошлой неделе')}${kpi(23,'Список наблюдения','Син. 12 · жёлт. 7 · оранж. 3 · красн. 1','чел.')}${kpi(5,'Новые сигналы за неделю','из них 1 — сообщение однокурсника')}${kpi(96,'Доля закрытых сигналов','Цель ≥ 95%','%')}</div>
- <div class="row c12"><div class="panel"><h2>Ожидают обработки <small>имена скрыты</small></h2><div class="list">${list.map(p=>`<div class="item click ${p.id===cur.id?'on':''}" data-act="ySel" data-arg="${p.id}" tabindex="0"><div class="g"><b>${p.id} · ${p.reason}</b><span>${p.cls} · с ${p.since} · этап «${STAGES[p.stage]}»</span></div>${lvt(p.lv)}</div>`).join('')||'<p class="hint">Нет сигналов, ожидающих обработки</p>'}</div>
-  <div class="lock">Система только подсказывает, решение принимает человек. Каждый сигнал подтверждает психолог; система не навешивает ярлыков на студентов.</div></div>
- <div class="panel"><h2>${cur.id} <small>${cur.cls}</small>${lvt(cur.lv)}<span class="r"><button class="btn" data-act="yDismiss" data-arg="${cur.id}">Снять (ложный)</button><button class="btn warn" data-act="yUp" data-arg="${cur.id}">Повысить</button><button class="btn pri" data-act="yNext" data-arg="${cur.id}">${['Подтвердить, к оценке','Оценка готова, к вмешательству','Вмешательство записано, к наблюдению','Наблюдение окончено, в архив','В архиве'][cur.stage]}</button></span></h2>
-  <div class="steps">${STAGES.map((s,i)=>`<div class="${i<cur.stage?'done':i===cur.stage?'now':''}">${s}</div>`).join('')}</div>
-  <p class="hint" style="margin:12px 0 2px">Доля негативных эмоций за 30 дней: сравнение только с обычным состоянием самого студента</p>
-  <div class="legend"><span><i style="background:var(--blue)"></i>Доля негативных эмоций студента</span><span><i style="background:var(--mute)"></i>Личная норма (формируется за 2–4 недели после зачисления)</span></div>
-  ${line([{n:'Норма',c:'var(--mute)',dash:1,v:cur.s.map(()=>cur.base)},{n:'Студент',c:'var(--blue)',v:cur.s}],days,{h:170,min:5,max:45})}
-  <div class="row c2" style="margin:10px 0 0"><div><b>Эмоции за неделю</b><div class="stack" style="margin:8px 0 6px">${EMO.map((e,i)=>`<i style="width:${cur.emo[i]}%;background:${e[1]}" data-tip="${e[0]}: <b>${cur.emo[i]}%</b>"></i>`).join('')}</div><div class="legend">${EMO.map((e,i)=>`<span><i style="background:${e[1]};height:8px;width:8px;border-radius:2px"></i>${e[0]} ${cur.emo[i]}%</span>`).join('')}</div>
-   <b style="display:block;margin-top:8px">Данные из разных источников</b><ul class="tl" style="margin-top:6px">${cur.ev.map(e=>`<li style="grid-template-columns:96px 1fr"><time>${e[0]}</time><span>${e[1]}</span></li>`).join('')}</ul></div>
-  <div><b>Журнал сопровождения</b><ul class="tl" style="margin-top:6px">${cur.log.map(e=>`<li style="grid-template-columns:86px 1fr"><time>${e[0]}</time><span>${e[1]}</span></li>`).join('')}</ul></div></div></div></div>`}
 function yCases(){const arch=[['Студент G','гр. ТМ-23-1','y','Тревога перед экзаменами','12.10','Закрыт · восстановление'],['Студент H','гр. БУ-24-2','b','Негатив 3 дня','20.10','Снят · ложный'],['Студент J','гр. ЭС-23-1','o','Высокий риск по тесту','28.09','Направлен · внешние специалисты']];
  return `<div class="panel"><h2>Карточки случаев <small>зашифрованный архив · видит только психолог</small></h2><table><thead><tr><th>Студент</th><th>Группа</th><th>Уровень</th><th>Причина</th><th>С</th><th>Текущий этап</th><th>Ход</th></tr></thead><tbody>
  ${PSY.map(p=>`<tr class="click" data-act="yOpen" data-arg="${p.id}" tabindex="0"><td style="white-space:nowrap"><b>${p.id}</b></td><td style="white-space:nowrap">${p.cls}</td><td>${lvt(p.lv)}</td><td>${p.reason}</td><td class="num">${p.since}</td><td>${STAGES[p.stage]}</td><td style="width:22%"><div class="steps" style="margin:0">${STAGES.map((s,i)=>`<div class="${i<p.stage?'done':i===p.stage?'now':''}" style="font-size:0;padding-top:14px"></div>`).join('')}</div></td></tr>`).join('')}
@@ -596,52 +717,197 @@ function yTrend(){return `<div class="row c2"><div class="panel"><h2>Доля н
  <div class="panel"><h2>Итоги обработки за месяц <small>всего 32</small></h2>${hbars([['Вмешательство',19],['Снято (ложный)',9],['На наблюдении',3],['К специалистам',1]],{lw:130})}<p class="hint">Ложные сигналы психолог снимает на этапе «Оценка» — другие сотрудники о них не узнают.</p></div></div>`}
 
 /* ================= Ответственный за учебную работу ================= */
-function lOverview(){const todo=TASKS.filter(t=>!t.done);
- return `<div class="kpis">${kpi(96.8,'Посещаемость отделения','<span class="bad">▼ 0,6%</span> к прошлой неделе','%')}${kpi(17,'Опоздания за неделю','случаев')}${kpi(5,'Прогулы за неделю','случаев')}${kpi(6,'Поздние возвращения','за 7 дней')}${kpi(todo.length,'Беседы к проведению','1 — срок в течение 48 ч')}</div>
- <div class="row c2"><div class="panel"><h2>Посещаемость по группам <small>эта неделя · %</small></h2>${hbars(CLASSES.map(c=>[c[0],c[1]]),{unit:'%',max:100,lw:80,hot:'ИТ-24-1'})}<p class="hint">Самая низкая — у группы ИТ-24-1 (94,1%), 3 прогула.</p></div>
- <div class="panel"><h2>Опоздания и прогулы за 7 дней <small>случаев</small></h2><div class="legend"><span><i style="background:var(--blue)"></i>Опоздания</span><span><i style="background:var(--orange)"></i>Прогулы</span></div>${line([{n:'Опоздания',c:'var(--blue)',v:ATT7.map(a=>a[0])},{n:'Прогулы',c:'var(--orange)',v:ATT7.map(a=>a[1])}],WEEK.map(w=>w[0]),{h:150,unit:'',min:0,max:8})}<p class="hint">29.11 и 30.11 — выходные. Данные — автоматическая отметка по распознаванию лиц на входе.</p></div></div>
- <div class="row c2"><div class="panel"><h2>Студенты, требующие внимания <small>только пометка «нужна беседа», без данных об эмоциях</small></h2><div class="list">${STU.filter(s=>s.flag||s.att<91).map(s=>`<div class="item click" data-act="lStu" data-arg="${s.n}" tabindex="0"><div class="g"><b>${s.n}</b><span>${s.c} · посещаемость ${s.att}% · опоздания ${s.late} · прогулы ${s.abs} · поздние возвр. ${s.night}</span></div>${s.flag?`<span class="tag lv-${s.flag}">Психолог: нужна беседа</span>`:'<span class="tag p-m">Пропуски</span>'}</div>`).join('')}</div>
-  <div class="lock">🔒 Ответственный за учебную работу видит только посещаемость закреплённых студентов и пометку «нужна беседа»; данные об эмоциях и психологические карты ему недоступны.</div></div>
- <div class="panel"><h2>Задачи <span class="r"><button class="btn" data-act="go" data-arg="2">Все задачи →</button></span></h2><div class="list">${todo.slice(0,4).map(taskItem).join('')}</div></div></div>`}
-function taskItem(t){return `<label class="item click" style="${t.done?'opacity:.55':''}"><input type="checkbox" data-task="${t.id}" ${t.done?'checked':''} style="width:16px;height:16px;accent-color:#3DA8FF;flex:none"><div class="g"><b style="${t.done?'text-decoration:line-through':''}">${t.who}</b><span>${t.what} · срок: ${t.due}</span></div>${t.lv?`<span class="tag lv-${t.lv}">${LVN[t.lv]}</span>`:''}</label>`}
+function taskItem(t){return `<label class="item click" style="${t.done?'opacity:.55':''}"><input type="checkbox" data-task="${t.id}" ${t.done?'checked':''} style="width:16px;height:16px;accent-color:#2F6FED;flex:none"><div class="g"><b style="${t.done?'text-decoration:line-through':''}">${t.who}</b><span>${t.what} · срок: ${t.due}</span></div>${t.lv?`<span class="tag lv-${t.lv}">${LVN[t.lv]}</span>`:''}</label>`}
 function lStudents(){const cl=st.lc||'';const rows=STU.filter(s=>!cl||s.c===cl);
  return `<div class="panel"><h2>Посещаемость студентов <small>этот месяц · автоматическая отметка по распознаванию лиц</small><span class="r"><select data-chg="lc" aria-label="Группа"><option value="">Все группы</option>${CLASSES.map(c=>`<option ${cl===c[0]?'selected':''}>${c[0]}</option>`).join('')}</select></span></h2>
  <table><thead><tr><th>Студент</th><th>Группа</th><th style="width:26%">Посещаемость</th><th class="tr">Опоздания</th><th class="tr">Прогулы</th><th class="tr">Поздние возвр.</th><th>Пометка</th></tr></thead><tbody>
- ${rows.map(s=>`<tr class="click" data-act="lStu" data-arg="${s.n}" tabindex="0"><td style="white-space:nowrap"><b>${s.n}</b></td><td>${s.c}</td><td><div class="hb" style="--lw:0px;grid-template-columns:1fr 44px;padding:0"><div class="t"><i style="width:${s.att}%;background:${s.att<90?'var(--orange)':'var(--blue)'}"></i></div><b>${s.att}%</b></div></td><td class="tr">${s.late}</td><td class="tr">${s.abs}</td><td class="tr">${s.night}</td><td>${s.flag?`<span class="tag lv-${s.flag}">Нужна беседа</span>`:s.att<91?'<span class="tag p-m">Пропуски</span>':'<span class="hint">Норма</span>'}</td></tr>`).join('')||'<tr><td colspan="7" class="hint">В этой группе нет студентов для показа.</td></tr>'}</tbody></table>
+ ${rows.map(s=>`<tr class="click ${s.flag?'hot':''}" data-act="lStu" data-arg="${s.n}" tabindex="0"><td style="white-space:nowrap"><b>${s.n}</b></td><td>${s.c}</td><td><div class="hb" style="--lw:0px;grid-template-columns:1fr 44px;padding:0"><div class="t"><i style="width:${s.att}%;background:${s.att<90?'var(--orange)':'var(--blue)'}"></i></div><b>${s.att}%</b></div></td><td class="tr">${s.late}</td><td class="tr">${s.abs}</td><td class="tr">${s.night}</td><td>${s.flag?`<span class="tag lv-${s.flag}">Нужна беседа</span>`:s.att<91?'<span class="tag p-m">Пропуски</span>':'<span class="hint">Норма</span>'}</td></tr>`).join('')||'<tr><td colspan="7" class="hint">В этой группе нет студентов для показа.</td></tr>'}</tbody></table>
  <p class="hint" style="margin:10px 0 0">В демо показана часть студентов, имена вымышленные.</p></div>`}
 function lTasks(){return `<div class="row c2"><div class="panel"><h2>К выполнению <small>отметьте, чтобы завершить</small></h2><div class="list">${TASKS.filter(t=>!t.done).map(taskItem).join('')||'<p class="hint">Всё выполнено 🎉</p>'}</div></div>
  <div class="panel"><h2>Выполнено</h2><div class="list">${TASKS.filter(t=>t.done).map(taskItem).join('')||'<p class="hint">Пока нет</p>'}</div><div class="lock">После беседы заполните краткий отзыв — он передаётся только психологу для сопровождения случая.</div></div></div>`}
 
 /* ================= Управление образования ================= */
 const live=()=>SCH.filter(s=>s.st==='Подключена');
-function eOverview(){const L=live(),d=st.ed||'';const tot=L.reduce((a,s)=>a+s.al,0);const avg=k=>(L.reduce((a,s)=>a+s[k],0)/L.length).toFixed(1);
- const rows=SCH.filter(s=>!d||s.d===d);const mx=Math.max(...DIST.map(x=>x.sch));
- return `<div class="kpis">${kpi(L.length,'Подключено учреждений','ещё 3 внедряются, 2 планируются')}${kpi(L.reduce((a,s)=>a+s.stu,0),'Охват обучающихся','в подключённых учреждениях','чел.')}${kpi(tot,'Тревоги за ноябрь','всего по области')}${kpi(avg('close'),'Доля закрытых тревог','Цель ≥ 95%','%')}${kpi(avg('psy'),'Индекс эмоц. благополучия','только сводные данные учреждений')}</div>
- <div class="row c32"><div class="panel"><h2>Подключение по Жамбылской области <small>схема, не точная карта · чем больше круг, тем больше учреждений (вкл. внедряемые и планируемые) · нажмите для фильтра</small>${d?`<span class="r"><button class="btn" data-act="eDist" data-arg="">Показать все</button></span>`:''}</h2>
- <svg class="map" viewBox="0 0 600 360" role="img" aria-label="Схема подключённых учреждений по районам Жамбылской области"><rect width="600" height="360" fill="url(#gr2)" rx="10"/><defs><pattern id="gr2" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#0E2A4D" stroke-width="1"/></pattern></defs>
- <path d="M40,60 L180,30 L400,40 L520,100 L580,240 L560,300 L400,310 L260,340 L120,345 L40,300 L60,200 Z" fill="rgba(13,39,74,.55)" stroke="var(--line2)" stroke-width="1.5" stroke-dasharray="6 5"/>
- ${DIST.map(x=>{const r=x.sch?12+x.sch/mx*20:8;return `<g data-act="eDist" data-arg="${x.n}" data-tip="<b>${x.n}</b><br>Учреждений (вкл. внедряемые и планируемые): <b>${x.sch}</b>"><circle class="bub ${d&&d!==x.n?'off':''}" cx="${x.x}" cy="${x.y}" r="${r}" fill="${x.sch?'var(--blue)':'#1A2C4A'}" fill-opacity="${x.sch ? 0.35+0.5*x.sch/mx : 1}"/>${x.sch?`<text x="${x.x}" y="${x.y+4}" style="font-weight:700">${x.sch}</text>`:''}<text class="s" x="${x.x}" y="${x.y-r-6}" style="font-size:11px;fill:var(--ink)">${x.n}</text></g>`}).join('')}</svg></div>
- <div class="panel"><h2>${d?'Учреждения: '+d:'Учреждения области'} <small>${rows.length}</small></h2><div class="list" style="max-height:372px;overflow:auto">${rows.map(s=>`<div class="item click" data-act="eSch" data-arg="${s.n}" tabindex="0"><div class="g"><b>${s.n}${s.tag?` <span class="tag s-go">${s.tag}</span>`:''}</b><span>${s.d} · ${s.stu} чел.${s.st==='Подключена'?` · закрыто ${s.close}%`:''}</span></div>${sta(s.st)}</div>`).join('')||'<p class="hint">В этом районе пока нет подключённых учреждений.</p>'}</div></div></div>
- <div class="row c2"><div class="panel"><h2>Тревоги по области по месяцам <small>меняются с ростом числа подключённых учреждений</small></h2>${vbar(MONTHS.map(m=>[m[0],m[2]]))}<p class="hint">Пик — после массового подключения к началу учебного года в сентябре, затем ежемесячное снижение: учреждения скорректировали дежурства и порядок по данным системы.</p></div>
- <div class="panel"><h2>Типы тревог за ноябрь <small>всего по области</small></h2>${hbars(ALTYPE,{lw:170})}</div></div>
- <div class="lock">🔒 Режим управления образования показывает только сводные показатели учреждений, без личных данных обучающихся и видео с объектов. Платформы учреждений передают данные автоматически каждый день.</div>`}
 function eSchools(){const k=st.es||'close';const cols=[['al','Тревоги, нояб.'],['close','Закрыто, %'],['resp','Доставка, с'],['psy','Индекс благопол.']];
  const rows=live().slice().sort((a,b)=>k==='al'||k==='resp'?a[k]-b[k]:b[k]-a[k]);
  return `<div class="panel"><h2>Сравнение учреждений <small>подключено ${rows.length} · нажмите на заголовок для сортировки · на учреждение — для подробностей</small></h2><table><thead><tr><th>#</th><th>Учреждение</th><th>Район</th><th class="tr">Обучающихся</th>${cols.map(c=>`<th class="tr" style="cursor:pointer;${k===c[0]?'color:var(--blue)':''}" data-act="eSort" data-arg="${c[0]}" tabindex="0">${c[1]} ${k===c[0]?'▾':''}</th>`).join('')}<th style="width:14%">Закрыто</th></tr></thead><tbody>
- ${rows.map((s,i)=>`<tr class="click" data-act="eSch" data-arg="${s.n}" tabindex="0"><td class="num">${i+1}</td><td><b>${s.n}</b>${s.tag?` <span class="tag s-go">${s.tag}</span>`:''}</td><td style="white-space:nowrap">${s.d}</td><td class="tr">${s.stu}</td><td class="tr">${s.al}</td><td class="tr">${s.close}</td><td class="tr">${s.resp}</td><td class="tr">${s.psy}</td><td><div class="t" style="height:8px;background:#12305A;border-radius:4px;overflow:hidden"><i style="display:block;height:100%;width:${s.close}%;background:${s.close<95?'var(--orange)':'var(--blue)'}"></i></div></td></tr>`).join('')}</tbody></table>
+ ${rows.map((s,i)=>`<tr class="click ${s.close<95?'hot':''}" data-act="eSch" data-arg="${s.n}" tabindex="0"><td class="num">${i+1}</td><td><b>${s.n}</b>${s.tag?` <span class="tag s-go">${s.tag}</span>`:''}</td><td style="white-space:nowrap">${s.d}</td><td class="tr">${s.stu}</td><td class="tr">${s.al}</td><td class="tr">${s.close}</td><td class="tr">${s.resp}</td><td class="tr">${s.psy}</td><td><div class="t" style="height:8px;background:#E9EEF5;border-radius:4px;overflow:hidden"><i style="display:block;height:100%;width:${s.close}%;background:${s.close<95?'var(--orange)':'var(--blue)'}"></i></div></td></tr>`).join('')}</tbody></table>
  <p class="hint" style="margin:10px 0 0">Оранжевый = доля закрытых тревог ниже цели 95%: система автоматически напоминает учреждению и включает его в список контроля управления образования.</p></div>`}
 function eProgress(){const ph=[['Этап 1 · пилот','07–08.2026','Жамбылский политехнический колледж и ещё 3 учреждения',100],['Этап 2 · г. Тараз и окрестности','09–11.2026','+7 учреждений',100],['Этап 3 · районы','12.2026 – 06.2027','+5 учреждений (3 внедряются)',35],['Этап 4 · вся область','с 09.2027','Отдалённые районы: Мойынкумский, Сарысуский и др.',0]];
  return `<div class="row c2"><div class="panel"><h2>Ход внедрения по этапам</h2><div class="list">${ph.map(p=>`<div class="item" style="display:block"><div style="display:flex;gap:10px;align-items:center"><b style="flex:1">${p[0]}</b><span class="hint" style="white-space:nowrap">${p[1]}</span>${sta(p[3]===100?'Подключена':p[3]?'Внедряется':'Планируется')}</div><div class="hint" style="margin:2px 0 6px">${p[2]}</div><div class="hb" style="--lw:0px;grid-template-columns:1fr 44px;padding:0"><div class="t"><i style="width:${p[3]}%"></i></div><b>${p[3]}%</b></div></div>`).join('')}</div></div>
  <div class="panel"><h2>Учреждения по районам <small>вкл. внедряемые и планируемые</small></h2>${hbars(DIST.slice().sort((a,b)=>b.sch-a.sch).map(d=>[d.n,d.sch]),{lw:140})}</div></div>
  <div class="panel"><h2>Внедряемые и планируемые учреждения</h2><table><thead><tr><th>Учреждение</th><th>Район</th><th class="tr">Обучающихся</th><th>Статус</th><th>Текущий этап</th></tr></thead><tbody>${SCH.filter(s=>s.st!=='Подключена').map((s,i)=>`<tr><td><b>${s.n}</b></td><td style="white-space:nowrap">${s.d}</td><td class="tr">${s.stu}</td><td>${sta(s.st)}</td><td>${s.st==='Внедряется'?['Монтаж и настройка оборудования','Интеграция с платформой','Монтаж точек'][i%3]:'Планирование обследования объекта'}</td></tr>`).join('')}</tbody></table></div>`}
 
+/* ================= v2: блок внимания, главная, структурированные отчёты ================= */
+function kpi(v,k,d='',unit='',state=''){return `<div class="kpi ${state}"><div class="k">${k}</div><div class="v"><span class="cnt" data-v="${v}">${v}</span>${unit?`<small>${unit}</small>`:''}</div><div class="d">${d}</div></div>`}
+const ATL={r:'Срочно',o:'Важно',y:'К сведению',d:'Сделано'};
+const LVW={r:'красный',o:'оранжевый',y:'жёлтый',b:'синий'};
+function atItem(a){return `<div class="at a-${a.lv} ${a.act?'click':''}" ${a.act?`data-act="${a.act}" data-arg="${esc(a.arg??'')}" tabindex="0"`:''}><span class="lvl">${ATL[a.lv]}</span><div class="g"><b>${a.t}</b><span>${a.s}</span></div>${a.btn?`<span class="go">${a.btn}</span>`:''}</div>`}
+const atSort=items=>items.slice().sort((a,b)=>'royd'.indexOf(a.lv)-'royd'.indexOf(b.lv));
+function attn(items,title='Требует вашего внимания'){items=atSort(items);
+ return items.length?`<section class="attn ${items[0].lv==='r'?'':'mild'}"><h2>${title}<small>всего: ${items.length}${items.some(a=>a.lv==='r')?` · <b>срочных: ${items.filter(a=>a.lv==='r').length}</b>`:''}</small></h2><div class="attn-list">${items.map(atItem).join('')}</div></section>`:'<section class="attn ok">✓ Сейчас нет вопросов, требующих особого внимания</section>'}
+function report(r){const items=atSort(r.items);return `<article class="rep"><header class="rep-h"><div><h2>${r.title}</h2><span class="hint">${r.period} · сформирован автоматически · получатель: ${r.to}</span></div><span class="sp"></span><button class="btn" data-act="toast" data-arg="Демо: отчёт отправлен на телефон">На телефон</button><button class="btn pri" data-act="print">Печать / PDF</button></header>
+ <div class="verdict ${r.tone}"><span>${{ok:'В целом спокойно',warn:'Требует внимания',bad:'Действовать сейчас'}[r.tone]}</span><p>${r.verdict}</p></div>
+ <section><h3><i>1</i>Ключевые цифры</h3><div class="kpis">${r.nums}</div></section>
+ <section><h3><i>2</i>${r.attnTitle}</h3><div class="attn-list">${items.map(atItem).join('')||'<p class="hint" style="margin:0;color:var(--green)">✓ За период нет вопросов, требующих действий</p>'}</div></section>
+ <section><h3><i>3</i>${r.detailTitle}</h3>${r.detail}</section>
+ <section><h3><i>4</i>Следующие шаги</h3><ol class="next">${r.next.map(n=>`<li><b>${n[0]}</b><span>${n[1]}</span></li>`).join('')}</ol></section>
+ ${r.foot?`<p class="lock">${r.foot}</p>`:''}</article>`}
+function goPage(fn){const i=ROLES[role].pages.findIndex(p=>p[2]===fn);if(i>=0){page=i;render()}}
+
+/* ---------- Директор ---------- */
+const DEC=[{id:1,t:'Скопление на лестнице 2 эт. корпуса A на переменах',s:'4 тревоги за неделю, все около 10:05 · предлагается развести перемены по времени или усилить дежурство',to:'ответственному за безопасность'},{id:2,t:'Ночные проникновения через северное ограждение',s:'Второй случай за месяц · предлагается установить ещё одну камеру TiOC для слепой зоны',to:'ответственному за хозчасть'}];
+function pAttn(){const d=st.dec||(st.dec={});
+ return [...EVENTS.filter(e=>e.st==='На контроле'&&e.lv==='Высокий').map(e=>({lv:'r',t:`${e.type} · остаётся на контроле`,s:`${e.d} · ${e.area} · уведомлены: ${e.who}`,act:'pEvent',arg:e.id,btn:'Открыть'})),
+  ...DEC.filter(x=>!d[x.id]).map(x=>({lv:'o',t:'Нужна ваша резолюция: '+x.t,s:x.s,act:'pDecide',arg:x.id,btn:'Резолюция'})),
+  ...(st.psyPlan?[]:[{lv:'y',t:'Приближается сессия: стоит заранее запланировать групповые занятия с психологом',s:'По прошлым данным в сессию доля негативных эмоций растёт примерно на 4 п. п.',act:'pPlan',arg:'',btn:'Передать психологу'}])]}
+function pOverview(){const key=EVENTS.filter(e=>e.lv==='Высокий'||e.st==='На контроле').slice(-4).reverse();
+ return attn(pAttn())+`<div class="kpis">${kpi(37,'Тревог за неделю','<span class="good">▼ на 5</span> к прошлой неделе')}${kpi(22,'Среднее время доставки','<span class="good">в норме</span> · цель ≤ 30 с','с')}${kpi(97,'Доля закрытых тревог','<span class="good">▲ 2%</span> к прошлой неделе','%')}${kpi(5,'Новые психол. сигналы','в т. ч. <b>красный 1</b> · оранж. 1 · жёлт. 2 · син. 1','','warn')}</div>
+ <div class="row c2">
+  <div class="panel"><h2>Тревоги за 7 дней <small>количество</small></h2>${vbar(WEEK,{hot:3})}<p class="hint">Максимум 28.11: в этот день было два события высокого уровня — пребывание на верхней лестнице и ночное проникновение через забор.</p></div>
+  <div class="panel"><h2>По зонам <small>нажмите на зону, чтобы открыть журнал</small></h2>${hbars(Object.entries(AREA_N),{lw:112,act:'pArea',hot:'Коридоры'})}<p class="hint">Больше всего тревог в коридорах, в основном на лестнице 2 эт. корпуса A на переменах.</p></div>
+ </div>
+ <div class="row c2">
+  <div class="panel"><h2>Психологическая безопасность <small>только групповые данные</small></h2>
+   <div class="lv4"><div><b style="color:var(--lvb)">12</b><span>Синий · внимание</span></div><div><b style="color:var(--yellow)">7</b><span>Жёлтый · тревога</span></div><div><b style="color:var(--orange)">3</b><span>Оранжевый · серьёзно</span></div><div style="border-color:var(--red)"><b style="color:var(--red)">1</b><span>Красный · срочно</span></div></div>
+   <p class="hint" style="margin:10px 0 2px">Доля негативных эмоций по колледжу за 8 недель</p>${line([{n:'Колледж',c:'var(--blue)',v:NEG8}],['Н1','Н2','Н3','Н4','Н5','Сессия','Н7','Н8'],{h:140,mark:5})}
+   <div class="lock">🔒 В режиме директора не показываются имена студентов и личные психологические данные. Личные данные видит только психолог.</div></div>
+  <div class="panel"><h2>Важные события <small>высокий уровень или на контроле</small><span class="r"><button class="btn" data-act="goto" data-arg="pEvents">Весь журнал →</button></span></h2>
+   <div class="list">${key.map(e=>`<div class="item click ${e.st==='На контроле'?'hot':''}" data-act="pEvent" data-arg="${e.id}" tabindex="0"><img src="${IMG+e.img}" alt="" style="width:78px;height:46px;object-fit:cover;border-radius:6px"><div class="g"><b>${e.area} · ${e.type}</b><span>${e.d} ${e.t} · доставка ${e.push} с</span></div>${sta(e.st)}</div>`).join('')}</div></div>
+ </div>`}
+function pReport(){const d=st.dec||(st.dec={}),left=DEC.filter(x=>!d[x.id]).length,hi=EVENTS.filter(e=>e.lv==='Высокий');
+ const items=[...pAttn(),...DEC.filter(x=>d[x.id]).map(x=>({lv:'d',t:'Резолюция наложена: '+x.t,s:'Передано '+x.to}))];
+ return report({title:'Недельный отчёт по безопасности',period:'25.11 – 01.12',to:'директор',tone:'warn',
+  verdict:`Неделя в целом спокойная: 37 тревог, на 5 меньше, чем неделей ранее; все уведомления доставлены за 30 секунд. ${left?`<b>Вашей резолюции ждут вопросы: ${left}</b>; `:'Все резолюции наложены; '}<b>1 событие высокого уровня остаётся на контроле</b>.`,
+  nums:kpi(37,'Тревог за неделю','<span class="good">▼ на 5</span> к прошлой неделе')+kpi(22,'Среднее время доставки','<span class="good">в норме</span> · цель ≤ 30 с','с')+kpi(97,'Доля закрытых тревог','<span class="good">▲ 2%</span> к прошлой неделе','%')+kpi(5,'Новые психол. сигналы','в т. ч. <b>красный 1</b>','','warn'),
+  attnTitle:'Что требует вашего решения и внимания',items,detailTitle:'Данные подробно',
+  detail:`<div class="row c2"><div><p class="hint" style="margin:0 0 6px">Тревоги по зонам (больше всего — в коридорах)</p>${hbars(Object.entries(AREA_N),{lw:112,hot:'Коридоры'})}</div>
+   <div><p class="hint" style="margin:0 0 6px">Событий высокого уровня: ${hi.length} · во всех случаях люди были на месте за 2 минуты</p><table><tbody>${hi.map(e=>`<tr class="click ${e.st==='На контроле'?'hot':''}" data-act="pEvent" data-arg="${e.id}" tabindex="0"><td class="num">${e.d}</td><td>${e.area} · ${e.type}</td><td>${sta(e.st)}</td></tr>`).join('')}</tbody></table></div></div>
+   <p style="margin:0">Психологическая безопасность (только групповые данные): индекс эмоционального благополучия по колледжу — <b>86,4</b>, в списке наблюдения 23 человека, за неделю 5 новых сигналов, доля негативных эмоций снизилась на 5,3 п. п. по сравнению с неделей сессии.</p>`,
+  next:[['Ответственный за безопасность','Организовать дежурство на лестнице 2 эт. корпуса A на переменах'+(d[1]?' (резолюция есть)':' (ждёт резолюции)')],['Ответственный за хозчасть','Решение и смета по слепой зоне у северного ограждения'+(d[2]?' (резолюция есть)':' (ждёт резолюции)')],['Психолог','12.12 — повторная оценка по красному сигналу; результат докладывается в виде групповых данных']],
+  foot:'🔒 В отчёте нет имён студентов и личных психологических данных. Его можно использовать как источник данных для доклада в управление образования: передаются только сводные показатели по учреждению.'})}
+
+/* ---------- Ответственный за безопасность ---------- */
+function sAttn(){return [...LIVE.filter(a=>a.st==='Ожидает').map(a=>({lv:a.lv==='Высокий'?'r':'o',t:`${a.area} · ${a.type} · ждёт назначения`,s:`${a.t} · ${a.cam}`,act:'sOpen',arg:a.id,btn:'Назначить'})),
+ ...LIVE.filter(a=>a.st==='В работе').map(a=>({lv:'y',t:`${a.area} · ${a.type} · в работе`,s:`${a.t} · уведомлены: ${a.who}`,act:'sOpen',arg:a.id,btn:'Открыть / закрыть'})),
+ {lv:'y',t:'Камера TiOC-11 на западном периметре офлайн',s:'Нет питания · заявка на ремонт создана',act:'sTab',arg:'device',btn:'Оборудование'}]}
+function sLive(){const pend=LIVE.filter(a=>a.st==='Ожидает').length,doing=LIVE.filter(a=>a.st==='В работе').length;
+ const cams=[['sc-chase.jpg','Общежитие','Корпус В · коридор, 2 эт.'],['sc-stairs.jpg','Коридоры','Корпус A · лестница, 2 эт.'],['sc-play.jpg','Спортплощадка','Спортплощадка, восток'],['bg-gate.jpg','Вход','Корпус A, главный вход'],['cam/gate-1.jpg','','Главные ворота'],['cam/canteen-29.jpg','','Столовая, зал A'],['cam/gymb-7.jpg','','Спортзал, основной зал'],['cam/dorm-24.jpg','','Общежитие · коридор, 1 эт.']];
+ return attn(sAttn(),'Ждёт ваших действий')+`<div class="kpis">${kpi(LIVE.length+4,'Тревог сегодня','на текущий момент')}${kpi(pend,'Ждут назначения',pend?'Срочно назначьте охрану':'<span class="good">Очередь пуста</span>','',pend?'bad':'')}${kpi(doing,'В работе','люди на месте или в пути')}${kpi(19,'Среднее время доставки','<span class="good">в норме</span> · цель ≤ 30 с','с')}</div>
+ <div class="row c32"><div class="panel"><h2>Ситуация на кампусе <small>мигает красным = есть незакрытая тревога · нажмите на зону</small></h2>${campusMap()}</div>
+ <div class="panel"><h2>Все тревоги за сегодня <small>новая тревога имитируется каждые несколько секунд</small><span class="r"><button class="btn" data-act="sSim">Имитировать тревогу</button></span></h2><div class="list" id="feed" style="max-height:372px;overflow:auto">${LIVE.map(feedItem).join('')}</div></div></div>
+ <div class="panel"><h2>Связанные камеры <small>при тревоге автоматически выводятся ближайшие камеры · изображения условные</small></h2><div class="wall" style="grid-template-columns:repeat(4,1fr)">${cams.map(c=>{const a=LIVE.find(x=>x.area===c[1]&&x.st!=='Закрыто');return `<div class="cam ${a?'alarm':''}" ${a?`data-act="sOpen" data-arg="${a.id}"`:`data-act="vOpen" data-arg="${c[0]}"`}><img src="${IMG+c[0]}" alt="${c[2]}"><span class="rec">LIVE</span>${a?`<div class="box" style="left:${a.box[0]}%;top:${a.box[1]}%;width:${a.box[2]}%;height:${a.box[3]}%"><span>${a.type}</span></div>`:''}<div class="lb"><span>${c[2]}</span><span>${a?'⚠ Тревога':'Норма'}</span></div></div>`}).join('')}</div></div>`}
+function sHandle(){return `<div class="panel"><h2>Обработка тревог за сегодня <small>нажмите, чтобы открыть снимок, назначить охрану или закрыть</small></h2><table><thead><tr><th>Снимок</th><th>Время</th><th>Зона</th><th>Событие</th><th>Уровень</th><th>Кого уведомили</th><th>Статус</th><th>Действие</th></tr></thead><tbody>
+ ${LIVE.map(a=>`<tr class="click ${a.st==='Ожидает'?'hot':''}" data-act="sOpen" data-arg="${a.id}" tabindex="0"><td><img src="${IMG+a.img}" alt=""></td><td class="num">${a.t}</td><td>${a.area}</td><td>${a.type}</td><td>${pri(a.lv)}</td><td>${a.who}</td><td>${sta(a.st)}</td><td>${a.st==='Ожидает'?`<button class="btn pri" data-act="sDispatch" data-arg="${a.id}">Направить охрану</button>`:a.st==='В работе'?`<button class="btn" data-act="sClose" data-arg="${a.id}">Закрыть</button>`:'<span class="hint">В архиве</span>'}</td></tr>`).join('')}</tbody></table></div>`}
+function sRules(){return `<div class="panel"><h2>Правила реагирования <small>событие → действие на месте → уведомление</small></h2><table><thead><tr><th>Событие</th><th>Устройство</th><th>Действие на месте</th><th>Кого уведомить</th><th class="tr">Целевой срок</th></tr></thead><tbody>
+ ${[['Посторонний / чёрный список на входе','Терминал распознавания лиц','Сигнал на терминале, охрана проверяет на месте','Ответственный за безопасность','30 с'],['Ночное проникновение через забор','Периметральная камера TiOC','Свет и звук с камеры, PTZ-камера ведёт нарушителя','Ответственный за безопасность, видеостена','30 с'],['Драка / беготня','Бинокулярная камера WizMind','Подходит ближайший преподаватель','Ответственные за безопасность и учебную работу','30 с'],['Упал и не встаёт','Бинокулярная камера WizMind','Подходит медработник','Медработник, преподаватель физкультуры','30 с'],['Один на верхней лестнице','Бинокулярная аналитика поведения','Охрана подходит и сопровождает','Ответственные за безопасность и учебную работу, психолог','10 с']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td class="tr">${r[4]}</td></tr>`).join('')}</tbody></table></div>`}
+function sOps(){const t=st.ot||'handle',pend=LIVE.filter(a=>a.st==='Ожидает').length;
+ return `<div class="tabs" role="tablist">${[['handle','Обработка тревог'+(pend?`<em>${pend}</em>`:'')],['device','Оборудование'],['rules','Правила реагирования']].map(x=>`<button class="${t===x[0]?'on':''}" data-act="sTabSet" data-arg="${x[0]}" role="tab">${x[1]}</button>`).join('')}</div>`+(t==='device'?sDevice():t==='rules'?sRules():sHandle())}
+function sReport(){const pend=LIVE.filter(a=>a.st==='Ожидает').length,doing=LIVE.filter(a=>a.st==='В работе').length;
+ return report({title:'Суточный отчёт дежурного по безопасности',period:'01.12.2026, вт · на текущий момент',to:'ответственный за безопасность, директор',tone:pend?'bad':doing?'warn':'ok',
+  verdict:(pend?`<b>Тревог без назначенной охраны: ${pend}</b> — начните с них. `:doing?`Очередь пуста, <b>тревог в работе: ${doing}</b>. `:'Все сегодняшние тревоги закрыты. ')+`Всего за день ${LIVE.length+4} тревог, среднее время доставки — 19 секунд; <b>1 устройство офлайн</b>.`,
+  nums:kpi(LIVE.length+4,'Тревог сегодня','на текущий момент')+kpi(pend+doing,'Не закрыто',pend?`из них <b>ждут назначения: ${pend}</b>`:'очередь пуста','',pend?'bad':doing?'warn':'')+kpi(19,'Среднее время доставки','<span class="good">в норме</span> · цель ≤ 30 с','с')+kpi(98.9,'Устройства онлайн','88 из 89 · 1 офлайн','%','warn'),
+  attnTitle:'Что ещё не закрыто',items:sAttn(),detailTitle:'Тревоги за сегодня',
+  detail:`<table><thead><tr><th>Время</th><th>Зона</th><th>Событие</th><th>Уровень</th><th>Кого уведомили</th><th>Статус</th></tr></thead><tbody>${LIVE.map(a=>`<tr class="click ${a.st==='Ожидает'?'hot':''}" data-act="sOpen" data-arg="${a.id}" tabindex="0"><td class="num">${a.t}</td><td>${a.area}</td><td>${a.type}</td><td>${pri(a.lv)}</td><td>${a.who}</td><td>${sta(a.st)}</td></tr>`).join('')}</tbody></table>`,
+  next:[['Оборудование','Восстановить камеру TiOC-11 на западном периметре (заявка создана)'],['Дежурство','Завтра 10:00–10:10 — дежурный на лестнице 2 эт. корпуса A'],['Ночь','Усиленный обход северного ограждения: 2 проникновения за месяц']],
+  foot:'По закрытым тревогам видеозапись и снимки автоматически сохраняются как доказательства на 30 дней.'})}
+
+/* ---------- Психолог ---------- */
+function yAttn(){const todo=['ждёт подтверждения и оценки','оценка · беседа со специалистом в течение 24 часов','вмешательство · сегодня нужно внести запись','наблюдение','в архиве'];
+ return PSY.filter(p=>p.stage<4&&(p.lv==='r'||p.lv==='o'||p.stage===0)).map(p=>({lv:p.lv==='r'?'r':p.lv==='o'?'o':'y',t:`${p.id} · ${p.reason}`,s:`${p.cls} · ${LVW[p.lv]} · ${todo[p.stage]}`,act:'yOpen',arg:p.id,btn:'Открыть случай'}))}
+function yDesk(){const order={r:0,o:1,y:2,b:3};const list=PSY.slice().sort((a,b)=>order[a.lv]-order[b.lv]);const cur=PSY.find(p=>p.id===st.psy)||list[0];
+ const head=attn(yAttn(),'Случаи на сегодня')+`<div class="kpis">${kpi(86.4,'Индекс эмоц. благополучия','<span class="good">▲ 1,2</span> к прошлой неделе')}${kpi(23,'Список наблюдения','син. 12 · жёлт. 7 · оранж. 3 · <b>красн. 1</b>','чел.')}${kpi(5,'Новые сигналы за неделю','из них 1 — сообщение однокурсника','','warn')}${kpi(96,'Доля закрытых сигналов','<span class="good">в норме</span> · цель ≥ 95%','%')}</div>`;
+ if(!cur)return head+'<div class="panel"><p class="hint" style="margin:0">Нет сигналов, ожидающих обработки.</p></div>';
+ const days=cur.s.map((_,i)=>{const d=new Date(2026,10,2+i);return String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')});
+ return head+`<div class="row c12"><div class="panel"><h2>Случаи под наблюдением <small>имена скрыты</small></h2><div class="list">${list.map(p=>`<div class="item click ${p.id===cur.id?'on':''}" data-act="ySel" data-arg="${p.id}" tabindex="0"><div class="g"><b>${p.id} · ${p.reason}</b><span>${p.cls} · с ${p.since} · этап «${STAGES[p.stage]}»</span></div>${lvt(p.lv)}</div>`).join('')}</div>
+  <div class="lock">Система только подсказывает, решение принимает человек. Каждый сигнал подтверждает психолог; система не навешивает ярлыков на студентов.</div></div>
+ <div class="panel" id="ycase"><h2>${cur.id} <small>${cur.cls}</small>${lvt(cur.lv)}<span class="r"><button class="btn" data-act="yDismiss" data-arg="${cur.id}">Снять (ложный)</button><button class="btn warn" data-act="yUp" data-arg="${cur.id}">Повысить</button><button class="btn pri" data-act="yNext" data-arg="${cur.id}">${['Подтвердить, к оценке','Оценка готова, к вмешательству','Вмешательство записано, к наблюдению','Наблюдение окончено, в архив','В архиве'][cur.stage]}</button></span></h2>
+  <div class="steps">${STAGES.map((s,i)=>`<div class="${i<cur.stage?'done':i===cur.stage?'now':''}">${s}</div>`).join('')}</div>
+  <p class="hint" style="margin:12px 0 2px">Доля негативных эмоций за 30 дней: сравнение только с обычным состоянием самого студента</p>
+  <div class="legend"><span><i style="background:var(--blue)"></i>Доля негативных эмоций студента</span><span><i style="background:var(--mute)"></i>Личная норма (формируется за 2–4 недели после зачисления)</span></div>
+  ${line([{n:'Норма',c:'var(--mute)',dash:1,v:cur.s.map(()=>cur.base)},{n:'Студент',c:'var(--blue)',v:cur.s}],days,{h:170,min:5,max:45})}
+  <div class="row c2" style="margin:10px 0 0"><div><b>Эмоции за неделю</b><div class="stack" style="margin:8px 0 6px">${EMO.map((e,i)=>`<i style="width:${cur.emo[i]}%;background:${e[1]}" data-tip="${e[0]}: <b>${cur.emo[i]}%</b>"></i>`).join('')}</div><div class="legend">${EMO.map((e,i)=>`<span><i style="background:${e[1]};height:8px;width:8px;border-radius:2px"></i>${e[0]} ${cur.emo[i]}%</span>`).join('')}</div>
+   <b style="display:block;margin-top:8px">Данные из разных источников</b><ul class="tl" style="margin-top:6px">${cur.ev.map(e=>`<li style="grid-template-columns:96px 1fr"><time>${e[0]}</time><span>${e[1]}</span></li>`).join('')}</ul></div>
+  <div><b>Журнал сопровождения</b><ul class="tl" style="margin-top:6px">${cur.log.map(e=>`<li style="grid-template-columns:86px 1fr"><time>${e[0]}</time><span>${e[1]}</span></li>`).join('')}</ul></div></div></div></div>`}
+function yReport(){const act=PSY.filter(p=>p.stage<4),red=act.filter(p=>p.lv==='r').length,or=act.filter(p=>p.lv==='o').length;
+ return report({title:'Недельный отчёт по психологической безопасности',period:'25.11 – 01.12',to:'психолог',tone:red?'bad':or?'warn':'ok',
+  verdict:`В списке наблюдения 23 человека, за неделю 5 новых сигналов, индекс эмоционального благополучия по колледжу — 86,4. ${red||or?`<b>В первую очередь — случаи: ${[red?'красных '+red:'',or?'оранжевых '+or:''].filter(Boolean).join(', ')}</b>. `:'Красных и оранжевых случаев сейчас нет. '}<b>У набора 2024 доля негативных эмоций выше остальных</b>.`,
+  nums:kpi(86.4,'Индекс эмоц. благополучия','<span class="good">▲ 1,2</span> к прошлой неделе')+kpi(23,'Список наблюдения','син. 12 · жёлт. 7 · оранж. 3 · <b>красн. 1</b>','чел.')+kpi(5,'Новые сигналы за неделю','из них 1 — сообщение однокурсника','','warn')+kpi(96,'Доля закрытых сигналов','<span class="good">в норме</span> · цель ≥ 95%','%'),
+  attnTitle:'Случаи первой очереди (имена скрыты)',items:yAttn(),detailTitle:'Картина по группам',
+  detail:`<div class="row c2"><div><p class="hint" style="margin:0 0 6px">Негативные эмоции по наборам · эта неделя, %</p>${hbars(GRADE,{unit:'%',max:20,lw:96,hot:'Набор 2024'})}</div><div><p class="hint" style="margin:0 0 6px">Итоги обработки сигналов за месяц · всего 32</p>${hbars([['Вмешательство',19],['Снято (ложный)',9],['На наблюдении',3],['К специалистам',1]],{lw:130})}</div></div>`,
+  next:[['Студент A','12.12 — повторная оценка; до этого беседа раз в неделю'],['Набор 2024','Провести групповое занятие'],['Колледж','За две недели до сессии начать мероприятия по снятию стресса']],
+  foot:'🔒 Отчёт содержит данные по отдельным случаям и доступен только психологу. В версии для директора остаются только групповые данные.'})}
+
+/* ---------- Ответственный за учебную работу ---------- */
+function lAttn(){return TASKS.filter(t=>!t.done).map(t=>({lv:t.lv==='r'?'r':t.lv==='y'?'o':'y',t:`${t.who} · ${t.what}`,s:`срок: ${t.due}`,act:'goto',arg:'lTasks',btn:'Выполнить'}))}
+function lOverview(){const todo=TASKS.filter(t=>!t.done);
+ return attn(lAttn(),'С кем поговорить и какой группой заняться на этой неделе')+`<div class="kpis">${kpi(96.8,'Посещаемость отделения','<span class="bad">▼ 0,6%</span> к прошлой неделе','%','warn')}${kpi(17,'Опоздания за неделю','случаев')}${kpi(5,'Прогулы за неделю','случаев')}${kpi(todo.length,'Беседы к проведению',todo.length?'у 1 срок истекает в течение 48 ч':'<span class="good">все проведены</span>','',todo.length?'warn':'')}</div>
+ <div class="row c2"><div class="panel"><h2>Посещаемость по группам <small>эта неделя · %</small></h2>${hbars(CLASSES.map(c=>[c[0],c[1]]),{unit:'%',max:100,lw:80,hot:'ИТ-24-1'})}<p class="hint">Самая низкая — у группы ИТ-24-1 (94,1%), 3 прогула.</p></div>
+ <div class="panel"><h2>Опоздания и прогулы за 7 дней <small>случаев</small></h2><div class="legend"><span><i style="background:var(--blue)"></i>Опоздания</span><span><i style="background:var(--orange)"></i>Прогулы</span></div>${line([{n:'Опоздания',c:'var(--blue)',v:ATT7.map(a=>a[0])},{n:'Прогулы',c:'var(--orange)',v:ATT7.map(a=>a[1])}],WEEK.map(w=>w[0]),{h:150,unit:'',min:0,max:8})}<p class="hint">29.11 и 30.11 — выходные. Данные — автоматическая отметка по распознаванию лиц на входе.</p></div></div>
+ <div class="panel"><h2>Студенты, требующие внимания <small>только пометка «нужна беседа», без данных об эмоциях</small></h2><div class="list">${STU.filter(s=>s.flag||s.att<91).map(s=>`<div class="item click ${s.flag?'hot':''}" data-act="lStu" data-arg="${s.n}" tabindex="0"><div class="g"><b>${s.n}</b><span>${s.c} · посещаемость ${s.att}% · опоздания ${s.late} · прогулы ${s.abs} · поздние возвр. ${s.night}</span></div>${s.flag?`<span class="tag lv-${s.flag}">Психолог: нужна беседа</span>`:'<span class="tag p-m">Пропуски</span>'}</div>`).join('')}</div>
+  <div class="lock">🔒 Ответственный за учебную работу видит только посещаемость закреплённых студентов и пометку «нужна беседа»; данные об эмоциях и психологические карты ему недоступны.</div></div>`}
+function lReport(){const todo=TASKS.filter(t=>!t.done),stu=STU.filter(s=>s.flag||s.att<91);
+ return report({title:'Недельный отчёт: посещаемость и беседы',period:'25.11 – 01.12 · отделение ИТ',to:'ответственный за учебную работу',tone:todo.some(t=>t.lv)?'warn':'ok',
+  verdict:`Посещаемость отделения за неделю — 96,8%, на 0,6 п. п. ниже, чем неделей ранее. ${todo.length?`<b>Не проведено бесед: ${todo.length}</b>; `:'Все беседы проведены; '}<b>у группы ИТ-24-1 самая низкая посещаемость на отделении</b> (94,1%).`,
+  nums:kpi(96.8,'Посещаемость за неделю','<span class="bad">▼ 0,6%</span> к прошлой неделе','%','warn')+kpi(17,'Опоздания','случаев')+kpi(5,'Прогулы','случаев')+kpi(todo.length,'Беседы к проведению',todo.length?'у 1 срок истекает в течение 48 ч':'<span class="good">все проведены</span>','',todo.length?'warn':''),
+  attnTitle:'С кем поговорить и какой группой заняться',items:lAttn(),detailTitle:'Данные подробно',
+  detail:`<div class="row c2"><div><p class="hint" style="margin:0 0 6px">Посещаемость по группам · %</p>${hbars(CLASSES.map(c=>[c[0],c[1]]),{unit:'%',max:100,lw:80,hot:'ИТ-24-1'})}</div>
+   <div><p class="hint" style="margin:0 0 6px">Студенты, требующие внимания</p><table><tbody>${stu.map(s=>`<tr class="click ${s.flag?'hot':''}" data-act="lStu" data-arg="${s.n}" tabindex="0"><td><b>${s.n}</b></td><td class="tr">посещаемость ${s.att}%</td><td>${s.flag?`<span class="tag lv-${s.flag}">Нужна беседа</span>`:'<span class="tag p-m">Пропуски</span>'}</td></tr>`).join('')}</tbody></table></div></div>`,
+  next:[['Айдана С.','До 02.12 09:00 провести беседу и заполнить отзыв'],['Группа ИТ-24-1','До 04.12 провести классный час'],['Данияр Б.','Выяснить причину поздних возвращений и связаться с родителями']],
+  foot:'🔒 В отчёте только посещаемость, режим и пометки «нужна беседа»; данных об эмоциях и психологических карт в нём нет.'})}
+
+/* ---------- Управление образования ---------- */
+function eAttn(){return [...live().filter(s=>s.close<95||s.resp>30).sort((a,b)=>a.close-b.close).map(s=>({lv:s.close<92?'r':'o',t:`${s.n} · закрыто ${s.close}% тревог`,s:`${s.d} · ниже цели 95%${s.resp>30?` · доставка ${s.resp} с — дольше цели 30 с`:''}`,act:'eSch',arg:s.n,btn:'Открыть / на контроль'})),
+ {lv:'y',t:'Третий этап внедрения выполнен на 35%',s:'3 учреждения внедряются · срок завершения — июнь 2027 г.',act:'goto',arg:'eProgress',btn:'Ход внедрения'}]}
+function eOverview(){const L=live(),d=st.ed||'';const tot=L.reduce((a,s)=>a+s.al,0);const avg=k=>(L.reduce((a,s)=>a+s[k],0)/L.length).toFixed(1);
+ const rows=SCH.filter(s=>!d||s.d===d);const mx=Math.max(...DIST.map(x=>x.sch));const low=s=>s.st==='Подключена'&&s.close<95;
+ return attn(eAttn(),'Взять на контроль')+`<div class="kpis">${kpi(L.length,'Подключено учреждений','ещё 3 внедряются, 2 планируются')}${kpi(L.reduce((a,s)=>a+s.stu,0),'Охват обучающихся','в подключённых учреждениях','чел.')}${kpi(tot,'Тревоги за ноябрь','<span class="good">▼ на 54</span> к октябрю')}${kpi(avg('close'),'Доля закрытых тревог','<span class="good">в норме</span> · цель ≥ 95%','%')}</div>
+ <div class="row c32"><div class="panel"><h2>Подключение по Жамбылской области <small>схема, не точная карта · чем больше круг, тем больше учреждений · нажмите для фильтра</small>${d?`<span class="r"><button class="btn" data-act="eDist" data-arg="">Показать все</button></span>`:''}</h2>
+ <svg class="map" viewBox="0 0 600 360" role="img" aria-label="Схема подключённых учреждений по районам Жамбылской области"><rect width="600" height="360" fill="url(#gr2)" rx="10"/><defs><pattern id="gr2" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#EEF1F5" stroke-width="1"/></pattern></defs>
+ <path d="M40,60 L180,30 L400,40 L520,100 L580,240 L560,300 L400,310 L260,340 L120,345 L40,300 L60,200 Z" fill="rgba(233,238,245,.8)" stroke="var(--line2)" stroke-width="1.5" stroke-dasharray="6 5"/>
+ ${DIST.map(x=>{const r=x.sch?12+x.sch/mx*20:8;return `<g data-act="eDist" data-arg="${x.n}" data-tip="<b>${x.n}</b><br>Учреждений (вкл. внедряемые и планируемые): <b>${x.sch}</b>"><circle class="bub ${d&&d!==x.n?'off':''}" cx="${x.x}" cy="${x.y}" r="${r}" fill="${x.sch?'var(--blue)':'#E9EEF5'}" fill-opacity="${x.sch ? 0.35+0.5*x.sch/mx : 1}"/>${x.sch?`<text x="${x.x}" y="${x.y+4}" style="font-weight:700">${x.sch}</text>`:''}<text class="s" x="${x.x}" y="${x.y-r-6}" style="font-size:11px;fill:var(--ink)">${x.n}</text></g>`}).join('')}</svg></div>
+ <div class="panel"><h2>${d?'Учреждения: '+d:'Учреждения области'} <small>${rows.length}</small></h2><div class="list" style="max-height:372px;overflow:auto">${rows.map(s=>`<div class="item click ${low(s)?'hot':''}" data-act="eSch" data-arg="${s.n}" tabindex="0"><div class="g"><b>${s.n}${s.tag?` <span class="tag s-go">${s.tag}</span>`:''}</b><span>${s.d} · ${s.stu} чел.${s.st==='Подключена'?` · закрыто ${s.close}%`:''}</span></div>${low(s)?'<span class="tag s-new">Ниже цели</span>':sta(s.st)}</div>`).join('')||'<p class="hint">В этом районе пока нет подключённых учреждений.</p>'}</div></div></div>
+ <div class="row c2"><div class="panel"><h2>Тревоги по области по месяцам <small>меняется по мере подключения учреждений</small></h2>${vbar(MONTHS.map(m=>[m[0],m[2]]),{})}<p class="hint">Пик пришёлся на сентябрь, когда к началу учебного года подключилось большинство учреждений; затем число тревог снижается: учреждения по данным скорректировали дежурства и порядок работы.</p></div>
+ <div class="panel"><h2>Типы тревог за ноябрь <small>всего по области</small></h2>${hbars(ALTYPE,{lw:170})}</div></div>
+ <div class="lock">🔒 В режиме управления образования — только сводные показатели по учреждениям, без личных данных студентов и видео с объектов. Данные ежедневно автоматически передаются платформами учреждений.</div>`}
+function eReport(){const L=live(),bad=L.filter(s=>s.close<95),tot=L.reduce((a,s)=>a+s.al,0),avg=k=>(L.reduce((a,s)=>a+s[k],0)/L.length).toFixed(1);
+ return report({title:'Месячный отчёт по умным кампусам области',period:'ноябрь 2026 г. · Жамбылская область',to:'управление образования',tone:bad.length?'warn':'ok',
+  verdict:`В области подключено учреждений: ${L.length}. За ноябрь — ${tot} тревог, снижение второй месяц подряд; средняя доля закрытых тревог — ${avg('close')}%, цель достигнута. ${bad.length?`<b>Учреждений с долей закрытых тревог ниже 95%: ${bad.length} — их нужно взять на контроль</b>; `:''}третий этап внедрения выполнен на 35%.`,
+  nums:kpi(L.length,'Подключено учреждений','ещё 3 внедряются, 2 планируются')+kpi(tot,'Тревоги за ноябрь','<span class="good">▼ на 54</span> к октябрю')+kpi(avg('close'),'Доля закрытых тревог','<span class="good">в норме</span> · цель ≥ 95%','%')+kpi(bad.length,'Не достигли цели','закрыто менее 95% тревог','',bad.length?'bad':''),
+  attnTitle:'Учреждения и вопросы на контроль',items:eAttn(),detailTitle:'Данные подробно',
+  detail:`<div class="row c2"><div><p class="hint" style="margin:0 0 6px">Тревоги по области по месяцам</p>${vbar(MONTHS.map(m=>[m[0],m[2]]),{h:150})}</div>
+   <div><p class="hint" style="margin:0 0 6px">5 учреждений с самой низкой долей закрытых тревог</p><table><thead><tr><th>Учреждение</th><th class="tr">Закрыто</th><th class="tr">Доставка</th></tr></thead><tbody>${L.slice().sort((a,b)=>a.close-b.close).slice(0,5).map(s=>`<tr class="click ${s.close<95?'hot':''}" data-act="eSch" data-arg="${s.n}" tabindex="0"><td>${s.n}</td><td class="tr">${s.close}%</td><td class="tr">${s.resp} с</td></tr>`).join('')}</tbody></table></div></div>`,
+  next:[['Кордайская школа-интернат','Направить напоминание; пояснение по мерам — в течение двух недель'],['Школа № 12 г. Тараз','Проверить записи об обработке незакрытых тревог'],['Третий этап','В декабре завершить подключение платформ в 3 внедряемых учреждениях']],
+  foot:'🔒 В отчёте только сводные показатели по учреждениям, без личных данных студентов и видео с объектов.'})}
+
+/* ================= Роли: у каждой «Главное сегодня → рабочие страницы → отчёт» ================= */
+const ROLES={
+ principal:{name:'Директор',short:'Директор',org:SCHOOL,attn:pAttn,desc:'Сразу видно, что требует решения; недельный отчёт даёт вывод по неделе. Доступны также видео и обработка тревог',scope:'<b>Доступно:</b> сводка по колледжу, журнал событий, общие тренды, все события безопасности, состояние устройств, видео онлайн и архив.<br><b>Недоступно:</b> личные психологические данные студентов.',
+  pages:[['Главное сегодня','Обзор',pOverview],['Недельный отчёт','Обзор',pReport],['Оперативный центр','Объект',sLive],['Видеонаблюдение','Объект',sVideo],['Тревоги и оборудование','Объект',sOps],['Журнал событий','Журнал',pEvents]]},
+ security:{name:'Ответственный за безопасность',short:'Безопасность',org:SCHOOL,attn:sAttn,desc:'Тревоги без назначенной охраны — в самом верху; карта, видео, назначение и закрытие в одном месте',scope:'<b>Доступно:</b> все события безопасности, состояние устройств, видео онлайн и архив.<br><b>Недоступно:</b> данные об эмоциях и психологические карты (приходит только связанный красный сигнал).',
+  pages:[['Главное сегодня','Объект',sLive],['Видеонаблюдение','Объект',sVideo],['Тревоги и оборудование','Объект',sOps],['Суточный отчёт','Отчёт',sReport]]},
+ psy:{name:'Психолог',short:'Психолог',org:SCHOOL,attn:yAttn,desc:'Случаи на сегодня — в самом верху; сравнение с личной нормой, сопровождение случая до закрытия',scope:'<b>Доступно:</b> психологические сигналы, карточки случаев, данные из разных источников (имена скрыты).<br><b>Единственная</b> роль с доступом к личным психологическим данным.',
+  pages:[['Главное сегодня','Случаи',yDesk],['Карточки случаев','Случаи',yCases],['Общие тренды','Анализ',yTrend],['Недельный отчёт','Анализ',yReport]]},
+ study:{name:'Ответственный за учебную работу',short:'Учебная работа',org:SCHOOL+' · отделение ИТ',attn:lAttn,desc:'С кем поговорить и какой группой заняться на этой неделе; посещаемость и режим — на одном экране',scope:'<b>Доступно:</b> посещаемость, режим и задачи по беседам для 6 групп отделения.<br><b>Недоступно:</b> данные об эмоциях и психологические карты — только пометка «нужна беседа».',
+  pages:[['Главное сегодня','Работа',lOverview],['Посещаемость','Работа',lStudents],['Беседы','Работа',lTasks],['Недельный отчёт','Отчёт',lReport]]},
+ edu:{name:'Управление образования',short:'Управление обр.',org:'Управление образования Жамбылской области',attn:eAttn,desc:'Учреждения, которые нужно взять на контроль, — в самом верху; сравнение по области и ход внедрения',scope:'<b>Доступно:</b> сводные показатели и рейтинг учреждений, ход внедрения.<br><b>Недоступно:</b> любые личные данные студентов и видео с объектов.',
+  pages:[['Главное сегодня','Область',eOverview],['Сравнение учреждений','Область',eSchools],['Ход внедрения','Область',eProgress],['Месячный отчёт','Отчёт',eReport]]},
+};
+const ACT2={
+ goto:a=>goPage(window[a]),
+ pArea:a=>{st.pf={area:a,q:'',s:''};goPage(pEvents)},
+ pDecide:a=>{const x=DEC.find(d=>d.id==a);(st.dec||(st.dec={}))[x.id]=true;toast(`Резолюция наложена: ${x.t}. Передано ${x.to}`);render(false)},
+ pPlan:()=>{st.psyPlan=true;toast('Демо: передано психологу для планирования групповых занятий');render(false)},
+ sTab:a=>{st.ot=a;goPage(sOps)}, sTabSet:a=>{st.ot=a;render(false)},
+};
+
 /* ================= Отрисовка и взаимодействие ================= */
 function render(anim=true){const R=ROLES[role],P=R.pages[page];
  $('#title').textContent=P[0];$('#sub').textContent=R.org+' | 01.12.2026, вт';
- const pend=LIVE.filter(a=>a.st==='Ожидает').length;
- $('#nav').innerHTML=`<div class="cap">Рабочее место: ${R.short}</div>`+R.pages.map((p,i)=>`<button class="${i===page?'on':''}" data-nav="${i}"><span>${p[1]}</span>${p[0]}${p[2]===sHandle&&pend?`<em>${pend}</em>`:''}${role==='study'&&i===2&&TASKS.some(t=>!t.done)?`<em>${TASKS.filter(t=>!t.done).length}</em>`:''}</button>`).join('');
- $('#me').innerHTML=`<div class="av">${R.ic}</div><div><b>Администратор admin</b><span>Текущая роль: ${R.name}</span></div>`;$('#scope').innerHTML='🔐 Права доступа<br>'+R.scope;
- $('#roles').innerHTML=Object.entries(ROLES).map(([k,r])=>`<button class="${k===role?'on':''}" data-role="${k}" role="tab" aria-selected="${k===role}" title="${r.name}">${r.ic} ${r.short}</button>`).join('');
+ const pend=LIVE.filter(a=>a.st==='Ожидает').length,hot=R.attn().filter(a=>a.lv==='r'||a.lv==='o').length;let grp='';
+ $('#nav').innerHTML=R.pages.map((p,i)=>{const n=i===0?hot:p[2]===sOps?pend:0;const cap=p[1]!==grp?`<div class="cap">${grp=p[1]}</div>`:'';return cap+`<button class="${i===page?'on':''}" data-nav="${i}">${p[0]}${n?`<em>${n}</em>`:''}</button>`}).join('');
+ $('#me').innerHTML=`<div class="av">${R.name[0]}</div><div><b>Администратор admin</b><span>Текущая роль: ${R.name}</span></div>`;$('#scope').innerHTML=R.scope;
+ $('#roles').innerHTML=Object.entries(ROLES).map(([k,r])=>`<button class="${k===role?'on':''}" data-role="${k}" role="tab" aria-selected="${k===role}" title="${r.name}">${r.short}</button>`).join('');
  const v=$('#view'),sc=v.scrollTop;v.classList.toggle('fade',anim);v.innerHTML=P[2]();if(anim){v.scrollTop=0;countUp()}else v.scrollTop=sc;vTick();
  clearInterval(liveTimer);if(P[2]===sLive)liveTimer=setInterval(()=>{if(!$('#mask').classList.contains('on'))simAlarm()},9000);
  const q=$('#pq');if(q)q.oninput=()=>{st.pf.q=q.value;const p=q.selectionStart;render(false);const n=$('#pq');n.focus();n.setSelectionRange(p,p)}}
@@ -681,7 +947,7 @@ const ACT={
   <div class="lock">🔒 Только сводные показатели учреждения. Управление образования не может перейти к данным отдельных обучающихся или видео с объектов.</div></div></div>
   <footer><button class="btn" data-act="toast" data-arg="Демо: учреждению отправлено напоминание о контроле">Напомнить о контроле</button><button class="btn pri" data-act="toast" data-arg="Демо: месячный отчёт учреждения выгружен">Выгрузить отчёт за месяц</button></footer>`)},
 };
-Object.assign(ACT,VACT);
+Object.assign(ACT,VACT,ACT2);
 document.addEventListener('click',e=>{
  const r=e.target.closest('[data-role]');if(r)return setRole(r.dataset.role);
  const n=e.target.closest('[data-nav]');if(n){page=+n.dataset.nav;return render()}
@@ -696,7 +962,7 @@ const tip=$('#tip');
 document.addEventListener('mousemove',e=>{const t=e.target.closest('[data-tip]');if(!t){tip.style.display='none';return}
  tip.innerHTML=t.dataset.tip;tip.style.display='block';const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(innerWidth-w-8,e.clientX+14)+'px';tip.style.top=Math.max(8,e.clientY-h-10)+'px'});
 setInterval(()=>{$('#clock').textContent='● '+new Date().toTimeString().slice(0,8);vTick()},1000);
-$('#cards').innerHTML=Object.entries(ROLES).map(([k,r])=>`<button class="rc" data-role="${k}"><span class="ic">${r.ic}</span><b>${r.name}</b><span>${r.desc}</span><em>Войти →</em></button>`).join('');
+$('#cards').innerHTML=Object.entries(ROLES).map(([k,r])=>`<button class="rc" data-role="${k}"><b>${r.name}</b><span>${r.desc}</span><em>Войти →</em></button>`).join('');
 render();
 let logged=false;try{logged=sessionStorage.getItem('sc_login')==='admin'}catch(_){}showGate(logged);
 </script>
