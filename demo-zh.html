@@ -13,6 +13,7 @@ button,select,input{font:inherit;color:inherit}
 button{cursor:pointer}
 .num{font-variant-numeric:tabular-nums}
 
+/* ---------- 外壳 ---------- */
 .app{display:grid;grid-template-columns:216px 1fr;height:100vh}
 aside{background:rgba(255,255,255,.85);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:16px 12px;min-height:0}
 .logo{display:flex;align-items:center;gap:10px;padding:4px 6px 16px;border-bottom:1px solid var(--line)}
@@ -47,6 +48,7 @@ nav button em{margin-left:auto;font-style:normal;font-size:11px;background:var(-
 .view.fade>*{animation:in .35s ease both}
 @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
+/* ---------- 通用组件 ---------- */
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:14px}
 .kpi{background:var(--panel);border:1px solid var(--line2);border-radius:14px;padding:13px 16px;position:relative;overflow:hidden}
 .kpi::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(47,111,237,.22),transparent 70%)}
@@ -82,6 +84,7 @@ td img{width:78px;height:46px;object-fit:cover;border-radius:6px;display:block;b
 .lv-蓝{background:#E9EEF5;color:var(--lvb)}.lv-黄{background:rgba(214,154,0,.16);color:var(--yellow)}.lv-橙{background:rgba(224,123,26,.16);color:#A85A0A}.lv-红{background:rgba(220,59,69,.16);color:#B4232D}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
 
+/* 图表 */
 svg.ch{width:100%;display:block;overflow:visible}
 svg.ch text{fill:var(--soft);font-size:11px}
 svg.ch .val{fill:var(--ink);font-size:11px;font-weight:600}
@@ -122,6 +125,7 @@ svg.ch .grid{stroke:#E3E8EF;stroke-width:1}
 .tl li::before{content:"";position:absolute;left:-5px;top:11px;width:8px;height:8px;border-radius:50%;background:var(--teal)}
 .tl time{color:var(--soft);font-variant-numeric:tabular-nums}
 
+/* 视频墙与地图 */
 .wall{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .cam{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--line2);background:#000;cursor:pointer}
 .cam img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.9) contrast(1.05)}
@@ -147,6 +151,7 @@ svg.map g.alarm .ring{animation:ring 1.4s infinite}
 svg.map .bub{cursor:pointer;stroke:var(--panel);stroke-width:2;transition:opacity .2s}
 svg.map .bub.off{opacity:.3}
 
+/* 视频监控 */
 .vwrap{display:grid;grid-template-columns:200px minmax(0,1fr) 236px;gap:14px;align-items:start}
 @media(max-width:1100px){.vwrap{grid-template-columns:1fr}}
 .vbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
@@ -181,6 +186,7 @@ svg.map .bub.off{opacity:.3}
 .tlb .ph{position:absolute;top:-4px;bottom:-4px;width:2px;background:#1B2330;pointer-events:none}
 .tlh{display:flex;justify-content:space-between;font-size:10px;color:var(--mute);margin-top:3px;font-variant-numeric:tabular-nums}
 
+/* 弹窗与提示 */
 .mask{position:fixed;inset:0;background:rgba(20,28,40,.45);backdrop-filter:blur(3px);display:none;z-index:50;align-items:center;justify-content:center;padding:20px}
 .mask.on{display:flex}
 .modal{background:var(--panel);border:1px solid var(--line2);border-radius:16px;max-width:980px;width:100%;max-height:92vh;overflow:auto;box-shadow:0 20px 60px rgba(20,28,40,.2),0 0 40px rgba(47,111,237,.15)}
@@ -199,6 +205,7 @@ svg.map .bub.off{opacity:.3}
 #toast div{background:#FFFFFF;border:1px solid var(--line2);border-left:4px solid var(--teal);border-radius:10px;padding:9px 14px;font-size:13px;box-shadow:0 8px 24px rgba(20,28,40,.14);animation:in .3s ease;max-width:340px}
 #toast div.red{border-left-color:var(--red)}
 
+/* 入口 */
 .gate{position:fixed;inset:0;z-index:60;background:linear-gradient(rgba(255,255,255,.86),rgba(255,255,255,.97)),url('img/bg-campus.jpg') center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;overflow:auto}
 .gate.off{display:none}
 .gate h1{font-size:40px;margin:0;letter-spacing:4px;text-align:center}
@@ -217,6 +224,7 @@ svg.map .bub.off{opacity:.3}
 [hidden]{display:none!important}
 .gate small{margin-top:24px;color:var(--mute)}
 
+/* ================= v2：简洁布局 + 关注高亮 + 结构化报告 ================= */
 body{background:var(--bg)}
 .app{grid-template-columns:208px 1fr}
 aside{background:#F8FAFC;padding:18px 12px}
@@ -266,10 +274,12 @@ nav button.on{background:#E9EEF5;border:0;box-shadow:inset 3px 0 0 var(--blue)}
 .rc:hover{box-shadow:none}
 .lock{border:0;border-left:2px solid var(--line2);border-radius:0;padding:2px 0 2px 10px}
 
+/* 需要特别关注的行 */
 tr.hot{background:rgba(220,59,69,.08)}
 tr.hot td:first-child{box-shadow:inset 3px 0 0 var(--red)}
 .item.hot{border-color:var(--red);background:rgba(220,59,69,.08)}
 
+/* 关注条 */
 .attn{border:1px solid rgba(220,59,69,.5);background:rgba(220,59,69,.07);border-radius:12px;padding:14px 16px;margin-bottom:16px}
 .attn.mild{border-color:rgba(224,123,26,.5);background:rgba(224,123,26,.06)}
 .attn.ok{border-color:rgba(30,158,99,.4);background:rgba(30,158,99,.06);color:var(--green);font-weight:600}
@@ -293,12 +303,14 @@ tr.hot td:first-child{box-shadow:inset 3px 0 0 var(--red)}
 .at.click:hover{background:#E9EEF5}
 .at:focus-visible,.tabs button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
 
+/* 页内标签 */
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:16px}
 .tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 14px;color:var(--soft)}
 .tabs button:hover{color:var(--ink)}
 .tabs button.on{color:var(--ink);font-weight:700;border-bottom-color:var(--blue)}
 .tabs em{font-style:normal;font-size:11px;background:var(--red);color:#fff;border-radius:10px;padding:0 7px;font-weight:700;margin-left:4px}
 
+/* 结构化报告 */
 .rep{max-width:980px;margin:0 auto;background:var(--panel);border-radius:14px;padding:28px 32px}
 .rep-h{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;margin-bottom:18px}
 .rep-h h2{margin:0 0 2px;font-size:22px}
@@ -323,6 +335,7 @@ tr.hot td:first-child{box-shadow:inset 3px 0 0 var(--red)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{body{overflow:visible;background:#fff}aside,.top,#toast,.rep-h .btn{display:none!important}.app{display:block;height:auto}.view{overflow:visible;padding:0}}
 
+/* 更多场景：16 画面 + 摄像机树滚动 + 监控画面质感 */
 .vgrid.g16{grid-template-columns:repeat(4,1fr);gap:4px}
 .vgrid.g16 .ai{display:none}
 .vgrid.g16 .osd2,.vgrid.g16 .rec{font-size:10px;padding:0 4px}
@@ -341,6 +354,7 @@ tr.hot td:first-child{box-shadow:inset 3px 0 0 var(--red)}
 .verdict span,.attn.mild h2 em{color:#fff}
 .kpi.warn .v{color:#B07A00}.at .lvl{color:#B07A00}
 svg.map text{fill:var(--ink)}
+/* 关注清单：白卡片 + 细线分行 + 小标签 */
 .attn,.attn.mild{border:1px solid var(--line);background:var(--card);padding:0;overflow:hidden}
 .attn h2{margin:0;padding:14px 18px 12px;font-size:15px;gap:10px}
 .attn h2 small{font-weight:400;font-size:12px;color:var(--soft)}
@@ -411,17 +425,17 @@ const SCHOOL='江布尔理工高等学院';
 /* ================= 示意数据 ================= */
 const AREAS=['校门','周界','食堂','操场','楼道','宿舍'];
 const EVENTS=[
- {id:1,d:'11-25',t:'07:42:16',area:'校门',type:'陌生人尾随',lv:'中',push:8,st:'已处理',img:'bg-gate.jpg',box:[52,22,16,56],cam:'A 楼主入口 · 人脸识别一体机',who:'安全负责人',note:'未登记人员跟随学生进入，一体机提示陌生人，门岗核实为送餐人员，已登记离开。',steps:[['07:42:16','AI 识别：未授权人员尾随'],['07:42:24','推送安全负责人'],['07:43:40','门岗到场核实'],['07:46:02','登记后结案']]},
- {id:2,d:'11-25',t:'10:05:31',area:'楼道',type:'楼梯拥挤',lv:'中',push:6,st:'已处理',img:'sc-stairs.jpg',box:[38,40,34,48],cam:'A 楼 · 2 层楼梯',who:'值班老师',note:'课间楼梯人流密度超过阈值，持续 40 秒。值班老师到场疏导。',steps:[['10:05:31','AI 识别：人流密度超阈值'],['10:05:37','推送值班老师'],['10:06:50','老师到场疏导'],['10:09:10','密度恢复正常，结案']]},
- {id:3,d:'11-26',t:'10:06:12',area:'楼道',type:'楼梯拥挤',lv:'中',push:7,st:'已处理',img:'sc-stairs.jpg',box:[36,38,36,50],cam:'A 楼 · 2 层楼梯',who:'值班老师',note:'同一楼梯连续第二天课间拥挤，已建议增加课间值守。',steps:[['10:06:12','AI 识别：人流密度超阈值'],['10:06:19','推送值班老师'],['10:07:05','老师到场疏导'],['10:10:00','结案，并列入校长决策事项']]},
- {id:4,d:'11-26',t:'12:18:44',area:'食堂',type:'后厨未戴帽',lv:'低',push:9,st:'已处理',img:'sc-kitchen.jpg',box:[30,30,22,50],cam:'食堂后厨 · 操作间',who:'后勤负责人',note:'后厨一名工作人员未戴工作帽，已现场整改并记录。',steps:[['12:18:44','AI 识别：未戴工作帽'],['12:18:53','抓拍推送后勤负责人'],['12:25:10','现场整改'],['12:26:00','结案']]},
- {id:5,d:'11-27',t:'15:22:08',area:'操场',type:'打斗',lv:'高',push:11,st:'已处理',img:'sc-play.jpg',box:[28,18,40,70],cam:'操场东侧 · 行为分析',who:'安全负责人、学习负责人',note:'两名学生在活动中发生推搡，就近体育老师制止。双方已约谈，无人受伤。',steps:[['15:22:08','AI 识别：打斗行为'],['15:22:19','推送安全负责人、学习负责人'],['15:23:05','体育老师到场制止'],['16:40:00','双方约谈完成，结案']]},
- {id:6,d:'11-27',t:'16:02:50',area:'楼道',type:'奔跑追逐',lv:'低',push:7,st:'已处理',img:'sc-chase.jpg',box:[24,36,30,44],cam:'Б 楼 · 1 层走廊',who:'值班老师',note:'放学时多名学生在走廊奔跑追逐，值班老师提醒后停止。',steps:[['16:02:50','AI 识别：奔跑追逐'],['16:02:57','推送值班老师'],['16:03:40','老师到场提醒'],['16:04:30','结案']]},
+ {id:1,d:'11-25',t:'07:42:16',area:'校门',type:'陌生人尾随',lv:'中',push:8,st:'已处理',img:'bg-gate.jpg',box:[52,22,16,56],cam:'A 楼主入口 · 人脸识别终端',who:'安全负责人',note:'未登记人员跟随学生进入，人脸终端提示陌生人，门岗核实为送餐人员，已登记离开。',steps:[['07:42:16','AI 识别：未授权人员尾随'],['07:42:24','推送安全负责人'],['07:43:40','门岗到场核实'],['07:46:02','登记后结案']]},
+ {id:2,d:'11-25',t:'10:05:31',area:'楼道',type:'楼梯拥挤',lv:'中',push:6,st:'已处理',img:'sc-stairs.jpg',box:[38,40,34,48],cam:'A 楼 2–3 层楼梯 · 双目行为分析',who:'值班老师',note:'课间楼梯人流密度超过阈值，持续 40 秒。值班老师到场疏导。',steps:[['10:05:31','AI 识别：人流密度超阈值'],['10:05:37','推送值班老师'],['10:06:50','老师到场疏导'],['10:09:10','密度恢复正常，结案']]},
+ {id:3,d:'11-26',t:'10:06:12',area:'楼道',type:'楼梯拥挤',lv:'中',push:7,st:'已处理',img:'sc-stairs.jpg',box:[36,38,36,50],cam:'A 楼 2–3 层楼梯 · 双目行为分析',who:'值班老师',note:'同一楼梯连续第二天课间拥挤，已建议增加课间值守。',steps:[['10:06:12','AI 识别：人流密度超阈值'],['10:06:19','推送值班老师'],['10:07:05','老师到场疏导'],['10:10:00','结案，并列入校长决策事项']]},
+ {id:4,d:'11-26',t:'12:18:44',area:'食堂',type:'就餐拥挤',lv:'中',push:9,st:'已处理',img:'cam/canteen-29.jpg',box:[14,42,50,36],cam:'餐厅取餐区 · 双目客流',who:'值班老师',note:'午餐高峰取餐区人数超过上限，值班老师到场分流，6 分钟后恢复正常。',steps:[['12:18:44','AI 识别：取餐区人数超过上限'],['12:18:53','推送值班老师'],['12:20:10','老师到场分流'],['12:25:00','人数恢复正常，结案']]},
+ {id:5,d:'11-27',t:'15:22:08',area:'操场',type:'打斗',lv:'高',push:11,st:'已处理',img:'sc-play.jpg',box:[28,18,40,70],cam:'体育场边 · 行为分析',who:'安全负责人、学习负责人',note:'两名学生在活动中发生推搡，就近体育老师制止。双方已约谈，无人受伤。',steps:[['15:22:08','AI 识别：打斗行为'],['15:22:19','推送安全负责人、学习负责人'],['15:23:05','体育老师到场制止'],['16:40:00','双方约谈完成，结案']]},
+ {id:6,d:'11-27',t:'16:02:50',area:'楼道',type:'奔跑追逐',lv:'低',push:7,st:'已处理',img:'sc-chase.jpg',box:[24,36,30,44],cam:'Б 楼 2 层楼梯口 · 双目行为分析',who:'值班老师',note:'放学时多名学生在楼梯口奔跑追逐，值班老师提醒后停止。',steps:[['16:02:50','AI 识别：奔跑追逐'],['16:02:57','推送值班老师'],['16:03:40','老师到场提醒'],['16:04:30','结案']]},
  {id:7,d:'11-28',t:'13:36:27',area:'楼道',type:'顶层楼梯间独自滞留',lv:'高',push:9,st:'跟进中',img:'cam/stairs-2.jpg',box:[31,17,38,81],cam:'A 楼 3 层楼梯间 · 双目行为分析',who:'安全负责人、学习负责人、心理老师',note:'一名学生午休时独自在 A 楼顶层楼梯间停留超过 5 分钟。安保 2 分钟内到场陪同离开。已同步触发心理红色预警，心理老师正在跟进。',steps:[['13:36:27','AI 识别：单人长时间滞留'],['13:36:36','推送安全负责人、学习负责人、心理老师'],['13:38:20','安保到场，陪同离开'],['14:10:00','心理老师首次访谈'],['— —','持续跟进中，2 周后复评']]},
- {id:8,d:'11-28',t:'21:47:03',area:'周界',type:'夜间翻墙',lv:'高',push:10,st:'已处理',img:'sc-night.jpg',box:[40,26,18,50],cam:'北侧围墙 · TiOC 枪机',who:'安全负责人',note:'夜间一人从北侧围墙翻入，摄像机声光警戒后离开。经核实为晚归学生，已交学习负责人处理。',steps:[['21:47:03','AI 识别：区域入侵（人形）'],['21:47:04','摄像机声光警戒'],['21:47:13','推送安全负责人，大屏弹出画面'],['21:50:30','安保到场核实身份'],['22:05:00','移交学习负责人，结案']]},
- {id:9,d:'11-30',t:'12:05:20',area:'食堂',type:'后厨未戴口罩',lv:'低',push:8,st:'已处理',img:'sc-kitchen.jpg',box:[30,30,22,50],cam:'食堂后厨 · 操作间',who:'后勤负责人',note:'后厨一名工作人员未戴口罩，已现场整改并记录。',steps:[['12:05:20','AI 识别：未戴口罩'],['12:05:28','抓拍推送后勤负责人'],['12:07:00','现场整改'],['12:12:00','结案']]},
- {id:10,d:'12-01',t:'10:04:58',area:'楼道',type:'楼梯拥挤',lv:'中',push:6,st:'已处理',img:'sc-stairs.jpg',box:[40,40,32,46],cam:'A 楼 · 2 层楼梯',who:'值班老师',note:'课间楼梯拥挤，值班老师疏导。',steps:[['10:04:58','AI 识别：人流密度超阈值'],['10:05:04','推送值班老师'],['10:05:50','老师到场疏导'],['10:08:00','结案']]},
- {id:11,d:'12-01',t:'10:21:40',area:'操场',type:'跌倒不起',lv:'中',push:7,st:'跟进中',img:'sc-play.jpg',box:[46,40,22,40],cam:'操场西侧 · 行为分析',who:'校医、体育老师',note:'体育课一名学生跌倒后 15 秒未起身，校医到场处理，脚踝扭伤，已通知家长。',steps:[['10:21:40','AI 识别：跌倒不起（超时确认）'],['10:21:47','推送校医、体育老师'],['10:23:10','校医到场'],['10:40:00','通知家长，观察中']]},
+ {id:8,d:'11-28',t:'21:47:03',area:'周界',type:'夜间翻墙',lv:'高',push:10,st:'已处理',img:'sc-night.jpg',box:[40,26,18,50],cam:'北侧围墙 · TiOC 声光警戒枪机',who:'安全负责人',note:'夜间一人从北侧围墙翻入，摄像机亮红蓝灯并语音警戒，安保随即到场。经核实为晚归学生，已交学习负责人处理。',steps:[['21:47:03','AI 识别：区域入侵（人形）'],['21:47:04','摄像机声光警戒'],['21:47:13','推送安全负责人，大屏弹出画面'],['21:50:30','安保到场核实身份'],['22:05:00','移交学习负责人，结案']]},
+ {id:9,d:'11-30',t:'12:05:20',area:'食堂',type:'排队过长',lv:'低',push:8,st:'已处理',img:'cam/canteen-29.jpg',box:[14,42,50,36],cam:'餐厅取餐区 · 双目客流',who:'值班老师',note:'取餐排队过长，值班老师通知加开 1 个窗口。',steps:[['12:05:20','AI 识别：排队人数超过上限'],['12:05:28','推送值班老师'],['12:07:00','加开 1 个窗口'],['12:12:00','排队恢复正常，结案']]},
+ {id:10,d:'12-01',t:'10:04:58',area:'楼道',type:'楼梯拥挤',lv:'中',push:6,st:'已处理',img:'sc-stairs.jpg',box:[40,40,32,46],cam:'A 楼 2–3 层楼梯 · 双目行为分析',who:'值班老师',note:'课间楼梯拥挤，值班老师疏导。',steps:[['10:04:58','AI 识别：人流密度超阈值'],['10:05:04','推送值班老师'],['10:05:50','老师到场疏导'],['10:08:00','结案']]},
+ {id:11,d:'12-01',t:'10:21:40',area:'操场',type:'跌倒不起',lv:'中',push:7,st:'跟进中',img:'sc-play.jpg',box:[46,40,22,40],cam:'体育场边 · 行为分析',who:'校医、体育老师',note:'体育课一名学生跌倒后 15 秒未起身，校医到场处理，脚踝扭伤，已通知家长。',steps:[['10:21:40','AI 识别：跌倒不起（超时确认）'],['10:21:47','推送校医、体育老师'],['10:23:10','校医到场'],['10:40:00','通知家长，观察中']]},
 ];
 const WEEK=[['11-25',4],['11-26',6],['11-27',7],['11-28',8],['11-29',2],['11-30',3],['12-01',7]];
 const AREA_N={校门:4,周界:3,食堂:6,操场:9,楼道:13,宿舍:2};
@@ -429,27 +443,27 @@ const NEG8=[12.1,11.6,12.4,13.0,14.8,18.9,15.2,13.6];
 
 /* 安全负责人：今日实时告警 */
 let LIVE=[
- {id:101,t:'10:21:40',area:'操场',type:'跌倒不起',lv:'中',st:'处置中',img:'sc-play.jpg',box:[46,40,22,40],cam:'操场西侧 · 行为分析',who:'校医、体育老师',steps:[['10:21:40','AI 识别：跌倒不起'],['10:21:47','推送校医、体育老师'],['10:23:10','校医到场']]},
- {id:100,t:'10:04:58',area:'楼道',type:'楼梯拥挤',lv:'中',st:'已结案',img:'sc-stairs.jpg',box:[40,40,32,46],cam:'A 楼 · 2 层楼梯',who:'值班老师',steps:[['10:04:58','AI 识别：人流密度超阈值'],['10:05:04','推送值班老师'],['10:08:00','结案']]},
- {id:99,t:'07:51:12',area:'校门',type:'陌生人尾随',lv:'中',st:'已结案',img:'bg-gate.jpg',box:[52,22,16,56],cam:'A 楼主入口 · 人脸识别一体机',who:'安全负责人',steps:[['07:51:12','AI 识别：未授权人员尾随'],['07:51:19','推送安全负责人'],['07:54:00','门岗核实，结案']]},
+ {id:101,t:'10:21:40',area:'操场',type:'跌倒不起',lv:'中',st:'处置中',img:'sc-play.jpg',box:[46,40,22,40],cam:'体育场边 · 行为分析',who:'校医、体育老师',steps:[['10:21:40','AI 识别：跌倒不起'],['10:21:47','推送校医、体育老师'],['10:23:10','校医到场']]},
+ {id:100,t:'10:04:58',area:'楼道',type:'楼梯拥挤',lv:'中',st:'已结案',img:'sc-stairs.jpg',box:[40,40,32,46],cam:'A 楼 2–3 层楼梯 · 双目行为分析',who:'值班老师',steps:[['10:04:58','AI 识别：人流密度超阈值'],['10:05:04','推送值班老师'],['10:08:00','结案']]},
+ {id:99,t:'07:51:12',area:'校门',type:'陌生人尾随',lv:'中',st:'已结案',img:'bg-gate.jpg',box:[52,22,16,56],cam:'A 楼主入口 · 人脸识别终端',who:'安全负责人',steps:[['07:51:12','AI 识别：未授权人员尾随'],['07:51:19','推送安全负责人'],['07:54:00','门岗核实，结案']]},
 ];
 const SIM=[
- {area:'操场',type:'课后独自滞留',lv:'低',img:'cam/yard-37.jpg',box:[79,48,10,50],cam:'足球场 · 双目行为分析',who:'值班老师'},
- {area:'楼道',type:'奔跑追逐',lv:'低',img:'sc-chase.jpg',box:[24,36,30,44],cam:'Б 楼 · 1 层走廊',who:'值班老师'},
+ {area:'操场',type:'课后独自滞留',lv:'低',img:'cam/yard-37.jpg',box:[79,48,10,50],cam:'操场通道 · 双目行为分析',who:'值班老师'},
+ {area:'楼道',type:'奔跑追逐',lv:'低',img:'sc-chase.jpg',box:[24,36,30,44],cam:'Б 楼 2 层楼梯口 · 双目行为分析',who:'值班老师'},
  {area:'楼道',type:'顶层楼梯间独自滞留',lv:'高',img:'cam/stairs-2.jpg',box:[31,17,38,81],cam:'A 楼 3 层楼梯间 · 双目行为分析',who:'安全负责人、学习负责人、心理老师'},
- {area:'食堂',type:'后厨未戴口罩',lv:'低',img:'sc-kitchen.jpg',box:[30,30,22,50],cam:'食堂后厨 · 操作间',who:'后勤负责人'},
- {area:'周界',type:'翻墙入侵',lv:'高',img:'sc-night.jpg',box:[40,26,18,50],cam:'北侧围墙 · TiOC 枪机',who:'安全负责人'},
- {area:'操场',type:'打斗',lv:'高',img:'sc-play.jpg',box:[28,18,40,70],cam:'操场东侧 · 行为分析',who:'安全负责人、学习负责人'},
- {area:'校门',type:'黑名单人员',lv:'高',img:'bg-gate.jpg',box:[52,22,16,56],cam:'A 楼主入口 · 人脸识别一体机',who:'安全负责人'},
+ {area:'食堂',type:'就餐拥挤',lv:'中',img:'cam/canteen-29.jpg',box:[14,42,50,36],cam:'餐厅取餐区 · 双目客流',who:'值班老师'},
+ {area:'周界',type:'翻墙入侵',lv:'高',img:'sc-night.jpg',box:[40,26,18,50],cam:'北侧围墙 · TiOC 声光警戒枪机',who:'安全负责人'},
+ {area:'操场',type:'打斗',lv:'高',img:'sc-play.jpg',box:[28,18,40,70],cam:'体育场边 · 行为分析',who:'安全负责人、学习负责人'},
+ {area:'校门',type:'黑名单人员',lv:'高',img:'bg-gate.jpg',box:[52,22,16,56],cam:'A 楼主入口 · 人脸识别终端',who:'安全负责人'},
 ];
-const DEVICES=[['校门','人脸识别一体机 / 访客机 / 外门枪机',16,16],['周界','TiOC 枪机 / 跟踪球机',17,16],['食堂','后厨 / 客流 / 半球',5,5],['操场','行为分析枪机 / 求助柱',3,3],['楼道','半球 / 双目行为分析 / 鱼眼',34,34],['教室','情绪识别摄像机',6,6],['指挥中心','DSS / 录像机 / 拼接屏',8,8]];
+const DEVICES=[['校门与楼门','闸机 / 人脸识别终端 / 变焦枪机',26,26],['周界','TiOC 声光警戒枪机',4,3],['操场与室外','变焦枪机 / 双目行为分析 / 跟踪球机',7,7],['A 楼、Б 楼室内','变焦半球 / 双目行为分析 / 食堂客流 / 后厨',23,23],['宿舍','变焦半球 / 双目行为分析 / 人脸识别终端',7,7],['教室','情绪识别摄像机',6,6],['值班室与机房','录像机 / 服务器 / 备份存储 / 显示屏',7,7]];
 
 /* 心理老师：观察名单（姓名脱敏） */
 const mk=(base,arr)=>arr; // 30 天负面情绪占比
 let PSY=[
  {id:'学生 A',cls:'信息技术 23-1 班',lv:'红',reason:'顶层楼梯间滞留',since:'11-28',stage:2,base:14,emo:[38,6,29,21,6],
   s:[13,15,14,12,16,15,14,17,16,18,17,19,21,20,22,24,23,26,25,27,29,28,31,33,32,36,41,39,37,36],
-  ev:[['行为','11-28 午休独自在 A 楼顶层楼梯间停留 5 分钟'],['情绪','负面情绪占比连续 12 天高于个人基线'],['就餐','近 7 天有 4 天未在食堂消费'],['考勤','本周迟到 2 次']],
+  ev:[['行为','11-28 午休独自在 A 楼顶层楼梯间停留 5 分钟'],['情绪','负面情绪占比连续 12 天高于个人基线'],['上报','同班同学反映其近期常独自一人'],['考勤','本周迟到 2 次']],
   log:[['11-28 13:36','系统：红色预警，10 秒内全链路通知'],['11-28 14:10','心理老师：首次访谈，建立信任'],['11-29 09:00','已与家长电话沟通']]},
  {id:'学生 B',cls:'电气 24-2 班',lv:'橙',reason:'测评高风险',since:'11-26',stage:1,base:16,emo:[44,8,24,19,5],
   s:[15,17,16,18,15,16,17,19,18,17,20,19,21,22,21,23,22,24,25,24,26,25,27,26,28,29,28,30,29,31],
@@ -457,7 +471,7 @@ let PSY=[
   log:[['11-26 16:00','系统：橙色预警，通知心理老师、学工负责人']]},
  {id:'学生 C',cls:'机械 24-1 班',lv:'黄',reason:'负面 7 天 + 旷课',since:'11-24',stage:2,base:18,emo:[52,10,18,15,5],
   s:[17,19,18,20,17,18,19,18,20,19,18,21,20,19,21,22,21,23,24,25,26,25,27,26,27,26,25,26,24,25],
-  ev:[['情绪','负面情绪占比连续 7 天高于个人基线'],['考勤','本周旷课 2 节'],['就餐','长期独自就餐']],
+  ev:[['情绪','负面情绪占比连续 7 天高于个人基线'],['考勤','本周旷课 2 节'],['上报','学习负责人反映其近期很少与同学交流']],
   log:[['11-24 09:00','系统：黄色预警，通知心理老师、学习负责人'],['11-25 15:30','学习负责人：已完成谈心，反馈家庭变故']]},
  {id:'学生 D',cls:'信息技术 24-3 班',lv:'蓝',reason:'负面 3 天',since:'11-29',stage:0,base:15,emo:[58,14,13,11,4],
   s:[14,15,16,14,15,16,15,14,16,15,14,15,16,15,14,16,15,16,15,14,15,16,15,16,17,16,18,21,22,23],
@@ -469,7 +483,7 @@ let PSY=[
   s:[12,13,14,13,12,14,13,12,13,14,13,12,14,13,14,13,12,13,14,15,14,13,15,14,15,16,15,17,16,18],
   ev:[['求助','同寝室同学通过求助入口上报“最近不太说话”']],log:[['11-30 20:10','系统：人工上报，待研判']]},
 ];
-const EMO=[['平静','#2F6FED'],['愉悦','#1E9E63'],['悲伤','#8E97E8'],['焦虑','#D69A00'],['愤怒','#E07B1A']];
+const EMO=[['平静','#2F6FED'],['愉悦','#1E9E63'],['悲伤','#8E97E8'],['困惑','#D69A00'],['愤怒','#E07B1A']];
 const STAGES=['发现','研判','干预','跟踪','归档'];
 const GRADE=[['2023 级',13.2],['2024 级',15.8],['2025 级',12.4],['2026 级',14.1]];
 
@@ -518,7 +532,7 @@ const SCH=[
  {n:'卡拉套第 1 中学',d:'塔拉斯区',stu:1130,al:0,close:0,resp:0,psy:0,st:'规划中'},
 ];
 const MONTHS=[['7月',2,0],['8月',4,96],['9月',8,412],['10月',10,358],['11月',11,304]];
-const ALTYPE=[['楼道拥挤 / 追逐',106],['操场打斗 / 跌倒',66],['食堂违规 / 拥挤',47],['校门陌生人',36],['周界入侵',30],['高处滞留',19]];
+const ALTYPE=[['楼梯拥挤 / 奔跑',106],['操场打斗 / 跌倒',66],['食堂拥挤 / 排队',47],['校门陌生人',36],['周界入侵',30],['高处滞留',19]];
 
 /* ================= 角色定义 ================= */
 let role='principal',page=0,liveTimer=null,st={};
@@ -574,20 +588,20 @@ function campusMap(){const hot=new Set(LIVE.filter(a=>a.st!=='已结案').map(a=
  const z=(k,shape,tx,ty,sub,cams)=>`<g class="${hot.has(k)?'alarm':''}" data-act="sZone" data-arg="${k}" data-tip="<b>${k}</b><br>${sub}${hot.has(k)?'<br>⚠ 有未结案告警':''}">${shape}<text x="${tx}" y="${ty}">${k}</text><text class="s" x="${tx}" y="${ty+15}">${sub}</text>${cams.map(c=>`<circle class="camdot" cx="${c[0]}" cy="${c[1]}" r="3"/>`).join('')}<circle class="ring" cx="${tx}" cy="${ty-22}" r="4"/></g>`;
  return `<svg class="map" viewBox="0 0 600 380" role="img" aria-label="校园平面示意图">
  <defs><pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#EEF1F5" stroke-width="1"/></pattern></defs><rect width="600" height="380" fill="url(#gr)" rx="10"/>
- ${z('周界','<rect class="z" x="16" y="16" width="568" height="348" rx="14" style="fill:transparent;stroke-dasharray:8 6"/>',300,40,'TiOC 枪机 15 台',[[16,100],[16,260],[584,120],[584,250],[150,16],[430,16]])}
- ${z('楼道','<rect class="z" x="56" y="72" width="330" height="96" rx="8"/>',170,112,'A 楼 / Б 楼 · 半球 + 双目',[[90,150],[250,150],[360,150]])}
- ${z('宿舍','<rect class="z" x="266" y="82" width="106" height="52" rx="6"/>',319,106,'В 楼 · 走廊 + 楼梯',[[360,92]])}
- ${z('食堂','<rect class="z" x="420" y="72" width="130" height="96" rx="8"/>',485,118,'后厨 + 客流',[[440,150],[530,90]])}
- ${z('操场','<rect class="z" x="56" y="196" width="290" height="132" rx="60"/>',200,262,'跟踪球机 + 行为分析',[[70,262],[332,262],[200,206]])}
- <g><rect class="z" x="376" y="196" width="100" height="62" rx="8" style="cursor:default"/><text x="426" y="224">指挥中心</text><text class="s" x="426" y="240">DSS Pro 大屏</text></g>
- ${z('校门','<rect class="z" x="420" y="296" width="130" height="50" rx="8"/>',485,320,'人脸识别一体机',[[440,340],[530,340]])}
+ ${z('周界','<rect class="z" x="16" y="16" width="568" height="348" rx="14" style="fill:transparent;stroke-dasharray:8 6"/>',300,40,'TiOC 声光警戒枪机',[[16,100],[16,260],[584,120],[584,250],[150,16],[430,16]])}
+ ${z('楼道','<rect class="z" x="56" y="72" width="330" height="96" rx="8"/>',170,112,'走廊半球 · 楼梯行为分析',[[90,150],[250,150],[360,150]])}
+ ${z('宿舍','<rect class="z" x="266" y="82" width="106" height="52" rx="6"/>',319,106,'半球 + 人脸终端',[[360,92]])}
+ ${z('食堂','<rect class="z" x="420" y="72" width="130" height="96" rx="8"/>',485,118,'客流统计 · 后厨 · 半球',[[440,150],[530,90]])}
+ ${z('操场','<rect class="z" x="56" y="196" width="290" height="132" rx="60"/>',200,262,'跟踪球机 · 行为分析',[[70,262],[332,262],[200,206]])}
+ <g><rect class="z" x="376" y="196" width="100" height="62" rx="8" style="cursor:default"/><text x="426" y="224">指挥中心</text><text class="s" x="426" y="240">DSS Express</text></g>
+ ${z('校门','<rect class="z" x="420" y="296" width="130" height="50" rx="8"/>',485,320,'闸机 + 人脸终端',[[440,340],[530,340]])}
  </svg>`}
 function feedItem(a){return `<div class="item click ${a.fresh?'flash':''}" data-act="sOpen" data-arg="${a.id}" tabindex="0"><div class="g"><b>${a.area} · ${a.type}</b><span class="num">${a.t} · ${a.cam}</span></div>${pri(a.lv)}${sta(a.st)}</div>`}
 function sDevice(){const tot=DEVICES.reduce((a,d)=>a+d[2],0),on=DEVICES.reduce((a,d)=>a+d[3],0);
  return `<div class="kpis">${kpi(tot,'设备总数','大华前端 + 平台','台')}${kpi(on,'在线','实时心跳','台')}${kpi(tot-on,'离线','<span class="bad">已生成维修工单</span>','台')}${kpi((on/tot*100).toFixed(1),'在线率','目标 ≥ 98%','%')}</div>
  <div class="panel"><h2>分区域设备状态</h2><table><thead><tr><th>区域</th><th>设备类型</th><th class="tr">总数</th><th class="tr">在线</th><th style="width:30%">在线率</th><th>状态</th></tr></thead><tbody>
  ${DEVICES.map(d=>`<tr><td>${d[0]}</td><td>${d[1]}</td><td class="tr">${d[2]}</td><td class="tr">${d[3]}</td><td><div class="hb" style="--lw:0px;grid-template-columns:1fr 52px;padding:0" data-tip="${d[0]} 在线率 <b>${(d[3]/d[2]*100).toFixed(1)}%</b>"><div class="t"><i style="width:${d[3]/d[2]*100}%;background:${d[3]<d[2]?'var(--orange)':'var(--blue)'}"></i></div><b>${(d[3]/d[2]*100).toFixed(0)}%</b></div></td><td>${d[3]<d[2]?`<span class="tag s-go">${d[2]-d[3]} 台离线</span>`:'<span class="tag s-ok">全部在线</span>'}</td></tr>`).join('')}</tbody></table>
- <p class="hint" style="margin:10px 0 0">离线设备：周界西侧 TiOC-11（断电），已生成维修工单。</p></div>`}
+ <p class="hint" style="margin:10px 0 0">离线设备：西侧围墙枪机 B-10（断电），已生成维修工单。</p></div>`}
 function simAlarm(){const t=SIM[Math.floor(Math.random()*SIM.length)],n=new Date(),id=Math.max(...LIVE.map(a=>a.id))+1,ts=n.toTimeString().slice(0,8);
  const a={...t,id,t:ts,st:'待处置',fresh:true,steps:[[ts,'AI 识别：'+t.type],[ts,(t.area==='周界'?'摄像机声光警戒；':'')+'推送 '+t.who]]};
  LIVE.unshift(a);if(LIVE.length>9)LIVE.pop();toast(`🚨 <b>${a.area} · ${a.type}</b><br>已推送：${a.who}`,true);
@@ -595,54 +609,51 @@ function simAlarm(){const t=SIM[Math.floor(Math.random()*SIM.length)],n=new Date
 
 /* ---------- 视频监控 ---------- */
 const CAMS=[
- {n:'主入口广场',z:'校门',img:'bg-gate.jpg',t:'TiOC 主动威慑枪机'},
- {n:'A 楼主入口',z:'校门',img:'bg-gate.jpg',t:'外门枪机'},
- {n:'北侧围墙',z:'周界',img:'sc-night.jpg',t:'TiOC 主动威慑枪机',warn:1},
- {n:'A 楼 · 2 层楼梯',z:'楼道',img:'sc-stairs.jpg',t:'双目行为分析'},
- {n:'Б 楼 · 1 层走廊',z:'楼道',img:'sc-chase.jpg',t:'双目行为分析'},
- {n:'В 楼 · 2 层走廊',z:'宿舍',img:'sc-chase.jpg',t:'WizSense 半球'},
- {n:'体育场',z:'操场',img:'sc-stadium.jpg',t:'主动威慑跟踪球机',ptz:1},
- {n:'操场东侧',z:'操场',img:'sc-play.jpg',t:'双目行为分析'},
- {n:'食堂后厨',z:'食堂',img:'sc-kitchen.jpg',t:'防油污摄像机'},
- {n:'西侧围墙',z:'周界',img:'',t:'TiOC 主动威慑枪机',off:1},
- {n:'学校正门',z:'校门',img:'cam/gate-1.jpg',t:'TiOC 主动威慑枪机'},
- {n:'东侧车行门',z:'校门',img:'cam/fenceb-3.jpg',t:'外门枪机',warn:1},
- {n:'南侧围栏',z:'周界',img:'cam/fenceb-10.jpg',t:'TiOC 主动威慑枪机',warn:1},
- {n:'运动场外围网',z:'周界',img:'cam/fenceb-11.jpg',t:'TiOC 主动威慑枪机',warn:1},
- {n:'A 楼 · 门厅',z:'楼道',img:'cam/canteen-38.jpg',t:'人脸识别半球'},
- {n:'A 楼 · 1 层走廊',z:'楼道',img:'cam/corridor-10.jpg',t:'WizSense 半球'},
- {n:'A 楼 · 3 层走廊',z:'楼道',img:'cam/corridor-12.jpg',t:'WizSense 半球'},
- {n:'Б 楼 · 2 层走廊',z:'楼道',img:'cam/corridor-0.jpg',t:'WizSense 半球'},
- {n:'Б 楼 · 中厅',z:'楼道',img:'cam/corridor-1.jpg',t:'WizSense 半球'},
- {n:'Б 楼 · 楼梯口',z:'楼道',img:'cam/stairs-1.jpg',t:'双目行为分析'},
- {n:'更衣柜走廊',z:'楼道',img:'cam/canteen-33.jpg',t:'WizSense 半球'},
- {n:'连廊',z:'楼道',img:'cam/corridor-16.jpg',t:'WizSense 半球'},
- {n:'宿舍楼 · 门厅',z:'宿舍',img:'cam/dorm-23.jpg',t:'人脸识别半球'},
- {n:'宿舍楼 · 1 层走廊',z:'宿舍',img:'cam/dorm-24.jpg',t:'WizSense 半球'},
- {n:'宿舍楼 · 2 层走廊',z:'宿舍',img:'cam/dorm-0.jpg',t:'WizSense 半球'},
- {n:'宿舍楼 · 3 层走廊',z:'宿舍',img:'cam/dorm-1.jpg',t:'WizSense 半球'},
- {n:'中庭广场',z:'操场',img:'cam/yard-16.jpg',t:'全景拼接摄像机',ptz:1},
- {n:'教学楼前广场',z:'操场',img:'cam/yard-2.jpg',t:'主动威慑跟踪球机',ptz:1},
- {n:'教学楼后院',z:'操场',img:'cam/yard-7.jpg',t:'TiOC 主动威慑枪机'},
- {n:'足球场',z:'操场',img:'cam/yard-37.jpg',t:'双目行为分析'},
- {n:'室外球场',z:'操场',img:'cam/yard-25.jpg',t:'外场枪机'},
- {n:'运动场入口',z:'操场',img:'cam/yard-30.jpg',t:'外场枪机'},
- {n:'体育馆 · 主场',z:'体育馆',img:'cam/gymb-7.jpg',t:'双目行为分析'},
- {n:'体育馆 · 训练馆',z:'体育馆',img:'cam/gymb-8.jpg',t:'WizSense 半球'},
- {n:'体育馆 · 小馆',z:'体育馆',img:'cam/gymb-12.jpg',t:'WizSense 半球'},
- {n:'学生餐厅 · A 区',z:'食堂',img:'cam/canteen-29.jpg',t:'WizSense 半球'},
- {n:'学生餐厅 · B 区',z:'食堂',img:'cam/canteen-26.jpg',t:'WizSense 半球'},
- {n:'教工餐厅',z:'食堂',img:'cam/canteen-24.jpg',t:'WizSense 半球'},
- {n:'备餐间',z:'食堂',img:'cam/canteen-1.jpg',t:'防油污摄像机'},
- {n:'实训教室',z:'教学区',img:'cam/class-0.jpg',t:'WizSense 半球'},
- {n:'图书馆 · 阅览室',z:'教学区',img:'cam/lib-5.jpg',t:'WizSense 半球'},
- {n:'图书馆 · 借阅区',z:'教学区',img:'cam/lib-1.jpg',t:'WizSense 半球'},
- {n:'A 楼 · 3 层楼梯间',z:'楼道',img:'cam/stairs-2.jpg',t:'双目行为分析'},
+ {n:'A 楼主入口',z:'校门',img:'bg-gate.jpg',t:'WizSense 变焦枪机'},
+ {n:'出入口 III（主入口）',z:'校门',img:'cam/gate-1.jpg',t:'WizSense 变焦枪机'},
+ {n:'出入口 IV',z:'校门',img:'cam/fenceb-3.jpg',t:'WizSense 变焦枪机'},
+ {n:'出入口 V',z:'校门',img:'cam/fenceb-11.jpg',t:'WizSense 变焦枪机'},
+ {n:'A 楼 · 左翼侧门',z:'校门',img:'cam/yard-2.jpg',t:'WizSense 变焦枪机'},
+ {n:'A 楼 · 右翼侧门',z:'校门',img:'cam/yard-7.jpg',t:'WizSense 变焦枪机'},
+ {n:'Б 楼主入口',z:'校门',img:'bg-gate.jpg',t:'WizSense 变焦枪机'},
+ {n:'В 楼主入口',z:'校门',img:'cam/gate-1.jpg',t:'WizSense 变焦枪机'},
+ {n:'北侧围墙',z:'周界',img:'sc-night.jpg',t:'TiOC 声光警戒枪机',warn:1},
+ {n:'南侧围墙',z:'周界',img:'cam/fenceb-10.jpg',t:'TiOC 声光警戒枪机',warn:1},
+ {n:'东侧围墙',z:'周界',img:'cam/fenceb-11.jpg',t:'TiOC 声光警戒枪机',warn:1},
+ {n:'西侧围墙',z:'周界',img:'',t:'TiOC 声光警戒枪机',off:1},
+ {n:'体育场边',z:'操场',img:'cam/yard-25.jpg',t:'WizSense 变焦枪机'},
+ {n:'体育场边 · 行为分析',z:'操场',img:'sc-play.jpg',t:'双目行为分析摄像机'},
+ {n:'操场通道',z:'操场',img:'cam/yard-30.jpg',t:'WizSense 变焦枪机'},
+ {n:'操场通道 · 行为分析',z:'操场',img:'cam/yard-37.jpg',t:'双目行为分析摄像机'},
+ {n:'内院',z:'操场',img:'cam/yard-16.jpg',t:'WizSense 变焦枪机'},
+ {n:'Д 楼出入口',z:'操场',img:'cam/yard-2.jpg',t:'WizSense 变焦枪机'},
+ {n:'A 楼 · 门厅',z:'楼道',img:'cam/canteen-38.jpg',t:'WizSense 变焦半球'},
+ {n:'A 楼 · 1 层走廊西端',z:'楼道',img:'cam/corridor-10.jpg',t:'WizSense 变焦半球'},
+ {n:'A 楼 · 1 层走廊东端',z:'楼道',img:'cam/corridor-1.jpg',t:'WizSense 变焦半球'},
+ {n:'A 楼 · 2 层走廊西端',z:'楼道',img:'cam/corridor-16.jpg',t:'WizSense 变焦半球'},
+ {n:'A 楼 · 2 层走廊东端',z:'楼道',img:'cam/corridor-12.jpg',t:'WizSense 变焦半球'},
+ {n:'A 楼 · 3 层走廊',z:'楼道',img:'cam/corridor-12.jpg',t:'WizSense 变焦半球'},
+ {n:'A 楼 · 2–3 层楼梯',z:'楼道',img:'sc-stairs.jpg',t:'双目行为分析摄像机'},
+ {n:'A 楼 · 3 层楼梯间',z:'楼道',img:'cam/stairs-2.jpg',t:'双目行为分析摄像机'},
+ {n:'A 楼 · 衣帽间',z:'楼道',img:'cam/canteen-33.jpg',t:'WizSense 变焦半球'},
+ {n:'Б 楼 · 1 层走廊',z:'楼道',img:'cam/corridor-16.jpg',t:'WizSense 变焦半球'},
+ {n:'Б 楼 · 2 层走廊',z:'楼道',img:'cam/corridor-0.jpg',t:'WizSense 变焦半球'},
+ {n:'Б 楼 · 2 层楼梯间',z:'楼道',img:'sc-chase.jpg',t:'双目行为分析摄像机'},
+ {n:'学生餐厅 · A 区',z:'食堂',img:'cam/canteen-24.jpg',t:'WizSense 变焦半球'},
+ {n:'学生餐厅 · B 区',z:'食堂',img:'cam/canteen-26.jpg',t:'WizSense 变焦半球'},
+ {n:'食堂后厨',z:'食堂',img:'sc-kitchen.jpg',t:'墙角广角摄像机'},
+ {n:'体育馆',z:'体育馆',img:'cam/gymb-7.jpg',t:'WizSense 变焦半球'},
+ {n:'宿舍楼 · 门厅',z:'宿舍',img:'cam/dorm-23.jpg',t:'WizSense 变焦半球'},
+ {n:'宿舍楼 · 1 层走廊',z:'宿舍',img:'cam/dorm-24.jpg',t:'WizSense 变焦半球'},
+ {n:'宿舍楼 · 2 层走廊',z:'宿舍',img:'cam/dorm-0.jpg',t:'WizSense 变焦半球'},
+ {n:'宿舍楼 · 3 层走廊',z:'宿舍',img:'cam/dorm-1.jpg',t:'WizSense 变焦半球'},
+ {n:'取餐区 · 客流统计',z:'食堂',img:'cam/canteen-29.jpg',t:'双目客流摄像机'},
+ {n:'体育场 · 全景跟踪',z:'操场',img:'sc-stadium.jpg',t:'全景跟踪球机'},
 ];
 const hms=s=>[s/3600,s/60%60,s%60].map(x=>String(Math.floor(x)).padStart(2,'0')).join(':');
 const sec=t=>t.split(':').reduce((a,x)=>a*60+ +x,0);
 const nowSec=()=>{const d=new Date();return d.getHours()*3600+d.getMinutes()*60+d.getSeconds()};
-function V(){return st.v||(st.v={mode:'live',layout:9,sel:0,wins:[7,3,5,10,26,14,29,35,22,1,0,2,4,6,8,12],ptz:{},pb:Math.max(0,nowSec()-1800),play:true,speed:1,day:'12-01',tour:false,tick:0})}
+function V(){return st.v||(st.v={mode:'live',layout:9,sel:0,wins:[28,24,0,1,13,16,30,34,8,33,18,15,19,27,2,35],ptz:{},pb:Math.max(0,nowSec()-1800),play:true,speed:1,day:'12-01',tour:false,tick:0})}
 function camEvents(c){return LIVE.filter(a=>a.img===c.img).map(a=>({s:sec(a.t),a})).sort((x,y)=>x.s-y.s)}
 function vwin(i){const v=V(),ci=v.wins[i],c=CAMS[ci],live=v.mode==='live',cls=i===v.sel?'sel':'';
  if(!c)return `<div class="vw ${cls}" data-act="vSel" data-arg="${i}">空闲窗口 · 点左侧摄像机</div>`;
@@ -652,12 +663,12 @@ function vwin(i){const v=V(),ci=v.wins[i],c=CAMS[ci],live=v.mode==='live',cls=i=
 function sVideo(){const v=V(),live=v.mode==='live',c=CAMS[v.wins[v.sel]],zs=[...new Set(CAMS.map(x=>x.z))],show=v.layout===1?[v.sel]:[...Array(v.layout).keys()];
  const ev=c&&!c.off?camEvents(c):[],lim=v.day==='12-01'?nowSec():86400;
  return `<div class="vwrap">
- <div class="panel ctree"><h2>摄像机 <small>${CAMS.filter(x=>!x.off).length}/${CAMS.length} 在线</small></h2>${zs.map(z=>`<div class="cap">${z}</div>`+CAMS.map((x,i)=>x.z===z?`<button class="${x.off?'off':''} ${v.wins[v.sel]===i?'on':''}" data-act="vCam" data-arg="${i}" data-tip="${x.t}${x.off?' · 离线':''}"><i></i>${x.n}</button>`:'').join('')).join('')}<p class="hint" style="margin:10px 0 0">演示列出 ${CAMS.length} 路，正式系统按区域树展示全部 74 路。</p></div>
+ <div class="panel ctree"><h2>摄像机 <small>${CAMS.filter(x=>!x.off).length}/${CAMS.length} 在线</small></h2>${zs.map(z=>`<div class="cap">${z}</div>`+CAMS.map((x,i)=>x.z===z?`<button class="${x.off?'off':''} ${v.wins[v.sel]===i?'on':''}" data-act="vCam" data-arg="${i}" data-tip="${x.t}${x.off?' · 离线':''}"><i></i>${x.n}</button>`:'').join('')).join('')}<p class="hint" style="margin:10px 0 0">演示列出 ${CAMS.length} 路，另有 7 台楼梯间行为分析、6 台教室情绪识别和 1 台礼堂半球，全校共 54 台。</p></div>
  <div class="panel"><div class="vbar"><div class="seg2"><button class="${live?'on':''}" data-act="vMode" data-arg="live">● 实时预览</button><button class="${live?'':'on'}" data-act="vMode" data-arg="pb">⏪ 录像回放</button></div>
   <div class="seg2">${[1,4,9,16].map(n=>`<button class="${v.layout===n?'on':''}" data-act="vLayout" data-arg="${n}">${n} 画面</button>`).join('')}</div>
   <button class="btn ${v.tour?'pri':''}" data-act="vTour">${v.tour?'■ 停止轮巡':'⟳ 轮巡'}</button><span class="sp"></span><button class="btn" data-act="vSnap">📷 抓拍</button><button class="btn" data-act="vFull">⛶ 全屏上墙</button></div>
   <div class="vgrid g${v.layout}" id="vgrid">${show.map(vwin).join('')}</div>
-  ${live?'<p class="hint" style="margin:8px 0 0">单击选中窗口，再点左侧摄像机可切换画面；双击窗口放大 / 还原。画面为静态示意图，非本校实拍；图片来源与署名见「img/cam/credits.md」。</p>':`
+  ${live?'<p class="hint" style="margin:8px 0 0">单击选中窗口，再点左侧摄像机可切换画面；双击窗口放大 / 还原。画面为静态示意图，非本校实拍；图片来源与署名见「img/cam/图片来源.md」。</p>':`
   <div class="vbar" style="margin:10px 0 0"><button class="btn pri" data-act="vPlay">${v.play?'⏸ 暂停':'▶ 播放'}</button><button class="btn" data-act="vJump" data-arg="-30">« 30 秒</button><button class="btn" data-act="vJump" data-arg="30">30 秒 »</button>
    <div class="seg2">${[1,2,4,8].map(n=>`<button class="${v.speed===n?'on':''}" data-act="vSpeed" data-arg="${n}">${n}×</button>`).join('')}</div>
    <select data-chg="v.day" aria-label="日期">${[['12-01','今天 12-01'],['11-30','昨天 11-30'],['11-29','11-29'],['11-28','11-28']].map(d=>`<option value="${d[0]}" ${v.day===d[0]?'selected':''}>${d[1]}</option>`).join('')}</select>
@@ -703,7 +714,7 @@ function yCases(){const arch=[['学生 G','机械 23-1 班','黄','考试焦虑'
  <tr><td>${lvt('蓝')}</td><td>连续 3 天负面情绪偏高</td><td>仅心理老师</td><td>纳入观察名单</td></tr><tr><td>${lvt('黄')}</td><td>持续 7 天，且有旷课等异常</td><td>加学习负责人</td><td>48 小时内谈心</td></tr><tr><td>${lvt('橙')}</td><td>多项异常，或测评高风险</td><td>加学工负责人</td><td>24 小时内专业访谈</td></tr><tr><td>${lvt('红')}</td><td>高处滞留、自伤迹象</td><td>全链路 + 安全负责人</td><td>10 秒内通知，立即干预</td></tr></tbody></table></div>`}
 function yTrend(){return `<div class="row c2"><div class="panel"><h2>近 8 周全校负面情绪占比 <small>考试周明显上升</small></h2>${line([{n:'全校',c:'var(--blue)',v:NEG8}],['W1','W2','W3','W4','W5','考试周','W7','W8'],{mark:5})}</div>
  <div class="panel"><h2>各年级负面情绪占比 <small>本周 · %</small></h2>${hbars(GRADE,{unit:'%',max:20,lw:64,hot:'2024 级'})}<p class="hint">2024 级偏高，建议优先安排团体辅导。</p></div></div>
- <div class="row c2"><div class="panel"><h2>预警来源构成 <small>本月 · 条</small></h2>${hbars([['情绪识别',14],['行为异常',6],['作息考勤',5],['就餐消费',3],['测评与求助',4]],{unit:' 条',lw:72})}</div>
+ <div class="row c2"><div class="panel"><h2>预警来源构成 <small>本月 · 条</small></h2>${hbars([['情绪识别',14],['行为异常',6],['作息考勤',5],['心理测评',3],['求助与上报',4]],{unit:' 条',lw:72})}</div>
  <div class="panel"><h2>本月预警处置结果 <small>共 32 条</small></h2>${hbars([['确认并干预',19],['解除（误报）',9],['跟踪中',3],['转介',1]],{unit:' 条',lw:92})}<p class="hint">误报由心理老师在“研判”环节直接解除，不会通知到其他人。</p></div></div>`}
 
 /* ================= 学习负责人 ================= */
@@ -745,7 +756,7 @@ function report(r){const items=atSort(r.items);return `<article class="rep"><hea
 function goPage(fn){const i=ROLES[role].pages.findIndex(p=>p[2]===fn);if(i>=0){page=i;render()}}
 
 /* ---------- 校长 ---------- */
-const DEC=[{id:1,t:'A 楼 2 层楼梯课间拥挤',s:'本周 4 次告警，均在 10:05 前后 · 建议错峰下课或增加课间值守',to:'安全负责人'},{id:2,t:'北侧围墙夜间翻越',s:'本月第 2 次 · 建议加装 1 台 TiOC 枪机补盲',to:'后勤负责人'}];
+const DEC=[{id:1,t:'A 楼 2–3 层楼梯课间拥挤',s:'本周 4 次告警，均在 10:05 前后 · 建议错峰下课或增加课间值守',to:'安全负责人'},{id:2,t:'北侧围墙夜间翻越',s:'本月第 2 次 · 建议加装 1 台 TiOC 枪机补盲',to:'后勤负责人'}];
 function pAttn(){const d=st.dec||(st.dec={});
  return [...EVENTS.filter(e=>e.st==='跟进中'&&e.lv==='高').map(e=>({lv:'r',t:`${e.type} · 仍在跟进`,s:`${e.d} ${e.area} · 已通知${e.who}`,act:'pEvent',arg:e.id,btn:'查看'})),
   ...DEC.filter(x=>!d[x.id]).map(x=>({lv:'o',t:'待您批示：'+x.t,s:x.s,act:'pDecide',arg:x.id,btn:'批示'})),
@@ -754,7 +765,7 @@ function pOverview(){const key=EVENTS.filter(e=>e.lv==='高'||e.st==='跟进中'
  return attn(pAttn())+`<div class="kpis">${kpi(37,'本周安全告警','<span class="good">▼ 5 起</span> 较上周','起')}${kpi(22,'平均推送到人用时','<span class="good">达标</span> · 目标 ≤ 30 秒','秒')}${kpi(97,'告警处置闭环率','<span class="good">▲ 2%</span> 较上周','%')}${kpi(5,'本周新增心理预警','含 <b>红色 1 条</b> · 橙 1 · 黄 2 · 蓝 1','条','warn')}</div>
  <div class="row c2">
   <div class="panel"><h2>近 7 天告警趋势 <small>单位：起</small></h2>${vbar(WEEK,{unit:' 起',hot:3})}<p class="hint">11-28 最高：当天有顶层楼梯间滞留和夜间翻墙两起高级别事件。</p></div>
-  <div class="panel"><h2>按区域分布 <small>点击区域查看记录</small></h2>${hbars(Object.entries(AREA_N),{unit:' 起',lw:44,act:'pArea',hot:'楼道'})}<p class="hint">楼道告警最多，集中在 A 楼 2 层楼梯课间时段。</p></div>
+  <div class="panel"><h2>按区域分布 <small>点击区域查看记录</small></h2>${hbars(Object.entries(AREA_N),{unit:' 起',lw:44,act:'pArea',hot:'楼道'})}<p class="hint">楼道告警最多，集中在 A 楼 2–3 层楼梯课间时段。</p></div>
  </div>
  <div class="row c2">
   <div class="panel"><h2>心理安全概况 <small>仅群体数据</small></h2>
@@ -773,32 +784,32 @@ function pReport(){const d=st.dec||(st.dec={}),left=DEC.filter(x=>!d[x.id]).leng
   detail:`<div class="row c2"><div><p class="hint" style="margin:0 0 6px">按区域 · 起（楼道最多）</p>${hbars(Object.entries(AREA_N),{unit:' 起',lw:44,hot:'楼道'})}</div>
    <div><p class="hint" style="margin:0 0 6px">高级别事件 ${hi.length} 起 · 均在 2 分钟内有人到场</p><table><tbody>${hi.map(e=>`<tr class="click ${e.st==='跟进中'?'hot':''}" data-act="pEvent" data-arg="${e.id}" tabindex="0"><td class="num">${e.d}</td><td>${e.area} · ${e.type}</td><td>${sta(e.st)}</td></tr>`).join('')}</tbody></table></div></div>
    <p style="margin:0">心理安全（仅群体数据）：全校情绪健康指数 <b>86.4</b>，观察名单 23 人，本周新增预警 5 条，负面情绪占比较考试周回落 5.3 个百分点。</p>`,
-  next:[['安全负责人','落实 A 楼 2 层楼梯课间值守'+(d[1]?'（已批示）':'（待批示）')],['后勤负责人','北侧围墙补盲方案与报价'+(d[2]?'（已批示）':'（待批示）')],['心理老师','12-12 对红色预警个案复评，结果以群体数据形式汇报']],
+  next:[['安全负责人','落实 A 楼 2–3 层楼梯课间值守'+(d[1]?'（已批示）':'（待批示）')],['后勤负责人','北侧围墙补盲方案与报价'+(d[2]?'（已批示）':'（待批示）')],['心理老师','12-12 对红色预警个案复评，结果以群体数据形式汇报']],
   foot:'🔒 报告不含学生姓名和个人心理信息。可作为向教育厅汇报的数据来源，上报内容只含学校级汇总指标。'})}
 
 /* ---------- 安全负责人 ---------- */
 function sAttn(){return [...LIVE.filter(a=>a.st==='待处置').map(a=>({lv:a.lv==='高'?'r':'o',t:`${a.area} · ${a.type} · 待派单`,s:`${a.t} · ${a.cam}`,act:'sOpen',arg:a.id,btn:'派单'})),
  ...LIVE.filter(a=>a.st==='处置中').map(a=>({lv:'y',t:`${a.area} · ${a.type} · 处置中`,s:`${a.t} · 已通知${a.who}`,act:'sOpen',arg:a.id,btn:'查看 / 结案'})),
- {lv:'y',t:'周界西侧 TiOC-11 离线',s:'断电 · 已生成维修工单',act:'sTab',arg:'device',btn:'设备状态'}]}
+ {lv:'y',t:'西侧围墙枪机 B-10 离线',s:'断电 · 已生成维修工单',act:'sTab',arg:'device',btn:'设备状态'}]}
 function sLive(){const pend=LIVE.filter(a=>a.st==='待处置').length,doing=LIVE.filter(a=>a.st==='处置中').length;
- const cams=[['sc-chase.jpg','宿舍','В 楼 2 层走廊'],['sc-stairs.jpg','楼道','A 楼 2 层楼梯'],['sc-play.jpg','操场','操场东侧'],['bg-gate.jpg','校门','A 楼主入口'],['cam/gate-1.jpg','','学校正门'],['cam/canteen-29.jpg','','学生餐厅 A 区'],['cam/gymb-7.jpg','','体育馆主场'],['cam/dorm-24.jpg','','宿舍楼 1 层走廊']];
+ const cams=[['sc-chase.jpg','','Б 楼 2 层楼梯口'],['sc-stairs.jpg','楼道','A 楼 2–3 层楼梯'],['sc-play.jpg','操场','体育场边'],['bg-gate.jpg','校门','A 楼主入口'],['cam/gate-1.jpg','','出入口 III'],['cam/canteen-29.jpg','','学生餐厅 A 区'],['cam/gymb-7.jpg','','体育馆'],['cam/dorm-24.jpg','','宿舍楼 1 层走廊']];
  return attn(sAttn(),'待您处置')+`<div class="kpis">${kpi(LIVE.length+4,'今日告警','截至当前','起')}${kpi(pend,'待派单',pend?'请尽快派单':'<span class="good">无积压</span>','条',pend?'bad':'')}${kpi(doing,'处置中','人员已到场或在途','条')}${kpi(19,'今日平均推送用时','<span class="good">达标</span> · 目标 ≤ 30 秒','秒')}</div>
  <div class="row c32"><div class="panel"><h2>校园态势图 <small>红色闪烁 = 有未结案告警 · 点击区域查看</small></h2>${campusMap()}</div>
  <div class="panel"><h2>今日全部告警 <small>每隔几秒模拟一条新告警</small><span class="r"><button class="btn" data-act="sSim">模拟一条告警</button></span></h2><div class="list" id="feed" style="max-height:372px;overflow:auto">${LIVE.map(feedItem).join('')}</div></div></div>
- <div class="panel"><h2>联动画面 <small>告警时自动弹出周边摄像机 · 画面为示意图片</small></h2><div class="wall" style="grid-template-columns:repeat(4,1fr)">${cams.map(c=>{const a=LIVE.find(x=>x.area===c[1]&&x.st!=='已结案');return `<div class="cam ${a?'alarm':''}" ${a?`data-act="sOpen" data-arg="${a.id}"`:`data-act="vOpen" data-arg="${c[0]}"`}><img src="${IMG+c[0]}" alt="${c[2]}"><span class="rec">LIVE</span>${a?`<div class="box" style="left:${a.box[0]}%;top:${a.box[1]}%;width:${a.box[2]}%;height:${a.box[3]}%"><span>${a.type}</span></div>`:''}<div class="lb"><span>${c[2]}</span><span>${a?'⚠ 告警':'正常'}</span></div></div>`}).join('')}</div></div>`}
+ <div class="panel"><h2>联动画面 <small>告警时自动弹出现场画面 · 画面为示意图片</small></h2><div class="wall" style="grid-template-columns:repeat(4,1fr)">${cams.map(c=>{const a=LIVE.find(x=>x.area===c[1]&&x.st!=='已结案');return `<div class="cam ${a?'alarm':''}" ${a?`data-act="sOpen" data-arg="${a.id}"`:`data-act="vOpen" data-arg="${c[0]}"`}><img src="${IMG+c[0]}" alt="${c[2]}"><span class="rec">LIVE</span>${a?`<div class="box" style="left:${a.box[0]}%;top:${a.box[1]}%;width:${a.box[2]}%;height:${a.box[3]}%"><span>${a.type}</span></div>`:''}<div class="lb"><span>${c[2]}</span><span>${a?'⚠ 告警':'正常'}</span></div></div>`}).join('')}</div></div>`}
 function sHandle(){return `<div class="panel"><h2>今日告警处置 <small>点击查看抓拍，派单或结案</small></h2><table><thead><tr><th>抓拍</th><th>时间</th><th>区域</th><th>事件</th><th>级别</th><th>通知对象</th><th>状态</th><th>操作</th></tr></thead><tbody>
  ${LIVE.map(a=>`<tr class="click ${a.st==='待处置'?'hot':''}" data-act="sOpen" data-arg="${a.id}" tabindex="0"><td><img src="${IMG+a.img}" alt=""></td><td class="num">${a.t}</td><td>${a.area}</td><td>${a.type}</td><td>${pri(a.lv)}</td><td>${a.who}</td><td>${sta(a.st)}</td><td>${a.st==='待处置'?`<button class="btn pri" data-act="sDispatch" data-arg="${a.id}">派安保到场</button>`:a.st==='处置中'?`<button class="btn" data-act="sClose" data-arg="${a.id}">结案</button>`:'<span class="hint">已留证归档</span>'}</td></tr>`).join('')}</tbody></table></div>`}
 function sRules(){return `<div class="panel"><h2>联动规则 <small>事件 → 现场动作 → 通知到人</small></h2><table><thead><tr><th>事件</th><th>前端设备</th><th>现场联动</th><th>通知谁</th><th class="tr">目标时限</th></tr></thead><tbody>
- ${[['陌生人 / 黑名单进校','人脸识别一体机','一体机提示，门岗到场核实','安全负责人','30 秒'],['夜间翻墙入侵','TiOC 周界摄像机','摄像机声光警戒，球机跟踪','安全负责人、大屏','30 秒'],['打斗 / 追逐','WizMind 双目','就近老师到场','安全负责人、学习负责人','30 秒'],['跌倒不起','WizMind 双目','校医到场','校医、体育老师','30 秒'],['顶层楼梯间独自滞留','双目行为分析','安保到场陪同离开','安全负责人、学习负责人、心理老师','10 秒']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td class="tr">${r[4]}</td></tr>`).join('')}</tbody></table></div>`}
+ ${[['陌生人 / 黑名单进校','人脸识别终端','闸机不开，门岗到场核实','安全负责人','30 秒'],['夜间翻墙入侵','TiOC 声光警戒枪机','摄像机声光警戒，安保到场','安全负责人、大屏','30 秒'],['打斗 / 奔跑','WizMind 双目','就近老师到场','安全负责人、学习负责人','30 秒'],['跌倒不起','WizMind 双目','校医到场','校医、体育老师','30 秒'],['食堂拥挤、排队过长','双目客流摄像机','值班老师到场分流','值班老师','30 秒'],['夜间有人进入体育场','全景跟踪球机','自动跟踪，声光警戒','安全负责人、大屏','30 秒'],['顶层楼梯间独自滞留','双目行为分析','安保到场陪同离开','安全负责人、学习负责人、心理老师','10 秒']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td class="tr">${r[4]}</td></tr>`).join('')}</tbody></table></div>`}
 function sOps(){const t=st.ot||'handle',pend=LIVE.filter(a=>a.st==='待处置').length;
  return `<div class="tabs" role="tablist">${[['handle','告警处置'+(pend?`<em>${pend}</em>`:'')],['device','设备状态'],['rules','联动规则']].map(x=>`<button class="${t===x[0]?'on':''}" data-act="sTabSet" data-arg="${x[0]}" role="tab">${x[1]}</button>`).join('')}</div>`+(t==='device'?sDevice():t==='rules'?sRules():sHandle())}
 function sReport(){const pend=LIVE.filter(a=>a.st==='待处置').length,doing=LIVE.filter(a=>a.st==='处置中').length;
  return report({title:'安全值班日报',period:'2026-12-01 周二 · 截至当前',to:'安全负责人、校长',tone:pend?'bad':doing?'warn':'ok',
   verdict:(pend?`<b>有 ${pend} 条告警还没有派单</b>，请先处理。`:doing?`没有积压，<b>${doing} 条告警正在处置</b>。`:'今日告警已全部结案。')+`今日共 ${LIVE.length+4} 起告警，平均 19 秒推送到人；<b>1 台设备离线</b>。`,
-  nums:kpi(LIVE.length+4,'今日告警','截至当前','起')+kpi(pend+doing,'未结案',pend?`其中 <b>${pend} 条待派单</b>`:'无积压','条',pend?'bad':doing?'warn':'')+kpi(19,'平均推送用时','<span class="good">达标</span> · 目标 ≤ 30 秒','秒')+kpi(98.9,'设备在线率','88 / 89 台 · 1 台离线','%','warn'),
+  nums:kpi(LIVE.length+4,'今日告警','截至当前','起')+kpi(pend+doing,'未结案',pend?`其中 <b>${pend} 条待派单</b>`:'无积压','条',pend?'bad':doing?'warn':'')+kpi(19,'平均推送用时','<span class="good">达标</span> · 目标 ≤ 30 秒','秒')+kpi(98.8,'设备在线率','79 / 80 台 · 1 台离线','%','warn'),
   attnTitle:'未闭环事项',items:sAttn(),detailTitle:'今日告警明细',
   detail:`<table><thead><tr><th>时间</th><th>区域</th><th>事件</th><th>级别</th><th>通知对象</th><th>状态</th></tr></thead><tbody>${LIVE.map(a=>`<tr class="click ${a.st==='待处置'?'hot':''}" data-act="sOpen" data-arg="${a.id}" tabindex="0"><td class="num">${a.t}</td><td>${a.area}</td><td>${a.type}</td><td>${pri(a.lv)}</td><td>${a.who}</td><td>${sta(a.st)}</td></tr>`).join('')}</tbody></table>`,
-  next:[['设备','修复周界西侧 TiOC-11（维修工单已生成）'],['值守','明日 10:00–10:10 在 A 楼 2 层楼梯安排课间值守'],['夜间','重点巡查北侧围墙，本月已发生 2 次翻越']],
+  next:[['设备','修复西侧围墙枪机 B-10（维修工单已生成）'],['值守','明日 10:00–10:10 在 A 楼 2–3 层楼梯安排课间值守'],['夜间','重点巡查北侧围墙，本月已发生 2 次翻越']],
   foot:'已结案的告警，录像与抓拍自动打包留证，保存 30 天。'})}
 
 /* ---------- 心理老师 ---------- */
