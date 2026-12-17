@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>平安·心安 智慧校园建设方案（汇报版）</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Rajdhani:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans:wght@400;500;600;700;900&family=Rajdhani:wght@500;700&display=swap">
 <style>
 * { margin:0; }
 html,body { height:100%; background:#0b1522; overflow:hidden; }
@@ -308,6 +308,205 @@ h2,.dark h2,.card h3,.step h3,.nd .nt,.pcard .pn,.zt .zn,.panel .pt,.erow .ev{co
 #privacy .card.hl h3{color:var(--ink)}#privacy .card.hl .txt{color:var(--soft)}
 #bar{color:#8A94A3}
 @media print{html,body{background:#fff}}
+
+/* ================= 精修 ================= */
+:root{--ink:#15223B;--soft:#56637A;--line:#E2E8F2;--card:#FFFFFF;--shadow:0 1px 2px rgba(21,34,59,.05),0 14px 36px rgba(21,34,59,.07)}
+section,section.dark{padding:96px 128px 128px;background:#F6F8FC}
+.eyebrow{border:0;padding:0;font-size:24px;letter-spacing:3px;margin:0 0 14px}
+h2{font-size:58px;letter-spacing:0;margin:0 0 38px!important}
+section::before{content:"平安·心安 AI 智慧校园";left:128px;bottom:48px;width:auto;height:auto;background:none;font-size:22px;color:#8794AA;letter-spacing:1px}
+section::after{content:counter(page);bottom:48px;width:auto;font-size:24px;font-weight:700;color:#56637A;letter-spacing:0;font-family:'Rajdhani',sans-serif}
+.card,.step,.pcard,.dark .card,.dark .step,.hud,.kpi,.panel,.lc,.zt{background:#FFFFFF;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.card.teal{border-color:var(--line)}
+.card.hl,#privacy .card.hl{background:var(--blue-soft)!important;border:1px solid #D3E0FB!important}
+.card.hl h3{color:var(--ink)}.card.hl .txt,.card.hl .pl{color:var(--soft)}.card.hl .tag{color:var(--blue)}.card.pc.hl h3{border-bottom-color:#D3E0FB}
+.card .tag{font-size:24px;letter-spacing:1px}
+.card h3{font-size:36px}
+.card.pc h3{font-size:34px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:20px}
+.pl li::marker,.ps li::marker{color:#9DB7EF}
+.band,.dark .band{border:0;background:#E9F0FE;border-radius:16px;padding:20px 32px;font-size:26px;margin-top:28px}
+.band.teal{border:0;background:#E3F3F1}
+.zt .zimg{width:100%;height:auto;flex:1;min-height:0}
+.zt .zin{padding:18px 26px 22px}
+.pcard .ph{flex:0 0 226px;min-height:0;background:linear-gradient(180deg,#FFFFFF,#F1F5FB);border:0}
+.pcard .pimg{height:176px;width:300px}
+.pcard .pin{padding:22px 30px 26px;flex:1}
+.pcard .pm{font-size:22px;letter-spacing:.3px}
+.ps{border-top:1px solid var(--line);margin-top:16px;padding-top:14px;line-height:1.5}
+.ps li{margin:0 0 4px}
+.demo-shot{height:640px;border:1px solid #D6DEEA;border-radius:18px;box-shadow:0 24px 60px rgba(21,34,59,.14)}
+.sheet-note{margin-top:20px;font-size:23px}
+.wide-shot{border:0;border-radius:20px}
+table.bom,table.cases{border-collapse:separate;border-spacing:0;background:#fff;border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.bom tr.hd,.cases tr.hd{background:#EDF2FB}
+.bom th,.cases th{color:#43526B;font-weight:700}
+.bom tr:last-child td,.cases tr:last-child td{border-bottom:0}
+.cases{transform:none!important;font-size:27px}
+.cases td,.cases th{padding:25px 24px!important;vertical-align:middle}
+.cases td:first-child{font-weight:700}
+.cases td:last-child{color:var(--blue);font-weight:500}
+.erow .et,.chart{border-radius:8px}.erow .ef{background:linear-gradient(90deg,#6E9BF5,#2F6FED)}
+.chart .cb{background:linear-gradient(180deg,#7FA7F6,#2F6FED)}
+.kpi .kk{margin-top:6px}
+.step .n{color:var(--blue)}
+.arrow x-shape{width:30px;height:22px;background:#A9C2F5}
+.nd{border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);background:#fff}
+.nd.out{background:#fff;border-color:var(--line)}
+.nd.core{background:linear-gradient(160deg,#2F6FED,#1F4FBF);border:0;box-shadow:0 24px 56px rgba(47,111,237,.28)}
+.nd.mid{background:#E3F3F1;border:1px solid #A9D8D4}.nd.emo{border:1px solid #A9D8D4;background:#F1FAF9}
+/* 封面与结尾：左文右图 */
+#cover .cover-bg,#thanks .cover-bg{left:auto;right:0;width:1030px;object-position:72% 50%;clip-path:polygon(170px 0,100% 0,100% 100%,0 100%)}
+.cover-shade{display:none}
+#cover,#thanks{background:#FFFFFF}
+.cover-title{font-size:112px;letter-spacing:-1px}
+.cover-sub{font-size:38px}
+.pill{border:0;background:#E9F0FE;border-radius:14px;font-size:26px;font-weight:700;padding:14px 26px}
+#cover .meta,#thanks .meta{width:800px;font-size:22px}
+#thanks .card{width:820px!important;padding:32px 38px!important}
+#thanks .card a{font-size:25px;text-decoration:none;white-space:nowrap}
+/* 各页排布 */
+#problems .card{padding:0;overflow:hidden}
+#problems .card>img{height:auto!important;flex:1;min-height:0;border-radius:0!important}
+#problems .card .tag{margin:26px 32px 6px}#problems .card h3{margin:0 32px 8px}#problems .card .txt{margin:0 32px 30px}
+#approach .card{padding:0;overflow:hidden}
+#approach .card>img{width:100%;flex:1;min-height:0;object-fit:cover}
+#approach .ab{padding:24px 32px 30px}
+#approach .big{font-size:52px;line-height:1;margin:0 0 8px}
+#safety-zones .grid3{flex:1;min-height:0;grid-template-rows:1fr 1fr}
+#safety-flow .step{padding:34px 32px}
+#safety-flow .row{flex:1;min-height:0;margin-top:28px!important}
+#safety-flow .row img{width:760px!important;height:100%!important;border:0!important;border-radius:20px!important}
+#safety-flow .row .band{align-self:stretch!important;display:block;padding:44px 44px;font-size:30px;line-height:1.75;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+#safety-flow .row .band b{display:block;color:var(--blue);margin:0 0 10px}
+#mind-data>div{flex:1}
+#mind-data .card{justify-content:center}
+#mind-loop .flow{flex:1;position:relative;gap:24px}
+#mind-loop .step{justify-content:flex-start;padding:44px 30px}
+#mind-loop .step .n{width:76px;height:76px;border-radius:50%;background:#E3F3F1;color:var(--teal);font-size:36px;line-height:76px;text-align:center;letter-spacing:0;margin:0 0 34px}
+#mind-loop .card.hl{margin-top:28px!important;padding:32px 40px;background:#E3F3F1!important;border-color:#BFE3E0!important}
+#command .wide-shot{flex:1;min-height:0;height:auto!important}
+#principal-report .panel{justify-content:space-between;padding:32px 36px}
+#principal-report .erow{margin:0}#principal-report .kpi{padding:28px 34px}
+#principal-report .erow .et,#principal-report .erow .ef{height:20px;border-radius:10px}
+.pz{height:190px;display:flex;align-items:center;justify-content:center;margin:-36px -36px 26px;background:linear-gradient(180deg,#FFFFFF,#F1F5FB);border-radius:20px 20px 0 0}
+.pz img{max-width:260px;height:140px;object-fit:contain;mix-blend-mode:multiply}.pz svg{height:130px;width:auto}
+#products .pl{font-size:25px}#products .pl li{margin-bottom:12px}
+#cost-tiers .pl li{margin-bottom:12px}
+#privacy .card.hl{background:#fff!important;border-color:var(--line)!important;padding:44px 48px!important;justify-content:center}
+#privacy .ic{width:72px;height:72px;border-radius:20px;background:#E9F0FE;display:flex;align-items:center;justify-content:center;margin:0 0 24px}
+#privacy .ic svg{width:40px;height:40px}
+#roadmap .wide-shot{flex:1;min-height:0;height:auto!important;margin-bottom:0}
+#roadmap .tl{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:26px 0 18px;position:relative}
+#roadmap .tl::before{content:"";position:absolute;left:12px;right:0;top:11px;height:3px;background:#C9D9FB}
+#roadmap .tl i{width:24px;height:24px;border-radius:50%;background:var(--blue);border:5px solid #F6F8FC;box-shadow:0 0 0 3px #C9D9FB;box-sizing:border-box;position:relative}
+#roadmap .card{padding:30px 32px}
+#outcomes .grid4{margin-bottom:0!important;gap:24px!important;align-items:stretch!important}
+#outcomes .grid4>div{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:30px 32px}
+#outcomes .big{font-size:92px;margin:0 0 6px}#outcomes .grid4 .lead{font-size:26px;line-height:1.45}
+#outcomes>img{flex:1;min-height:0;height:auto!important;margin:20px 0 14px!important}
+#cost-new .grid4{flex:1}
+#cost-new .card,#rollout .card{border-top:1px solid var(--line)!important}
+#cost-new .card{padding:36px 32px!important}
+#cost-new .pl.tight li{margin-bottom:14px}
+#rollout>div{flex:1}#rollout .card{justify-content:space-between;padding:40px 44px!important}
+#rollout .card>div>div{background:#F6F8FC!important;border:0!important;padding:38px 8px!important}
+#rollout .card>div>div p:first-child{font-size:84px!important}
+#case-map .panel{justify-content:space-between}
+#case-map .arow{border-bottom-width:1px}
+#case-bom .band{padding:16px 28px!important;margin-top:16px!important}
+#cost-upgrade .bom{font-size:22px!important}
+
+/* 第二轮 */
+.pcard .ph,.pz{background:#EEF2F7}
+.pcard .pimg{height:156px}
+.pz img{mix-blend-mode:normal}.pz img[src*="gate-"]{mix-blend-mode:multiply}
+.card.hl{background:#fff!important;border-color:var(--line)!important;box-shadow:var(--shadow)}
+.card.pc.hl h3{border-bottom-color:var(--line)}
+#cost-tiers .card.hl,#roadmap .card.hl{border:2px solid #8FB2F7!important}
+#mind-camera .ph{flex:1}#mind-camera .pin{flex:0 0 auto}
+#mind-camera .pl{font-size:28px}#mind-camera .pl li{margin-bottom:22px}
+#mind-dashboard>div:nth-of-type(2){flex:1}
+#mind-dashboard .panel{justify-content:space-between}
+#mind-dashboard .chart{height:170px}#mind-dashboard .chart .cb{zoom:1.35}
+#mind-dashboard .kpi.sm{padding:20px 24px}
+#mind-loop .step{justify-content:center}
+#mind-loop .step .n{width:92px;height:92px;line-height:92px;font-size:42px}
+#mind-loop .step .txt{font-size:27px}
+#safety-flow .row .band{display:flex;flex-direction:column;justify-content:center}
+#products .pz{height:150px;margin-bottom:22px}#products .pz img{height:112px}#products .pz svg{height:104px}
+#products .card.pc{padding-bottom:20px}#products .pl{font-size:24px;line-height:1.42}#products .pl li{margin-bottom:9px}
+#products .card.pc h3{padding-bottom:12px;margin-bottom:16px}
+#zone-corridor .card.pc{padding-top:0}
+#zone-corridor .cph{width:calc(100% + 72px);height:226px;object-fit:cover;margin:0 -36px 24px;border-radius:20px 20px 0 0}
+#zone-corridor .card .pl{font-size:25px}#zone-corridor .card .pl li{margin-bottom:12px}
+#privacy .card{justify-content:flex-start!important}
+#privacy .card h3{font-size:38px}#privacy .card .txt{font-size:28px}
+#case-cover>div>img{height:706px!important}
+#case-cover .card{flex:1;justify-content:center}
+#case-map>div{grid-template-columns:1070px 1fr!important}#case-map>div>img{width:1070px!important;height:706px!important}
+#case-map .panel .ev{font-size:26px;font-weight:700}
+#cost-new .card p:nth-of-type(1){font-size:60px!important}
+#cost-new .pl.tight{font-size:24px;line-height:1.5;padding-left:26px}#cost-new .card{padding:36px 26px!important}#cost-new .pl.tight li{margin-bottom:18px}
+#cost-upgrade .bom td,#cost-upgrade .bom th{padding-top:8px!important;padding-bottom:8px!important}
+#thanks .card{width:790px!important;box-sizing:border-box}
+#thanks .card a{font-size:24px}
+
+/* ================= 语言按钮 ================= */
+#lang{position:absolute;right:128px;top:34px;z-index:20;display:flex;gap:4px;padding:5px;background:#fff;border:1px solid #D6DEEA;border-radius:16px;box-shadow:0 4px 16px rgba(21,34,59,.10)}
+#lang button{font:600 22px/1 'Noto Sans','Noto Sans SC','PingFang SC',Arial,sans-serif;color:#56637A;background:none;border:0;border-radius:11px;padding:11px 20px;cursor:pointer}
+#lang button:hover{background:#EEF3FE}
+#lang button[aria-pressed="true"]{background:#2F6FED;color:#fff}
+#lang button:focus-visible{outline:3px solid #A9C2F5;outline-offset:2px}
+@media print{#lang{display:none}}
+/* ================= 哈萨克语排版 ================= */
+html[lang="kk"] body{font-family:'Noto Sans','Helvetica Neue',Arial,sans-serif}
+html[lang="kk"] #stage > section::before{content:"Қауіпсіздік және тыныштық · ЖИ ақылды кампус"}
+html[lang="kk"] #stage > section.nofoot::before{content:none}
+html[lang="kk"] h2{font-size:48px;margin-bottom:32px!important}
+html[lang="kk"] .eyebrow{font-size:22px;letter-spacing:1.5px}
+html[lang="kk"] .card h3,html[lang="kk"] .step h3{font-size:31px!important}
+html[lang="kk"] .card.pc h3{font-size:29px!important}
+html[lang="kk"] .card .txt,html[lang="kk"] .step .txt{font-size:23px!important;line-height:1.45}
+html[lang="kk"] .card .tag{font-size:21px;letter-spacing:0}
+html[lang="kk"] .band{font-size:23px!important;line-height:1.45}
+html[lang="kk"] .pl{font-size:23px!important;line-height:1.4}
+html[lang="kk"] .zt .zn{font-size:28px}html[lang="kk"] .zt .zx{font-size:22px;line-height:1.35}
+html[lang="kk"] .pcard .ph{flex-basis:196px}
+html[lang="kk"] .pcard .pn{font-size:26px}html[lang="kk"] .pcard .pm{font-size:21px}
+html[lang="kk"] .pcard .pu,html[lang="kk"] .ps{font-size:21px;line-height:1.4}
+html[lang="kk"] .sheet-note{font-size:21px}
+html[lang="kk"] .cover-title{font-size:74px;width:820px}
+html[lang="kk"] .cover-sub{font-size:31px;width:800px;margin-bottom:44px}
+html[lang="kk"] #cover .pills{flex-wrap:wrap;width:760px;gap:14px}html[lang="kk"] .pill{font-size:23px}
+html[lang="kk"] .cases{font-size:22px}html[lang="kk"] .cases td,html[lang="kk"] .cases th{padding:19px 20px!important}
+html[lang="kk"] .nd{padding:14px 18px}html[lang="kk"] .nd .nt{font-size:23px}html[lang="kk"] .nd .nx{font-size:20px}
+html[lang="kk"] .nd.core .nt{font-size:30px}html[lang="kk"] .nd.core .nx{font-size:22px}
+html[lang="kk"] .el{font-size:19px;letter-spacing:-.3px}
+html[lang="kk"] .erow .en{width:104px;font-size:21px;white-space:nowrap}
+html[lang="kk"] #principal-report .erow .en{width:150px;font-size:23px}
+html[lang="kk"] .arow .at{font-size:21px}html[lang="kk"] .arow .ap{font-size:20px;white-space:nowrap}
+html[lang="kk"] .lc .ln1{font-size:25px;white-space:nowrap}html[lang="kk"] .lc .ln2,html[lang="kk"] .lc .ln3{font-size:20px}
+html[lang="kk"] .panel .pt{font-size:24px}
+html[lang="kk"] #mind-loop .step{justify-content:flex-start;padding-top:96px}
+html[lang="kk"] #products .pz{height:132px;margin-bottom:18px}html[lang="kk"] #products .pl{font-size:21px!important}html[lang="kk"] #products .pl li{margin-bottom:7px}
+html[lang="kk"] #products .card.pc h3{font-size:26px!important;white-space:nowrap}
+html[lang="kk"] #products .band{font-size:21px!important;margin-top:20px}
+html[lang="kk"] #zone-corridor .cph{height:196px;margin-bottom:18px}html[lang="kk"] #zone-corridor .card .pl{font-size:21px!important}html[lang="kk"] #zone-corridor .card .pl li{margin-bottom:8px}
+html[lang="kk"] #cost-tiers .pz{height:160px}html[lang="kk"] #cost-tiers .pl{font-size:21px!important}html[lang="kk"] #cost-tiers .pl li{margin-bottom:9px}
+#cost-new>div:first-of-type{flex-shrink:0}
+html[lang="kk"] #cost-new .pl.tight{font-size:21px!important}html[lang="kk"] #cost-new .pl.tight li{margin-bottom:12px}
+html[lang="kk"] #cost-new .band{font-size:21px!important}
+html[lang="kk"] #case-bom h2{margin-bottom:20px!important}
+html[lang="kk"] #case-bom .bom{font-size:18.5px;letter-spacing:-.2px}html[lang="kk"] #case-bom .bom td,html[lang="kk"] #case-bom .bom th{padding:9px 12px;white-space:nowrap}
+html[lang="kk"] #case-bom .bom th{width:auto!important}
+html[lang="kk"] #case-bom .band{font-size:18.5px!important;padding:12px 24px!important}
+html[lang="kk"] #cost-upgrade h2{font-size:42px;white-space:nowrap}
+html[lang="kk"] #cost-upgrade .bom{font-size:20px!important}html[lang="kk"] #cost-upgrade .bom td,html[lang="kk"] #cost-upgrade .bom th{padding:8px 12px!important}
+html[lang="kk"] #cost-upgrade .band{font-size:20px!important}
+html[lang="kk"] #rollout .card{justify-content:flex-start}html[lang="kk"] #rollout .card>div:nth-child(2){margin:44px 0!important}
+html[lang="kk"] #outcomes .grid4 .lead{font-size:23px}html[lang="kk"] #outcomes>.lead{font-size:21px!important}
+html[lang="kk"] .demo-shot{height:660px}
+html[lang="kk"] #case-bom>div:first-of-type{gap:24px!important}html[lang="kk"] #case-bom .bom td,html[lang="kk"] #case-bom .bom th{padding:10px 10px}
 </style>
 </head>
 <body>
@@ -315,83 +514,83 @@ h2,.dark h2,.card h3,.step h3,.nd .nt,.pcard .pn,.zt .zn,.panel .pt,.erow .ev{co
 <section id="cover" class="dark nofoot" style="justify-content:center">
 <img class="cover-bg" src="img/bg-campus.jpg" alt="">
 <div class="cover-shade"></div>
-<p class="eyebrow">呈：哈萨克斯坦 江布尔州教育厅</p>
-<h1 class="cover-title">平安·心安<br>AI 智慧校园</h1>
-<p class="cover-sub">一个平台，守护校园的“物理安全”与“心理安全”</p>
+<p class="eyebrow" data-k="0">呈：哈萨克斯坦 江布尔州教育厅</p>
+<h1 class="cover-title" data-k="1">平安·心安<br>AI 智慧校园</h1>
+<p class="cover-sub" data-k="2">保护校园安全，关心学生心理</p>
 <div class="pills">
-<p class="pill">① 基础安全</p>
-<p class="pill">② 心理安全</p>
-<p class="pill">③ 统一指挥</p>
+<p class="pill" data-k="3">① 基础安全</p>
+<p class="pill" data-k="4">② 心理安全</p>
+<p class="pill" data-k="5">③ 统一指挥</p>
 </div>
-<p class="meta">2026 年 12 月 ｜ 建设方案汇报 ｜ 核心产品：大华（Dahua）</p>
-<aside>本次向江布尔州教育厅汇报的核心：用一个平台解决两类安全问题。一是门卫、公共区域、食堂、操场、楼道、宿舍这些地方的物理安全；二是学生的心理安全，通过情绪识别和多源数据，尽早发现需要帮助的学生。第三个模块是统一指挥，把两者打通。方案只针对“人”，不涉及车辆管理。</aside>
+<p class="meta" data-k="6">2026 年 12 月 ｜ 建设方案汇报 ｜ 核心产品：大华（Dahua）</p>
+<aside data-k="7">各位好。今天向江布尔州教育厅汇报校园安全方案。方案管两件事：一是校园安全，包括门卫、围墙、食堂、操场、楼道和宿舍；二是学生的心理，尽早发现需要帮助的学生。报警和提醒都会发给负责的老师。方案只管人，不管车辆。</aside>
 </section>
 
 <section id="problems">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">为什么要建</p>
-<h2>校园安全，已不只是“防外人”</h2>
+<p class="eyebrow" data-k="8">为什么要建</p>
+<h2 data-k="9">学校现在面临的三类安全问题</h2>
 <div class="grid3" style="flex:1">
-<div class="card rise" style="--i:0"><x-icon>🔒</x-icon><p class="tag push">外部风险</p><h3>有人闯进来</h3><p class="txt">陌生人尾随进校、翻墙入侵、冒用他人身份、携带管制刀具</p></div>
-<div class="card rise" style="--i:1"><x-icon>⚠️</x-icon><p class="tag push">内部事件</p><h3>校内出意外</h3><p class="txt">欺凌打斗、追逐跌倒、楼梯拥挤踩踏、夜间擅自离校</p></div>
-<div class="card hl rise" style="--i:2"><x-icon>💬</x-icon><p class="tag push">心理风险</p><h3>最难被看见</h3><p class="txt">情绪长期低落、被孤立、自伤倾向，往往出事后才被发现</p></div>
+<div class="card rise" style="--i:0"><img src="img/sc-night.jpg" alt="夜间围墙边的人员" style="width:100%;height:244px;object-fit:cover;border-radius:12px"><p class="tag push" data-k="10">校外</p><h3 data-k="11">外人进入学校</h3><p class="txt" data-k="12">陌生人尾随进校、翻墙入侵、冒用他人身份、携带管制刀具</p></div>
+<div class="card rise" style="--i:1"><img src="img/sc-chase.jpg" alt="学生在走廊奔跑" style="width:100%;height:244px;object-fit:cover;border-radius:12px"><p class="tag push" data-k="13">校内</p><h3 data-k="14">打斗和意外受伤</h3><p class="txt" data-k="15">欺凌打斗、追逐跌倒、楼梯拥挤踩踏、夜间擅自离校</p></div>
+<div class="card hl rise" style="--i:2"><img src="img/cam/stairs-2.jpg" alt="学生独自坐在楼梯上" style="width:100%;height:244px;object-fit:cover;border-radius:12px"><p class="tag push" data-k="16">心理</p><h3 data-k="17">学生情绪出问题</h3><p class="txt" data-k="18">长期情绪低落、被同学孤立、有自伤倾向，老师往往很晚才知道</p></div>
 </div>
-<p class="band">传统监控“只录不看、事后调取”，无法做到事前预防。本方案最大的优势是：预防+及时干预</p>
-<aside>三类风险，前两类是物理安全，第三类是心理安全。现在大多数学校的监控只能事后查录像，真正需要的是事前发现、即时干预。尤其是心理风险，靠人工很难及时发现。</aside>
+<p class="band" data-k="19">现在的监控多半是出了事再查录像。这套系统能在事情刚发生时就通知老师和安保。</p>
+<aside data-k="20">学校的安全问题大致有三类。第一类是外人进来，第二类是学生在校内打架、受伤，第三类是学生心理出问题。现在大多数学校的监控只能事后查录像。学生的心理问题更难发现，光靠老师观察，往往发现得太晚。</aside>
 </section>
 
 <section id="approach">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">总体思路</p>
-<h2>一个平台，三大模块</h2>
+<p class="eyebrow" data-k="21">总体思路</p>
+<h2 data-k="22">方案分三部分</h2>
 <div class="grid3" style="flex:1">
-<div class="card rise" style="--i:0"><p class="big">01</p><h3 class="push">基础安全</h3><p class="txt">门卫、公共区域、食堂、操场、楼道、宿舍六大区域，AI 主动发现，秒级告警</p></div>
-<div class="card teal rise" style="--i:1"><p class="big" style="color:var(--teal)">02</p><h3 class="push">心理安全</h3><p class="txt">情绪识别 + 多源数据，建立学生心理状态趋势，分级预警、闭环跟踪</p></div>
-<div class="card rise" style="--i:2"><p class="big">03</p><h3 class="push">统一指挥</h3><p class="txt">一个平台、一个指挥中心，安全负责人、心理老师、学习负责人协同，校长看报告，教育厅看全州</p></div>
+<div class="card rise" style="--i:0"><img src="img/bg-gate.jpg" alt="校门"><div class="ab"><p class="big">01</p><h3 data-k="23">基础安全</h3><p class="txt" data-k="24">校门、食堂、操场、宿舍等六个区域，摄像机发现异常后自动报警</p></div></div>
+<div class="card teal rise" style="--i:1"><img src="img/cam/classb-5.jpg" alt="教室"><div class="ab"><p class="big" style="color:var(--teal)">02</p><h3 data-k="25">心理安全</h3><p class="txt" data-k="26">结合情绪识别、考勤和心理测评，发现需要帮助的学生，由心理老师跟进</p></div></div>
+<div class="card rise" style="--i:2"><img src="img/sc-center.jpg" alt="值班室"><div class="ab"><p class="big">03</p><h3 data-k="27">统一指挥</h3><p class="txt" data-k="28">报警直接发给负责的人，校长看全校报告，教育厅看全州情况</p></div></div>
 </div>
-<p class="band rise" style="--i:3"><b>底座：</b>大华 DSS Express 综合管理平台＋ AI 智能引擎 ＋ 心理数据中台 ＋ 校园安防专网</p>
-<aside>整体是“一网一平台多应用”。底层是安防专网和统一平台，平台上跑三个模块。前两个模块解决两类安全问题，第三个模块负责把告警推到对的人手里。</aside>
+<p class="band rise" style="--i:3" data-k="29"><b>共用的系统：</b>大华 DSS Express 综合管理平台、心理数据中台、校园安防专网</p>
+<aside data-k="30">方案分三部分。第一部分是基础安全，管六个区域。第二部分是心理安全，帮心理老师发现需要帮助的学生。第三部分是统一指挥，把报警发给负责的人。三部分用的是同一个平台和同一套网络。</aside>
 </section>
 
 <section id="safety-zones">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">模块一 · 基础安全</p>
-<h2>六大重点区域，各有防护重点</h2>
+<p class="eyebrow" data-k="31">模块一 · 基础安全</p>
+<h2 data-k="32">六个重点区域分别管什么</h2>
 <div class="grid3" style="gap:24px">
-<div class="zt rise" style="--i:0"><img class="zimg" src="img/bg-gate.jpg" alt="航拍的校园大门"><div class="zin"><p class="zn">门卫 / 校门</p><p class="zx">刷脸识别身份，陌生人与黑名单告警</p></div></div>
-<div class="zt rise" style="--i:1"><img class="zimg" src="img/sc-night.jpg" alt="夜间摄像机识别出翻越围墙的人"><div class="zin"><p class="zn">公共区域 / 周界</p><p class="zx">翻墙入侵自动识别，声光警戒驱离</p></div></div>
-<div class="zt rise" style="--i:2"><img class="zimg" src="img/sc-kitchen.jpg" alt="学校食堂后厨"><div class="zin"><p class="zn">食堂</p><p class="zx">后厨全程录像，就餐高峰拥挤提示</p></div></div>
-<div class="zt rise" style="--i:3"><img class="zimg" src="img/sc-play.jpg" alt="学生在操场上活动"><div class="zin"><p class="zn">操场</p><p class="zx">体育场边识别打斗、跌倒，球机跟踪</p></div></div>
-<div class="zt rise" style="--i:4"><img class="zimg" src="img/sc-stairs.jpg" alt="摄像机在楼梯上框出每个学生"><div class="zin"><p class="zn">楼道 / 楼梯</p><p class="zx">楼梯间识别拥挤、奔跑和打斗</p></div></div>
-<div class="zt rise" style="--i:5"><img class="zimg" src="img/cam/dorm-23.jpg" alt="宿舍楼一层门厅"><div class="zin"><p class="zn">宿舍</p><p class="zx">刷脸进出，晚归自动记录并提醒</p></div></div>
+<div class="zt rise" style="--i:0"><img class="zimg" src="img/bg-gate.jpg" alt="航拍的校园大门"><div class="zin"><p class="zn" data-k="33">门卫 / 校门</p><p class="zx" data-k="34">刷脸进入，陌生人和黑名单人员会报警</p></div></div>
+<div class="zt rise" style="--i:1"><img class="zimg" src="img/sc-night.jpg" alt="夜间摄像机识别出翻越围墙的人"><div class="zin"><p class="zn" data-k="35">公共区域 / 周界</p><p class="zx" data-k="36">有人翻墙时，摄像机亮灯并喊话</p></div></div>
+<div class="zt rise" style="--i:2"><img class="zimg" src="img/sc-kitchen.jpg" alt="学校食堂后厨"><div class="zin"><p class="zn" data-k="37">食堂</p><p class="zx" data-k="38">后厨全程录像，就餐人多时提醒老师</p></div></div>
+<div class="zt rise" style="--i:3"><img class="zimg" src="img/sc-play.jpg" alt="学生在操场上活动"><div class="zin"><p class="zn" data-k="39">操场</p><p class="zx" data-k="40">发现打斗和跌倒，球机自动跟踪</p></div></div>
+<div class="zt rise" style="--i:4"><img class="zimg" src="img/sc-stairs.jpg" alt="摄像机在楼梯上框出每个学生"><div class="zin"><p class="zn" data-k="41">楼道 / 楼梯</p><p class="zx" data-k="42">发现楼梯间拥挤、奔跑和打斗</p></div></div>
+<div class="zt rise" style="--i:5"><img class="zimg" src="img/cam/dorm-23.jpg" alt="宿舍楼一层门厅"><div class="zin"><p class="zn" data-k="43">宿舍</p><p class="zx" data-k="44">刷脸进出，晚归有记录和提醒</p></div></div>
 </div>
-<p class="sheet-note" style="margin:10px 0 0 0">宿舍照片：Kamil Czaiński，CC BY-SA 4.0</p><aside>六个区域各有重点，全部只针对“人”。门卫解决“谁进来了”；周界解决“有人翻墙”；食堂是后厨操作留痕和就餐拥挤；操场是运动意外和打斗；楼道重点看楼梯间，防踩踏、防欺凌，走廊全程录像；宿舍是刷脸进出和晚归记录，晚归突然增多也是心理安全模块的参考信号。图片为示意画面。</aside>
+<p class="sheet-note" style="margin:10px 0 0 0" data-k="45">宿舍照片：Kamil Czaiński，CC BY-SA 4.0</p><aside data-k="46">六个区域管的事情不一样。门口看谁进来了，围墙看有没有人翻墙。食堂主要是后厨录像和就餐拥挤。操场注意打斗和受伤。楼道重点看楼梯间，防止踩踏和欺凌，走廊全程录像。宿舍记录进出和晚归，如果一个学生晚归突然变多，心理老师也会收到参考信息。图片是示意画面。</aside>
 </section>
 
 <section id="safety-flow">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">模块一 · 基础安全</p>
-<h2>高危事件：30 秒内推送到人</h2>
+<p class="eyebrow" data-k="31">模块一 · 基础安全</p>
+<h2 data-k="47">发现危险，30 秒内通知到人</h2>
 <div class="flow">
-<div class="step rise" style="--i:0"><p class="n">STEP 01</p><h3>感知</h3><p class="txt" style="transform:translate(11px, 4px)">摄像机、人脸识别终端 7×24 小时在线</p></div>
+<div class="step rise" style="--i:0"><p class="n" data-k="48">第 1 步</p><h3 data-k="49">拍到</h3><p class="txt" data-k="50">摄像机和人脸终端 24 小时工作</p></div>
 <div class="arrow"><x-shape kind="arrow-right"></x-shape></div>
-<div class="step rise" style="--i:1"><p class="n">STEP 02</p><h3>识别</h3><p class="txt">AI 判断打斗、跌倒、入侵、滞留</p></div>
+<div class="step rise" style="--i:1"><p class="n" data-k="51">第 2 步</p><h3 data-k="52">判断</h3><p class="txt" data-k="53">自动判断是否有打斗、跌倒、翻墙或长时间停留</p></div>
 <div class="arrow"><x-shape kind="arrow-right"></x-shape></div>
-<div class="step rise" style="--i:2"><p class="n">STEP 03</p><h3>推送</h3><p class="txt">安全负责人、学习负责人即时收到</p></div>
+<div class="step rise" style="--i:2"><p class="n" data-k="54">第 3 步</p><h3 data-k="55">通知</h3><p class="txt" data-k="56">安全负责人和学习负责人手机收到提醒</p></div>
 <div class="arrow"><x-shape kind="arrow-right"></x-shape></div>
-<div class="step rise" style="--i:3"><p class="n">STEP 04</p><h3>干预</h3><p class="txt">就近人员到场，大屏调出画面，自动留证</p></div>
+<div class="step rise" style="--i:3"><p class="n" data-k="57">第 4 步</p><h3 data-k="58">处理</h3><p class="txt" data-k="59">附近的老师或安保到场，录像自动保存</p></div>
 </div>
 <div class="row rise" style="--i:4;margin-top:36px;align-items:stretch">
 <img src="img/sc-night.jpg" alt="夜间摄像机拍到的人员画面" style="width:560px;height:250px;object-fit:cover;border-radius:16px;border:2px solid #E3E8EF">
-<p class="band" style="margin-top:0;flex:1;align-self:center"><b>示例：</b>夜间有人翻越围墙 → 摄像机识别出人形，亮红蓝灯并语音警戒 → 30 秒内推送安全负责人，大屏弹出画面 → 安保到场核实，录像自动留证</p>
+<p class="band" style="margin-top:0;flex:1;align-self:center" data-k="60"><b>例如：</b>夜里有人翻围墙，摄像机会亮红蓝灯并喊话，30 秒内通知安全负责人，值班室大屏弹出现场画面。安保到场查看，录像自动保存。</p>
 </div>
-<aside>和传统监控最大的区别是从“事后查”变成“事中管”。设备发现、AI 判断、推送到人、现场干预，全程目标 30 秒以内。有自伤迹象这类红色预警，目标是 10 秒。左下角是夜间摄像机的画面示例。</aside>
+<aside data-k="61">以前是出了事再去查录像，现在是事情刚发生就通知人。从摄像机发现到负责人收到通知，目标是 30 秒以内。如果有自伤迹象，属于红色预警，目标是 10 秒。左下角是夜间摄像机的画面。</aside>
 </section>
 
 <section id="mind-data">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow" style="color:var(--teal)">模块二 · 心理安全</p>
-<h2>情绪识别为核心，多源数据印证</h2>
+<p class="eyebrow" style="color:var(--teal)" data-k="62">模块二 · 心理安全</p>
+<h2 data-k="63">怎样发现需要帮助的学生</h2>
 <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:28px">
 <div class="hud rise" style="--i:0">
 <svg aria-label="情绪识别示意：摄像机框出人脸并标出特征点" width="280" height="340" viewBox="0 0 280 340">
@@ -406,197 +605,196 @@ h2,.dark h2,.card h3,.step h3,.nd .nt,.pcard .pn,.zt .zn,.panel .pt,.erow .ev{co
 <path d="M20 60 H260" stroke="#12908A" stroke-width="2" stroke-dasharray="6 8" opacity="0.7"><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" values="0 0;0 220;0 0"/></path>
 </svg>
 <div class="bars">
-<p class="hl1">AI 情绪分析 · 示意</p>
-<div class="erow"><p class="en">平静</p><div class="et"><div class="ef" style="width:62%"></div></div><p class="ev">62%</p></div>
-<div class="erow"><p class="en">愉悦</p><div class="et"><div class="ef" style="width:21%"></div></div><p class="ev">21%</p></div>
-<div class="erow"><p class="en">悲伤</p><div class="et"><div class="ef" style="width:9%"></div></div><p class="ev">9%</p></div>
-<div class="erow"><p class="en">困惑</p><div class="et"><div class="ef" style="width:5%"></div></div><p class="ev">5%</p></div>
-<div class="erow"><p class="en">愤怒</p><div class="et"><div class="ef" style="width:3%"></div></div><p class="ev">3%</p></div>
-<p class="hnote">本地计算，只存情绪标签，不存人脸照片</p>
+<p class="hl1" data-k="64">情绪识别示意</p>
+<div class="erow"><p class="en" data-k="65">平静</p><div class="et"><div class="ef" style="width:62%"></div></div><p class="ev">62%</p></div>
+<div class="erow"><p class="en" data-k="66">愉悦</p><div class="et"><div class="ef" style="width:21%"></div></div><p class="ev">21%</p></div>
+<div class="erow"><p class="en" data-k="67">悲伤</p><div class="et"><div class="ef" style="width:9%"></div></div><p class="ev">9%</p></div>
+<div class="erow"><p class="en" data-k="68">困惑</p><div class="et"><div class="ef" style="width:5%"></div></div><p class="ev">5%</p></div>
+<div class="erow"><p class="en" data-k="69">愤怒</p><div class="et"><div class="ef" style="width:3%"></div></div><p class="ev">3%</p></div>
+<p class="hnote" data-k="70">只保存情绪类别，不保存人脸照片</p>
 </div>
 </div>
 <div class="grid2" style="gap:20px">
-<div class="card teal rise" style="--i:1;padding:28px"><h3 style="font-size:32px">行为异常</h3><p class="txt">在顶层楼梯间独自滞留</p></div>
-<div class="card teal rise" style="--i:2;padding:28px"><h3 style="font-size:32px">作息考勤</h3><p class="txt">迟到、旷课、晚归突然增多</p></div>
-<div class="card teal rise" style="--i:3;padding:28px"><h3 style="font-size:32px">心理测评</h3><p class="txt">定期心理普查，关注高风险结果</p></div>
-<div class="card teal rise" style="--i:4;padding:28px"><h3 style="font-size:32px">求助与上报</h3><p class="txt">本人求助、同学或老师上报</p></div>
+<div class="card teal rise" style="--i:1;padding:28px"><h3 style="font-size:32px" data-k="71">行为异常</h3><p class="txt" data-k="72">在顶层楼梯间独自滞留</p></div>
+<div class="card teal rise" style="--i:2;padding:28px"><h3 style="font-size:32px" data-k="73">考勤变化</h3><p class="txt" data-k="74">迟到、旷课、晚归突然增多</p></div>
+<div class="card teal rise" style="--i:3;padding:28px"><h3 style="font-size:32px" data-k="75">心理测评</h3><p class="txt" data-k="76">定期做心理普查，留意高风险结果</p></div>
+<div class="card teal rise" style="--i:4;padding:28px"><h3 style="font-size:32px" data-k="77">求助与上报</h3><p class="txt" data-k="78">学生自己求助，同学或老师反映</p></div>
 </div>
 </div>
-<p class="band teal">情绪识别摄像头装在教室内，选用大华 DH-SDT4A404-4F-QA。每个学生只和<b>自己的平时状态</b>比，持续偏离才预警。</p>
-<aside>左边是情绪识别的示意：摄像机定位人脸特征点，输出平静、愉悦、悲伤、困惑、愤怒等情绪的比例。情绪识别是核心，但不单独下结论，右边四类数据互相印证。关键设计是“个人基线”：每个学生先采 2 到 4 周数据，建立他自己的正常状态，之后只看偏离程度，避免“不爱笑”被误判。</aside>
+<p class="band teal" data-k="79">教室里安装大华 DH-SDT4A404-4F-QA 情绪识别摄像机。系统只拿学生和<b>他自己平时</b>比，连续多天异常才提醒。</p>
+<aside data-k="80">左边是情绪识别的示意图。摄像机看人脸的表情，算出平静、愉悦、悲伤、困惑、愤怒各占多少。光看表情不够准，所以还要看右边四项：有没有异常行为、考勤有没有变化、心理测评结果，以及有没有人求助或反映。系统会先用 2 到 4 周了解每个学生平时的样子，以后只和他自己比。有的学生本来就不爱笑，这样不会被误报。</aside>
 </section>
 
 <section id="mind-camera">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow" style="color:var(--teal)">模块二 · 心理安全</p>
-<h2>情绪识别摄像机：大华 DH-SDT4A404-4F-QA</h2>
+<p class="eyebrow" style="color:var(--teal)" data-k="62">模块二 · 心理安全</p>
+<h2 data-k="81">情绪识别摄像机：大华 DH-SDT4A404-4F-QA</h2>
 <div style="display:grid;grid-template-columns:520px 1fr 1fr;gap:24px;flex:1">
-<div class="pcard rise" style="--i:0"><div class="ph"><img src="img/emo-cam.png" alt="大华 DH-SDT4A404-4F-QA 双目球机，上方是全景双镜头，下方是可转动的细节镜头" style="width:400px;height:386px;object-fit:contain"></div><div class="pin"><p class="pn">X-Spans WizMind 双目球机</p><p class="pu">教室吊装，一间教室一台</p></div></div>
-<div class="card pc teal rise" style="--i:1"><h3>能识别什么</h3><ul class="pl"><li>人脸属性：6 种属性、8 种表情</li><li>课堂行为 7 类：读写、起立、举手、认真听讲、趴桌、玩手机、转身</li><li>人脸识别与课堂考勤</li><li>有人起立时自动拉近细节镜头</li></ul></div>
-<div class="card pc rise" style="--i:2"><h3>主要参数</h3><ul class="pl"><li>全景 400 万 + 细节 400 万像素</li><li>4 倍光学变焦，自动跟踪</li><li>星光级，最低照度 0.001 lux</li><li>PoE 供电，室内 −10 至 50 ℃</li></ul></div>
+<div class="pcard rise" style="--i:0"><div class="ph"><img src="img/emo-cam.png" alt="大华 DH-SDT4A404-4F-QA 双目球机，上方是全景双镜头，下方是可转动的细节镜头" style="width:400px;height:386px;object-fit:contain"></div><div class="pin"><p class="pn" data-k="82">X-Spans WizMind 双目球机</p><p class="pu" data-k="83">教室吊装，一间教室一台</p></div></div>
+<div class="card pc teal rise" style="--i:1"><h3 data-k="84">能识别什么</h3><ul class="pl"><li data-k="85">人脸属性：6 种属性、8 种表情</li><li data-k="86">课堂行为 7 类：读写、起立、举手、认真听讲、趴桌、玩手机、转身</li><li data-k="87">人脸识别与课堂考勤</li><li data-k="88">有人起立时自动拉近细节镜头</li></ul></div>
+<div class="card pc rise" style="--i:2"><h3 data-k="89">主要参数</h3><ul class="pl"><li data-k="90">全景 400 万 + 细节 400 万像素</li><li data-k="91">4 倍光学变焦，自动跟踪</li><li data-k="92">星光级，最低照度 0.001 lux</li><li data-k="93">PoE 供电，室内 −10 至 50 ℃</li></ul></div>
 </div>
-<p class="band teal" style="font-size:26px"><b>使用原则：</b>先在试点教室运行，按本校实测结果校准后再推广；平台只保存情绪类别和时间，不保存人脸照片。</p>
-<aside>情绪识别用的是大华的教室摄像机 DH-SDT4A404-4F-QA。上面是全景镜头看全班，下面是细节镜头，可以拉近看单个学生。它能识别 8 种表情，同时分析 7 类课堂行为，并支持考勤。我们先在试点教室运行，用本校的实测结果校准，再决定推广范围。平台只保存情绪类别和时间，不保存人脸照片。</aside>
+<p class="band teal" style="font-size:26px" data-k="94"><b>怎么用：</b>先在试点教室用，根据本校的结果调整好，再推广到其他教室。平台只保存情绪类别和时间，不保存人脸照片。</p>
+<aside data-k="95">情绪识别用的是大华的教室摄像机 DH-SDT4A404-4F-QA。上面的镜头看全班，下面的镜头可以拉近看一个学生。它能识别 8 种表情和 7 类课堂行为，也能用来考勤。我们先在试点教室用，根据本校的结果调整，再决定要不要扩大。平台只保存情绪类别和时间，不保存人脸照片。</aside>
 </section>
 
 <section id="mind-dashboard">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow" style="color:var(--teal)">模块二 · 心理安全</p>
-<h2 style="margin:0 0 32px 0">心理安全报告与预警分类</h2>
+<p class="eyebrow" style="color:var(--teal)" data-k="62">模块二 · 心理安全</p>
+<h2 style="margin:0 0 32px 0" data-k="96">心理报告和四级预警</h2>
 <div class="grid4" style="gap:20px">
-<div class="kpi sm rise" style="--i:0"><p class="kv">86.4</p><p class="kk">全校情绪<br>健康指数</p></div>
-<div class="kpi sm rise" style="--i:1"><p class="kv">23</p><p class="kk">观察名单<br>人数</p></div>
-<div class="kpi sm rise" style="--i:2"><p class="kv" style="color:var(--lv-orange)">5</p><p class="kk">本周新增<br>预警</p></div>
-<div class="kpi sm rise" style="--i:3"><p class="kv" style="color:var(--teal)">96%</p><p class="kk">预警闭环<br>处置率</p></div>
+<div class="kpi sm rise" style="--i:0"><p class="kv">86.4</p><p class="kk" data-k="97">全校情绪<br>健康指数</p></div>
+<div class="kpi sm rise" style="--i:1"><p class="kv">23</p><p class="kk" data-k="98">观察名单<br>人数</p></div>
+<div class="kpi sm rise" style="--i:2"><p class="kv" style="color:var(--lv-orange)">5</p><p class="kk" data-k="99">本周新增<br>预警</p></div>
+<div class="kpi sm rise" style="--i:3"><p class="kv" style="color:var(--teal)">96%</p><p class="kk" data-k="100">预警<br>办结率</p></div>
 </div>
 <div style="display:grid;grid-template-columns:1.35fr 1fr;gap:20px;margin-top:20px">
-<div class="panel sm rise" style="--i:4"><p class="pt">近 8 周全校负面情绪占比（考试周明显上升）</p>
+<div class="panel sm rise" style="--i:4"><p class="pt" data-k="101">近 8 周全校负面情绪占比（考试周明显上升）</p>
 <div class="chart"><div class="cb" style="height:48px"></div><div class="cb" style="height:52px"></div><div class="cb" style="height:46px"></div><div class="cb" style="height:55px"></div><div class="cb" style="height:66px"></div><div class="cb peak" style="height:118px"></div><div class="cb" style="height:76px"></div><div class="cb" style="height:53px"></div></div>
-<div class="cx"><p class="cl">W1</p><p class="cl">W2</p><p class="cl">W3</p><p class="cl">W4</p><p class="cl">W5</p><p class="cl">考试周</p><p class="cl">W7</p><p class="cl">W8</p></div>
+<div class="cx"><p class="cl">W1</p><p class="cl">W2</p><p class="cl">W3</p><p class="cl">W4</p><p class="cl">W5</p><p class="cl" data-k="102">考试周</p><p class="cl">W7</p><p class="cl">W8</p></div>
 </div>
-<div class="panel sm rise" style="--i:5"><p class="pt">待处置预警</p>
-<div class="arow"><p class="at">学生 A · 顶层楼梯间滞留</p><p class="ap r">红色</p></div>
-<div class="arow"><p class="at">学生 B · 测评高风险</p><p class="ap o">橙色</p></div>
-<div class="arow"><p class="at">学生 C · 负面 7 天 + 旷课</p><p class="ap y">黄色</p></div>
-<div class="arow"><p class="at">学生 D · 负面 3 天</p><p class="ap b">蓝色</p></div>
+<div class="panel sm rise" style="--i:5"><p class="pt" data-k="103">待处理的预警</p>
+<div class="arow"><p class="at" data-k="104">学生 A · 顶层楼梯间滞留</p><p class="ap r" data-k="105">红色</p></div>
+<div class="arow"><p class="at" data-k="106">学生 B · 测评高风险</p><p class="ap o" data-k="107">橙色</p></div>
+<div class="arow"><p class="at" data-k="108">学生 C · 负面情绪 7 天，有旷课</p><p class="ap y" data-k="109">黄色</p></div>
+<div class="arow"><p class="at" data-k="110">学生 D · 负面情绪 3 天</p><p class="ap b" data-k="111">蓝色</p></div>
 </div>
 </div>
 <div class="grid4" style="gap:20px;margin-top:20px">
-<div class="lc b rise" style="--i:6"><div class="lb"></div><div class="li"><p class="ln1">蓝色 · 关注</p><p class="ln2">连续 3 天负面情绪偏高</p><p class="ln3">通知：仅心理老师</p></div></div>
-<div class="lc y rise" style="--i:7"><div class="lb"></div><div class="li"><p class="ln1">黄色 · 预警</p><p class="ln2">持续 7 天，且有旷课等异常</p><p class="ln3">通知：加学习负责人</p></div></div>
-<div class="lc o rise" style="--i:8"><div class="lb"></div><div class="li"><p class="ln1">橙色 · 严重</p><p class="ln2">多项异常，或测评高风险</p><p class="ln3">通知：加学工负责人</p></div></div>
-<div class="lc r rise" style="--i:9"><div class="lb"></div><div class="li"><p class="ln1">红色 · 紧急</p><p class="ln2">高处滞留、自伤迹象</p><p class="ln3">通知：全链路，10 秒内</p></div></div>
+<div class="lc b rise" style="--i:6"><div class="lb"></div><div class="li"><p class="ln1" data-k="112">蓝色 · 关注</p><p class="ln2" data-k="113">连续 3 天负面情绪偏高</p><p class="ln3" data-k="114">只通知心理老师</p></div></div>
+<div class="lc y rise" style="--i:7"><div class="lb"></div><div class="li"><p class="ln1" data-k="115">黄色 · 预警</p><p class="ln2" data-k="116">连续 7 天，还有旷课等情况</p><p class="ln3" data-k="117">同时通知学习负责人</p></div></div>
+<div class="lc o rise" style="--i:8"><div class="lb"></div><div class="li"><p class="ln1" data-k="118">橙色 · 严重</p><p class="ln2" data-k="119">有多项异常，或测评高风险</p><p class="ln3" data-k="120">再通知学工负责人</p></div></div>
+<div class="lc r rise" style="--i:9"><div class="lb"></div><div class="li"><p class="ln1" data-k="121">红色 · 紧急</p><p class="ln2" data-k="122">高处滞留、自伤迹象</p><p class="ln3" data-k="123">10 秒内通知所有负责人</p></div></div>
 </div>
-<p class="sheet-note" style="margin:14px 0 0 0">示意数据。个人明细只有心理老师可以查看。</p>
-<aside>这一页上半部分是心理安全驾驶舱的界面示意，所有数字都是示意数据。校领导只看群体趋势，比如考试周负面情绪明显上升，可以据此安排心理课和团体辅导；个人明细只有心理老师能看，学生姓名脱敏显示。下半部分是四级预警规则，目的是避免两个极端：一是什么都推给学习负责人，造成打扰和标签化；二是严重情况没人知道。蓝色只通知心理老师，纳入观察名单；黄色加学习负责人，48 小时内谈心；橙色加德育或学工负责人，24 小时内专业访谈；红色全链路加安全负责人 10 秒内同时收到，立即现场干预并通知家长。</aside>
+<p class="sheet-note" style="margin:14px 0 0 0" data-k="124">图中为示意数据。学生个人情况只有心理老师能看。</p>
+<aside data-k="125">上半部分是心理报告的界面，数字都是示意数据。校领导看到的是全校情况，比如考试周负面情绪明显变多，就可以安排心理课和团体辅导。学生个人的情况只有心理老师能看，姓名不显示。下半部分是四级预警。蓝色只通知心理老师，先留意。黄色同时通知学习负责人，48 小时内谈心。橙色再通知德育或学工负责人，24 小时内由专业人员访谈。红色在 10 秒内通知所有负责人，包括安全负责人，马上到现场，并通知家长。这样分级，小事不会惊动太多人，大事也不会漏掉。</aside>
 </section>
 
 <section id="mind-loop">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow" style="color:var(--teal)">模块二 · 心理安全</p>
-<h2>每条预警都有人负责、有结果</h2>
+<p class="eyebrow" style="color:var(--teal)" data-k="62">模块二 · 心理安全</p>
+<h2 data-k="126">收到预警以后怎么处理</h2>
 <div class="flow tall">
-<div class="step rise" style="--i:0"><p class="n">01</p><h3>发现</h3><p class="txt">系统预警或人工上报</p></div>
-<div class="step rise" style="--i:1"><p class="n">02</p><h3>研判</h3><p class="txt">心理老师看证据，确认或解除</p></div>
-<div class="step rise" style="--i:2"><p class="n">03</p><h3>干预</h3><p class="txt">谈心、咨询、家校沟通、转介</p></div>
-<div class="step rise" style="--i:3"><p class="n">04</p><h3>跟踪</h3><p class="txt">2–4 周观察是否恢复</p></div>
-<div class="step rise" style="--i:4"><p class="n">05</p><h3>归档</h3><p class="txt">加密存档，结案或升级</p></div>
+<div class="step rise" style="--i:0"><p class="n">01</p><h3 data-k="127">发现</h3><p class="txt" data-k="128">系统提醒，或有人反映</p></div>
+<div class="step rise" style="--i:1"><p class="n">02</p><h3 data-k="129">核实</h3><p class="txt" data-k="130">心理老师查看情况，确认或取消</p></div>
+<div class="step rise" style="--i:2"><p class="n">03</p><h3 data-k="131">干预</h3><p class="txt" data-k="132">谈心、咨询、联系家长或转介</p></div>
+<div class="step rise" style="--i:3"><p class="n">04</p><h3 data-k="133">跟踪</h3><p class="txt" data-k="134">观察 2–4 周，看是否好转</p></div>
+<div class="step rise" style="--i:4"><p class="n">05</p><h3 data-k="135">归档</h3><p class="txt" data-k="136">好转就结案，没有好转就升级</p></div>
 </div>
 <div class="card hl rise" style="--i:5;margin-top:48px;flex-direction:row;align-items:center;gap:36px">
-<x-icon style="margin-bottom:0;width:72px;height:72px">👥</x-icon>
-<div style="display:flex;flex-direction:column"><h3 style="margin:0 0 6px 0">系统只负责提示，由人来判断</h3><p class="txt">任何预警都必须经心理老师确认，系统不给学生贴标签</p></div>
+<div style="display:flex;flex-direction:column"><h3 style="margin:0 0 6px 0" data-k="137">最后由心理老师判断</h3><p class="txt" data-k="138">每条预警都要经心理老师确认，系统不会给学生下结论</p></div>
 </div>
-<aside>这是心理模块最关键的部分：发现只是开始，重要的是有人跟进。第二步“研判”是防误报的关键环节，心理老师可以直接解除误报。整个过程留有记录，可以统计闭环率，作为工作考核依据。</aside>
+<aside data-k="139">收到预警以后，要有人跟进。心理老师先核实，如果是误报，可以直接取消。确认有问题，就安排谈心、咨询或者联系家长，再观察 2 到 4 周。每一步都有记录，学校可以统计有多少预警已经处理完。</aside>
 </section>
 
 <section id="command">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">模块三 · 统一指挥</p>
-<h2>一个指挥中心，五方协同</h2>
+<p class="eyebrow" data-k="140">模块三 · 统一指挥</p>
+<h2 data-k="141">五类人员各看什么、做什么</h2>
 <img class="wide-shot" style="height:380px" src="img/sc-center.jpg" alt="指挥中心：值班人员面对拼接大屏">
 <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;gap:20px">
-<div class="card hl rise" style="--i:0;padding:26px"><h3 style="font-size:34px">校长</h3><p class="txt" style="font-size:24px">看全校报告，也能看实时画面、指挥处置</p></div>
-<div class="card rise" style="--i:1;padding:26px"><h3 style="font-size:34px">安全负责人</h3><p class="txt" style="font-size:24px">接收入侵、打斗、紧急告警，调度安保到场</p></div>
-<div class="card teal rise" style="--i:2;padding:26px"><h3 style="font-size:34px">心理老师</h3><p class="txt" style="font-size:24px">查看心理预警与个案档案，研判和干预</p></div>
-<div class="card rise" style="--i:3;padding:26px"><h3 style="font-size:34px">学习负责人</h3><p class="txt" style="font-size:24px">看所负责班级的考勤和谈心任务，及时谈心</p></div>
-<div class="card rise" style="--i:4;padding:26px"><h3 style="font-size:34px">教育厅</h3><p class="txt" style="font-size:24px">看全州各校的汇总指标和建设进度，督办落后学校</p></div>
+<div class="card hl rise" style="--i:0;padding:26px"><h3 style="font-size:34px" data-k="142">校长</h3><p class="txt" style="font-size:24px" data-k="143">看全校报告和实时画面，也能安排处理</p></div>
+<div class="card rise" style="--i:1;padding:26px"><h3 style="font-size:34px" data-k="144">安全负责人</h3><p class="txt" style="font-size:24px" data-k="145">接收翻墙、打斗等报警，安排安保到场</p></div>
+<div class="card teal rise" style="--i:2;padding:26px"><h3 style="font-size:34px" data-k="146">心理老师</h3><p class="txt" style="font-size:24px" data-k="147">查看心理预警和学生档案，负责谈心和跟进</p></div>
+<div class="card rise" style="--i:3;padding:26px"><h3 style="font-size:34px" data-k="148">学习负责人</h3><p class="txt" style="font-size:24px" data-k="149">看自己班级的考勤，按提醒找学生谈心</p></div>
+<div class="card rise" style="--i:4;padding:26px"><h3 style="font-size:34px" data-k="150">教育厅</h3><p class="txt" style="font-size:24px" data-k="151">看全州各校的汇总数据和建设进度</p></div>
 </div>
-<aside>第三个模块把前两个模块的告警送到对的人手里。指挥中心在校园地图上看全校，告警时大屏自动弹出现场画面。系统设五个角色，和演示系统一致，每个角色只看到自己该看的：校长看全校汇总报告，同时拥有安全负责人的全部功能，可以看实时画面、处置告警；安全负责人看安全事件和现场画面；心理老师是唯一能看个人心理明细的角色；学习负责人只看自己负责的班级，只收到“需要谈心”的提示，看不到情绪明细；教育厅只看各校的学校级汇总，看不到学生个人数据和现场画面。家长不设独立界面，需要时由学校联系沟通。</aside>
+<aside data-k="152">报警会发给负责的人。值班室可以在校园地图上看全校，有报警时大屏自动弹出现场画面。系统有五类使用人员。校长看全校报告，也能看实时画面、处理报警。安全负责人看安全事件和现场画面。心理老师能看学生个人的心理情况，其他人都不能看。学习负责人只看自己的班级，系统提醒他找谁谈心，但不显示情绪数据。教育厅只看各校的汇总数据。家长没有单独的界面，需要时由学校联系。</aside>
 </section>
 
 <section id="principal-report">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">模块三 · 统一指挥</p>
-<h2>校长报告：一页看清全校安全（示意）</h2>
+<p class="eyebrow" data-k="140">模块三 · 统一指挥</p>
+<h2 data-k="153">校长每周收到的安全报告（示意）</h2>
 <div style="display:grid;grid-template-columns:1fr 1.15fr;gap:24px;flex:1">
 <div class="grid2" style="gap:20px">
-<div class="kpi rise" style="--i:0"><p class="kv">37</p><p class="kk">本周安全告警（起）</p></div>
-<div class="kpi rise" style="--i:1"><p class="kv" style="color:var(--teal)">22秒</p><p class="kk">平均推送到人用时</p></div>
-<div class="kpi rise" style="--i:2"><p class="kv" style="color:var(--teal)">97%</p><p class="kk">告警处置闭环率</p></div>
-<div class="kpi rise" style="--i:3"><p class="kv" style="color:var(--lv-orange)">5</p><p class="kk">本周新增心理预警（条）</p></div>
+<div class="kpi rise" style="--i:0"><p class="kv">37</p><p class="kk" data-k="154">本周安全告警（起）</p></div>
+<div class="kpi rise" style="--i:1"><p class="kv" style="color:var(--teal)" data-k="155">22秒</p><p class="kk" data-k="156">平均通知用时</p></div>
+<div class="kpi rise" style="--i:2"><p class="kv" style="color:var(--teal)">97%</p><p class="kk" data-k="157">告警办结率</p></div>
+<div class="kpi rise" style="--i:3"><p class="kv" style="color:var(--lv-orange)">5</p><p class="kk" data-k="158">本周新增心理预警（条）</p></div>
 </div>
-<div class="panel rise" style="--i:4"><p class="pt">本周告警按区域分布</p>
-<div class="erow"><p class="en">校门</p><div class="et"><div class="ef" style="width:31%"></div></div><p class="ev">4</p></div>
-<div class="erow"><p class="en">周界</p><div class="et"><div class="ef" style="width:23%"></div></div><p class="ev">3</p></div>
-<div class="erow"><p class="en">食堂</p><div class="et"><div class="ef" style="width:46%"></div></div><p class="ev">6</p></div>
-<div class="erow"><p class="en">操场</p><div class="et"><div class="ef" style="width:69%"></div></div><p class="ev">9</p></div>
-<div class="erow"><p class="en">楼道</p><div class="et"><div class="ef" style="width:100%"></div></div><p class="ev">13</p></div>
-<div class="erow"><p class="en">宿舍</p><div class="et"><div class="ef" style="width:15%"></div></div><p class="ev">2</p></div>
+<div class="panel rise" style="--i:4"><p class="pt" data-k="159">本周告警按区域分布</p>
+<div class="erow"><p class="en" data-k="160">校门</p><div class="et"><div class="ef" style="width:31%"></div></div><p class="ev">4</p></div>
+<div class="erow"><p class="en" data-k="161">周界</p><div class="et"><div class="ef" style="width:23%"></div></div><p class="ev">3</p></div>
+<div class="erow"><p class="en" data-k="37">食堂</p><div class="et"><div class="ef" style="width:46%"></div></div><p class="ev">6</p></div>
+<div class="erow"><p class="en" data-k="39">操场</p><div class="et"><div class="ef" style="width:69%"></div></div><p class="ev">9</p></div>
+<div class="erow"><p class="en" data-k="162">楼道</p><div class="et"><div class="ef" style="width:100%"></div></div><p class="ev">13</p></div>
+<div class="erow"><p class="en" data-k="43">宿舍</p><div class="et"><div class="ef" style="width:15%"></div></div><p class="ev">2</p></div>
 </div>
 </div>
-<p class="band"><b>报送方式：</b>每周、每月自动生成，推送到校长手机。只有全校汇总和趋势，不含学生个人的心理明细。</p>
-<aside>校长报告是系统自动生成的周报和月报，页面上的数字都是示意。内容包括三部分：一是安全告警总数、响应速度和闭环率；二是按区域的分布，帮助校长判断哪里需要加强管理，比如楼道告警最多就要加强课间值守；三是心理预警的数量和趋势。报告里不出现学生个人的心理信息，这是隐私底线。学校级的汇总指标每天自动上报到教育厅端，后面有一页专门讲。</aside>
+<p class="band" data-k="163">报告每周、每月自动生成，发到校长手机。里面只有全校的汇总数据，没有学生个人的心理情况。</p>
+<aside data-k="164">校长每周、每月会收到一份自动生成的报告，页面上的数字是示意。报告里有报警总数、通知用时和办结率，还有各区域的报警数量。比如楼道报警最多，课间就要多安排老师值守。报告也有心理预警的数量，但没有学生个人的情况。学校的汇总数据每天自动报到教育厅，后面有一页专门介绍。</aside>
 </section>
 
 <section id="principal-demo-home">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">校长报告演示 · 1 / 2</p>
-<h2>校长可以自己筛选、搜索每条记录</h2>
-<img class="demo-shot" src="img/v2-k-p-home.jpg" alt="演示系统校长视角的事件记录页：区域和状态筛选、搜索框，下面是带抓拍缩略图的事件列表">
-<p class="sheet-note">系统界面，示意数据。可按区域、状态筛选，或直接搜索“楼梯”“打斗”。</p>
-<aside>这是校长视角的“事件记录”页面。每条记录都带现场抓拍缩略图，列出时间、区域、事件、级别、推送用时和处理状态。校长不用找人要数据，可以自己按区域、状态筛选，也可以直接搜索关键词。左侧菜单里还有今日关注、校园周报、实时指挥、视频监控和告警与设备。校长能看全校汇总、全部安全事件、实时画面和录像，但看不到学生个人的心理明细。</aside>
+<p class="eyebrow" data-k="165">校长报告演示 · 1 / 2</p>
+<h2 data-k="166">校长可以自己查每条记录</h2>
+<img class="demo-shot" src="img/v2-k-p-home.jpg" data-kk="img/kk-k-p-home.jpg" alt="演示系统校长视角的事件记录页：区域和状态筛选、搜索框，下面是带抓拍缩略图的事件列表">
+<p class="sheet-note" data-k="167">系统界面，示意数据。可以按区域和状态筛选，也可以搜索“楼梯”“打斗”等词。</p>
+<aside data-k="168">这是校长看到的事件记录。每条记录有抓拍照片、时间、区域、事件、级别、通知用时和处理状态。校长可以按区域和状态筛选，也可以直接搜索，不用找人要数据。左边的菜单还可以看今日关注、校园周报、实时指挥、视频监控和设备情况。学生个人的心理情况，校长看不到。</aside>
 </section>
 
 <section id="principal-demo-detail">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">校长报告演示 · 2 / 2</p>
-<h2>点开一条记录：抓拍画面 + 处置全过程</h2>
-<img class="demo-shot" src="img/v2-k-p-detail.jpg" alt="事件详情：楼梯间抓拍画面带红色检测框，右侧是通知对象和从发现到跟进的时间线">
-<p class="sheet-note">系统界面，示意画面。每条记录都能看到谁在什么时间收到通知、做了什么处理。</p>
-<aside>点开任意一条记录，左边是现场抓拍，画面上标出了 AI 识别到的位置、时间和摄像机；右边是这件事的完整经过。以这条顶层楼梯间独自滞留的事件为例：13 点 36 分 27 秒摄像机识别出有人长时间独自停留，9 秒后推送到安全负责人、学习负责人和心理老师，2 分钟内安保到场陪同离开，半小时后心理老师做了首次访谈，目前还在跟进。校长能清楚看到每一步是谁、在什么时间做的。画面和检测框是示意，正式系统里校长还可以回放事件前后的片段，也可以在视频监控页面查看实时画面和完整录像。</aside>
+<p class="eyebrow" data-k="169">校长报告演示 · 2 / 2</p>
+<h2 data-k="170">点开记录，能看到抓拍和处理经过</h2>
+<img class="demo-shot" src="img/v2-k-p-detail.jpg" data-kk="img/kk-k-p-detail.jpg" alt="事件详情：楼梯间抓拍画面带红色检测框，右侧是通知对象和从发现到跟进的时间线">
+<p class="sheet-note" data-k="171">系统界面，示意画面。谁在什么时间收到通知、做了什么，都有记录。</p>
+<aside data-k="172">点开一条记录，左边是现场抓拍，标出了位置、时间和摄像机，右边是处理经过。以这条顶层楼梯间独自滞留为例：13 点 36 分 27 秒，摄像机发现有人长时间独自停留，9 秒后通知了安全负责人、学习负责人和心理老师。2 分钟内安保到场，陪学生离开。半小时后心理老师和学生谈了第一次，现在还在跟进。画面是示意图。正式系统里，校长可以回放事件前后的录像，也可以看实时画面。</aside>
 </section>
 
 <section id="role-security">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">角色界面 · 安全负责人</p>
-<h2>安全负责人：实时指挥，告警到人</h2>
-<img class="demo-shot" src="img/v2-j-security.jpg" alt="演示系统安全负责人视角的实时指挥页：上方是今日告警、待处置、在线设备等指标，中间是校园态势图，右侧是实时告警列表">
-<p class="sheet-note">系统界面，示意数据。可看全部安全事件、设备状态、实时画面和录像；看不到情绪数据和心理档案。</p>
-<aside>这是安全负责人的“今日关注”页面。最上面是待处置的事项，按紧急程度排列；中间一排是今日告警、待派单、处置中和平均推送用时；下面左边是校园态势图，哪个区域有未结案的告警就闪红，右边是今日全部告警。左侧菜单还有视频监控、告警与设备和值班日报。实时画面和完整录像只有安全负责人和校长能看。安全负责人看不到情绪数据和心理档案，只在红色预警时收到联动通知。</aside>
+<p class="eyebrow" data-k="173">角色界面 · 安全负责人</p>
+<h2 data-k="174">安全负责人看到的界面</h2>
+<img class="demo-shot" src="img/v2-j-security.jpg" data-kk="img/kk-j-security.jpg" alt="演示系统安全负责人视角的实时指挥页：上方是今日告警、待处置、在线设备等指标，中间是校园地图，右侧是实时告警列表">
+<p class="sheet-note" data-k="175">系统界面，示意数据。可以看安全事件、设备状态、实时画面和录像，看不到学生的情绪数据和心理档案。</p>
+<aside data-k="176">这是安全负责人每天打开系统看到的第一页。最上面是要处理的事情，急的排在前面。中间是今天的报警数、待安排、处理中和平均通知用时。下面左边是校园地图，哪个区域有报警没处理完，就闪红。右边是今天的全部报警。实时画面和完整录像只有安全负责人和校长能看。学生的情绪数据和心理档案，安全负责人看不到，只在红色预警时收到通知。</aside>
 </section>
 
 <section id="role-psy">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow" style="color:var(--teal)">角色界面 · 心理老师</p>
-<h2>心理老师：预警工作台，逐个跟进</h2>
-<img class="demo-shot" src="img/v2-j-psy.jpg" alt="演示系统心理老师视角的预警工作台：左侧是待处置预警列表，右侧是一名学生的处置进度和近 30 天负面情绪占比曲线">
-<p class="sheet-note">系统界面，示意数据，姓名脱敏显示。心理老师是唯一能看个人心理明细的角色。</p>
-<aside>这是心理老师的“今日关注”页面。最上面是今天要处理的个案，按紧急程度排列，姓名脱敏显示；中间一排是全校情绪健康指数、观察名单、本周新增预警和闭环处置率；下面是观察中的个案，可以看到发现、研判、干预、跟踪、归档五步走到了哪一步。心理老师可以解除误报、升级，或者记录干预并转入跟踪。左侧菜单还有个案档案、群体趋势和心理周报。心理老师是全系统唯一能看到个人心理明细的角色。</aside>
+<p class="eyebrow" style="color:var(--teal)" data-k="177">角色界面 · 心理老师</p>
+<h2 data-k="178">心理老师看到的界面</h2>
+<img class="demo-shot" src="img/v2-j-psy.jpg" data-kk="img/kk-j-psy.jpg" alt="演示系统心理老师视角的预警工作台：左侧是待处置预警列表，右侧是一名学生的处置进度和近 30 天负面情绪占比曲线">
+<p class="sheet-note" data-k="179">系统界面，示意数据，不显示学生真实姓名。学生个人的心理情况只有心理老师能看。</p>
+<aside data-k="180">这是心理老师的第一页。最上面是今天要处理的学生，急的排在前面，不显示真实姓名。中间是全校情绪健康指数、观察名单、本周新增预警和办结率。下面可以看到每个学生现在处理到哪一步。如果是误报，心理老师可以取消；情况严重，可以升级；谈过以后，把情况记下来继续观察。学生个人的心理情况，整个系统里只有心理老师能看。</aside>
 </section>
 
 <section id="role-study">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">角色界面 · 学习负责人</p>
-<h2>学习负责人：看考勤，接谈心任务</h2>
-<img class="demo-shot" src="img/v2-j-study.jpg" alt="演示系统学习负责人视角的班级概况：上方是出勤率、迟到、旷课、晚归和待完成谈心任务，下方是各班出勤率和近 7 天迟到旷课曲线">
-<p class="sheet-note">系统界面，示意数据。只看自己负责的班级；只收到“需要谈心”的提示，看不到情绪明细和心理档案。</p>
-<aside>这是学习负责人的“今日关注”页面。最上面是本周要谈的学生和要关注的班级，每条都有截止时间；中间一排是本系出勤率、迟到、旷课和待完成的谈心任务；下面是各班出勤率和近 7 天的迟到旷课趋势。左侧菜单还有学生考勤、谈心任务和考勤周报。学习负责人只能看自己负责的班级，只会收到“请谈心”的提示和截止时间，看不到学生的情绪明细和心理档案，既能及时关心学生，又不给学生贴标签。</aside>
+<p class="eyebrow" data-k="181">角色界面 · 学习负责人</p>
+<h2 data-k="182">学习负责人看到的界面</h2>
+<img class="demo-shot" src="img/v2-j-study.jpg" data-kk="img/kk-j-study.jpg" alt="演示系统学习负责人视角的班级概况：上方是出勤率、迟到、旷课、晚归和待完成谈心任务，下方是各班出勤率和近 7 天迟到旷课曲线">
+<p class="sheet-note" data-k="183">系统界面，示意数据。只能看自己负责的班级。系统会提醒找哪个学生谈心，但不显示情绪数据和心理档案。</p>
+<aside data-k="184">这是学习负责人的第一页。最上面是本周要谈心的学生和要留意的班级，都有截止时间。中间是本系的出勤率、迟到、旷课和没完成的谈心任务。下面是各班出勤率和近 7 天的迟到旷课情况。学习负责人只能看自己的班级。系统告诉他要找谁谈心、什么时候之前谈完，但不显示情绪数据和心理档案。</aside>
 </section>
 
 <section id="edu-view">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">模块三 · 统一指挥</p>
-<h2>教育厅端：全州学校一张图</h2>
-<img class="demo-shot" src="img/v2-j-edu.jpg" alt="演示系统教育厅视角的全州总览：上方五个汇总指标，中间是江布尔州各区接入学校的分布图，右侧是全州学校列表">
-<p class="sheet-note">系统界面，示意数据。各校只上报学校级汇总指标，教育厅看不到学生个人数据，也看不到现场画面。</p>
-<aside>这一页是教育厅视角。每所学校部署自己的平台，每天把学校级的汇总指标自动上报，教育厅在一个界面上看全州。最上面是需要督办的学校，闭环率低于 95% 的学校会自动列出；中间是已上线学校、覆盖学生、当月告警和平均闭环率；下面是各区接入情况和全州学校列表。左侧菜单还有学校对比、建设进度和全州月报。这里展示的是全州推广后的目标形态。上报的只有学校级汇总指标，教育厅不能下钻到学生个人，也看不到现场画面，和校长报告是同一条隐私底线。</aside>
+<p class="eyebrow" data-k="140">模块三 · 统一指挥</p>
+<h2 data-k="185">教育厅看到的界面</h2>
+<img class="demo-shot" src="img/v2-j-edu.jpg" data-kk="img/kk-j-edu.jpg" alt="演示系统教育厅视角的全州总览：上方五个汇总指标，中间是江布尔州各区接入学校的分布图，右侧是全州学校列表">
+<p class="sheet-note" data-k="186">系统界面，示意数据。各校只上报汇总数据，教育厅看不到学生个人数据，也看不到现场画面。</p>
+<aside data-k="187">这是教育厅看到的界面，展示的是全州推广以后的样子。每所学校用自己的平台，每天自动上报汇总数据。最上面列出需要督促的学校，办结率低于 95% 的会自动列出来。中间是已上线的学校数、覆盖的学生数、当月报警数和平均办结率。下面是各区和各学校的情况。教育厅看不到学生个人数据，也看不到现场画面。</aside>
 </section>
 
 <section id="linkage">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">系统联动结构</p>
-<h2>系统建设的逻辑联动结构</h2>
+<p class="eyebrow" data-k="188">系统结构</p>
+<h2 data-k="189">设备、平台和人员怎样配合</h2>
 <!-- 画布坐标。A 列 left128 w420（右缘548）；B1 left698 w524 top300 h440；B2 left698 w524 top798 h140；C 列 left1372 w420。行 top 300/466/632/798，h140，中线 370/536/702/868 -->
-<div class="nd" style="left:128px;top:300px"><p class="nt">① 出入口</p><p class="nx">闸机 · 人脸识别终端 · 出入口摄像机</p></div>
-<div class="nd" style="left:128px;top:466px"><p class="nt">② 周界 / 公共区域</p><p class="nx">TiOC 声光警戒枪机 · 全景跟踪球机</p></div>
-<div class="nd" style="left:128px;top:632px"><p class="nt">③ 楼道 / 食堂 / 宿舍</p><p class="nx">双目行为分析 · 食堂客流 · 宿舍人脸终端</p></div>
-<div class="nd emo" style="left:128px;top:798px"><p class="nt">④ 情绪识别摄像机</p><p class="nx">大华 DH-SDT4A404-4F-QA，装在教室内</p></div>
-<div class="nd core" style="left:698px;top:300px;width:524px;height:440px"><p class="nt">大华 DSS Express 综合管理平台</p><p class="nx">① 统一接入：视频、人脸识别、报警</p><p class="nx">② 智能检索：录像回放 · 以图搜人</p><p class="nx">③ 联动规则：事件 → 现场动作 → 通知到人</p></div>
-<div class="nd mid" style="left:698px;top:798px;width:524px"><p class="nt">心理数据中台（定制）</p><p class="nx">个人基线 · 四级预警 · 个案跟踪</p></div>
-<div class="nd out" style="left:1372px;top:300px"><p class="nt">现场处置</p><p class="nx">摄像机声光警戒 · 就近人员到场处置</p></div>
-<div class="nd out" style="left:1372px;top:466px"><p class="nt">指挥中心大屏</p><p class="nx">两块 55 英寸屏，自动弹出告警画面</p></div>
-<div class="nd out" style="left:1372px;top:632px"><p class="nt">证据留存</p><p class="nx">录像 + 抓拍 + 处置记录自动打包</p></div>
-<div class="nd out" style="left:1372px;top:798px"><p class="nt">手机推送</p><p class="nx">安全负责人 · 学习负责人 · 心理老师</p></div>
+<div class="nd" style="left:128px;top:300px"><p class="nt" data-k="190">① 出入口</p><p class="nx" data-k="191">闸机 · 人脸识别终端 · 出入口摄像机</p></div>
+<div class="nd" style="left:128px;top:466px"><p class="nt" data-k="192">② 周界 / 公共区域</p><p class="nx" data-k="193">TiOC 声光警戒枪机 · 全景跟踪球机</p></div>
+<div class="nd" style="left:128px;top:632px"><p class="nt" data-k="194">③ 楼道 / 食堂 / 宿舍</p><p class="nx" data-k="195">双目行为分析 · 食堂客流 · 宿舍人脸终端</p></div>
+<div class="nd emo" style="left:128px;top:798px"><p class="nt" data-k="196">④ 情绪识别摄像机</p><p class="nx" data-k="197">大华 DH-SDT4A404-4F-QA，装在教室内</p></div>
+<div class="nd core" style="left:698px;top:300px;width:524px;height:440px"><p class="nt" data-k="198">大华 DSS Express 综合管理平台</p><p class="nx" data-k="199">① 接入视频、人脸识别和报警</p><p class="nx" data-k="200">② 回放录像，按照片找人</p><p class="nx" data-k="201">③ 按设定的规则报警并通知负责人</p></div>
+<div class="nd mid" style="left:698px;top:798px;width:524px"><p class="nt" data-k="202">心理数据中台（定制）</p><p class="nx" data-k="203">对比学生平时情况 · 四级预警 · 跟进记录</p></div>
+<div class="nd out" style="left:1372px;top:300px"><p class="nt" data-k="204">现场处理</p><p class="nx" data-k="205">摄像机亮灯喊话 · 附近人员到场</p></div>
+<div class="nd out" style="left:1372px;top:466px"><p class="nt" data-k="206">指挥中心大屏</p><p class="nx" data-k="207">两块 55 英寸屏，自动弹出告警画面</p></div>
+<div class="nd out" style="left:1372px;top:632px"><p class="nt" data-k="208">保存证据</p><p class="nx" data-k="209">录像、抓拍和处理记录一起保存</p></div>
+<div class="nd out" style="left:1372px;top:798px"><p class="nt" data-k="210">手机通知</p><p class="nx" data-k="211">安全负责人 · 学习负责人 · 心理老师</p></div>
 <svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#8A94A3"/></marker></defs><line x1="548" y1="370" x2="698" y2="370" stroke="#8A94A3" stroke-width="3" marker-end="url(#hg)"/></svg>
 <svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#8A94A3"/></marker></defs><line x1="548" y1="536" x2="698" y2="536" stroke="#8A94A3" stroke-width="3" marker-end="url(#hg)"/></svg>
 <svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#8A94A3"/></marker></defs><line x1="548" y1="702" x2="698" y2="702" stroke="#8A94A3" stroke-width="3" marker-end="url(#hg)"/></svg>
@@ -606,243 +804,249 @@ h2,.dark h2,.card h3,.step h3,.nd .nt,.pcard .pn,.zt .zn,.panel .pt,.erow .ev{co
 <svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#8A94A3"/></marker></defs><line x1="1222" y1="536" x2="1372" y2="536" stroke="#8A94A3" stroke-width="3" marker-end="url(#hg)"/></svg>
 <svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="hg" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#8A94A3"/></marker></defs><line x1="1222" y1="702" x2="1372" y2="702" stroke="#8A94A3" stroke-width="3" marker-end="url(#hg)"/></svg>
 <svg style="position:absolute;left:0;top:0;pointer-events:none" width="1920" height="1080"><defs><marker id="ht" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#12908A"/></marker></defs><line x1="1222" y1="868" x2="1372" y2="868" stroke="#12908A" stroke-width="3" marker-end="url(#ht)"/></svg>
-<p class="el" style="left:556px;top:328px">通行记录</p>
-<p class="el" style="left:556px;top:494px">入侵告警</p>
-<p class="el" style="left:556px;top:660px">行为事件</p>
-<p class="el tlt" style="left:556px;top:826px">情绪标签</p>
-<p class="el tlt" style="left:976px;top:752px;width:240px">滞留 / 晚归事件同步</p>
-<p class="el" style="left:1230px;top:328px">声光警戒</p>
-<p class="el" style="left:1230px;top:494px">画面上墙</p>
-<p class="el" style="left:1230px;top:660px">证据打包</p>
-<p class="el tlt" style="left:1230px;top:826px">分级推送</p>
-<aside>这张图讲整个系统怎么联动。左边是大华前端设备，按区域分四组；中间是大华 DSS Express 平台，所有事件都汇到这里，由联动规则决定做什么；右边是联动输出。蓝色线是物理安全的链路，青色线是心理安全的链路。关键一点：顶层滞留、宿舍晚归这类事件会同步给心理数据中台，所以两个模块不是割裂的。情绪识别摄像机用大华 DH-SDT4A404-4F-QA，装在教室内；心理数据中台不是大华产品，需要定制开发，通过接口与设备和平台对接。举个例子：学生连续几天晚归，宿舍人脸终端自动记录，平台通知学习负责人；同时心理中台把晚归和情绪趋势放在一起看，达到预警条件就推给心理老师。</aside>
+<p class="el" style="left:556px;top:328px" data-k="212">通行记录</p>
+<p class="el" style="left:556px;top:494px" data-k="213">入侵告警</p>
+<p class="el" style="left:556px;top:660px" data-k="214">行为事件</p>
+<p class="el tlt" style="left:556px;top:826px" data-k="215">情绪标签</p>
+<p class="el tlt" style="left:976px;top:752px;width:240px" data-k="216">滞留、晚归记录</p>
+<p class="el" style="left:1230px;top:328px" data-k="217">声光警戒</p>
+<p class="el" style="left:1230px;top:494px" data-k="218">弹出画面</p>
+<p class="el" style="left:1230px;top:660px" data-k="219">保存录像</p>
+<p class="el tlt" style="left:1230px;top:826px" data-k="220">分级通知</p>
+<aside data-k="221">这张图说明设备、平台和人员怎样配合。左边是大华的设备，按区域分四组。中间是大华 DSS Express 平台，所有报警都传到这里，再按设定的规则处理。右边是处理结果：现场亮灯喊话、大屏弹画面、保存录像、手机通知。蓝色线是校园安全，青色线是心理安全。楼梯间滞留和宿舍晚归的记录，也会发给心理数据中台。比如一个学生连续几天晚归，平台会通知学习负责人，心理中台也会把晚归和他的情绪变化放在一起看，达到预警条件就提醒心理老师。心理数据中台不是大华产品，需要专门开发。</aside>
 </section>
 
 <section id="linkage-cases">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">联动场景</p>
-<h2>六个典型事件，从发现到通知</h2>
+<p class="eyebrow" data-k="222">处理流程</p>
+<h2 data-k="223">六种常见情况怎么处理</h2>
 <table class="cases" style="transform:translate(-20px, 38px)">
-<tr class="hd"><th style="width:19%">关键识别事件</th><th style="width:20%">大华前端</th><th style="width:22%">平台动作</th><th style="width:18%">现场联动</th><th style="width:21%">通知谁</th></tr>
-<tr><td>陌生人 / 黑名单进校</td><td>人脸识别终端</td><td>比对告警</td><td>门岗到场核实</td><td>安全负责人</td></tr>
-<tr><td>夜间翻墙入侵</td><td>TiOC 周界摄像机</td><td>过滤误报，弹出画面</td><td>摄像机声光警戒</td><td>安全负责人、大屏</td></tr>
-<tr><td>打斗 / 奔跑</td><td>WizMind 双目</td><td>弹出现场画面，存证</td><td>就近老师到场</td><td>安全负责人、学习负责人</td></tr>
-<tr><td>跌倒不起</td><td>WizMind 双目</td><td>超时确认，定位</td><td>校医到场</td><td>校医、体育老师</td></tr>
-<tr><td>宿舍晚归 / 未归</td><td>宿舍人脸识别终端</td><td>自动记录，同步心理中台</td><td>宿舍值班人员核实</td><td>学习负责人、安全负责人</td></tr>
-<tr><td>负面情绪持续</td><td>情绪识别摄像机</td><td>中台计算，分级预警</td><td>无（不打扰学生）</td><td>心理老师，按级扩大</td></tr>
+<tr class="hd"><th style="width:19%" data-k="224">情况</th><th style="width:20%" data-k="225">发现设备</th><th style="width:22%" data-k="226">平台做什么</th><th style="width:18%" data-k="227">现场怎么做</th><th style="width:21%" data-k="228">通知谁</th></tr>
+<tr><td data-k="229">陌生人 / 黑名单进校</td><td data-k="230">人脸识别终端</td><td data-k="231">比对后报警</td><td data-k="232">门岗到场核实</td><td data-k="144">安全负责人</td></tr>
+<tr><td data-k="233">夜间翻墙入侵</td><td data-k="234">TiOC 周界摄像机</td><td data-k="235">排除误报，弹出画面</td><td data-k="236">摄像机声光警戒</td><td data-k="237">安全负责人、大屏</td></tr>
+<tr><td data-k="238">打斗 / 奔跑</td><td data-k="239">WizMind 双目</td><td data-k="240">弹出画面，保存录像</td><td data-k="241">就近老师到场</td><td data-k="242">安全负责人、学习负责人</td></tr>
+<tr><td data-k="243">跌倒不起</td><td data-k="239">WizMind 双目</td><td data-k="244">确认没有起身，显示位置</td><td data-k="245">校医到场</td><td data-k="246">校医、体育老师</td></tr>
+<tr><td data-k="247">宿舍晚归 / 未归</td><td data-k="248">宿舍人脸识别终端</td><td data-k="249">自动记录，同时发给心理中台</td><td data-k="250">宿舍值班人员核实</td><td data-k="251">学习负责人、安全负责人</td></tr>
+<tr><td data-k="252">负面情绪持续</td><td data-k="253">情绪识别摄像机</td><td data-k="254">心理中台分级预警</td><td data-k="255">不做处理，不打扰学生</td><td data-k="256">先通知心理老师，严重时增加</td></tr>
 </table>
-<aside>这一页把结构图落到具体场景。前五个是基础安全，用的都是大华设备和 DSS Express 的联动规则；最后一个是心理安全，情绪数据只进心理中台，现场不做任何动作，避免打扰和标签化。宿舍晚归是两个模块的交汇点：既是安全问题，也可能是心理状态变化的信号。</aside>
+<aside data-k="257">这里列了六种常见情况。前五种是校园安全，用大华的设备和平台处理。最后一种是学生情绪持续低落，只通知心理老师，现场不做任何动作，免得打扰学生。宿舍晚归两边都会用到，它是安全问题，也可能说明学生状态不好。</aside>
 </section>
 
 <section id="products">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">产品选型</p>
-<h2>以大华产品为主体</h2>
+<p class="eyebrow" data-k="258">产品选型</p>
+<h2 data-k="259">主要设备选用大华产品</h2>
 <div class="grid4" style="flex:1">
-<div class="card pc rise" style="--i:0"><h3>出入口</h3><ul class="pl"><li>人行闸机，8 个通道</li><li>人脸识别终端（ASI6213S）</li><li>出入口变焦摄像机</li><li>门岗电脑，登记访客</li></ul></div>
-<div class="card pc rise" style="--i:1"><h3>视频与 AI 前端</h3><ul class="pl"><li>TiOC 声光警戒枪机</li><li>WizMind 8 系列双目行为分析</li><li>X-Spans 全景跟踪球机</li><li>食堂客流、后厨摄像机</li><li>教室情绪识别 DH-SDT4A404-4F-QA</li></ul></div>
-<div class="card pc rise" style="--i:2"><h3>存储与智能</h3><ul class="pl"><li>NVR5432-EI 录像机 2 台</li><li>录像保存 30 天</li><li>AcuPick 以图搜人</li><li>备份存储，每天自动备份</li></ul></div>
-<div class="card pc rise" style="--i:3"><h3>平台与指挥</h3><ul class="pl"><li>DSS Express 综合管理平台</li><li>55 英寸监控显示屏 2 块</li><li>监控工作站</li><li>告警手机推送</li></ul></div>
+<div class="card pc rise" style="--i:0"><div class="pz"><img src="img/gate-turnstile.png" alt="大华摆闸"></div><h3 data-k="260">出入口</h3><ul class="pl"><li data-k="261">人行闸机，8 个通道</li><li data-k="262">人脸识别终端（ASI6213S）</li><li data-k="263">出入口变焦摄像机</li><li data-k="264">门岗电脑，登记访客</li></ul></div>
+<div class="card pc rise" style="--i:1"><div class="pz"><img src="img/per-tioc.png" alt="大华枪机"></div><h3 data-k="265">摄像机</h3><ul class="pl"><li data-k="266">TiOC 声光警戒枪机</li><li data-k="267">WizMind 8 系列双目行为分析</li><li data-k="268">X-Spans 全景跟踪球机</li><li data-k="269">食堂客流、后厨摄像机</li><li data-k="270">教室情绪识别 DH-SDT4A404-4F-QA</li></ul></div>
+<div class="card pc rise" style="--i:2"><div class="pz"><svg viewBox="0 0 300 190" style="width:300px;height:190px" aria-hidden="true"><g fill="none" stroke="#2F6FED" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="30" y="38" width="240" height="46" rx="6" fill="#F4F8FF"/><rect x="30" y="104" width="240" height="46" rx="6" fill="#F4F8FF"/><path d="M50 61h70M50 127h70M180 61h30M180 127h30"/></g><g fill="#12A071"><circle cx="246" cy="61" r="6"/><circle cx="246" cy="127" r="6"/></g></svg></div><h3 data-k="271">存储</h3><ul class="pl"><li data-k="272">NVR5432-EI 录像机 2 台</li><li data-k="273">录像保存 30 天</li><li data-k="274">AcuPick 按照片找人</li><li data-k="275">备份存储，每天自动备份</li></ul></div>
+<div class="card pc rise" style="--i:3"><div class="pz"><svg viewBox="0 0 300 190" style="width:300px;height:190px" aria-hidden="true"><g fill="none" stroke="#2F6FED" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="30" y="36" width="112" height="76" rx="6" fill="#F4F8FF"/><rect x="158" y="36" width="112" height="76" rx="6" fill="#F4F8FF"/><path d="M86 112v22M214 112v22M60 136h52M188 136h52M90 160h120"/><path d="M48 92l22-22 18 14 26-28M176 60h40M176 78h60M176 94h30" stroke-width="4"/></g></svg></div><h3 data-k="276">平台和值班室</h3><ul class="pl"><li data-k="277">DSS Express 综合管理平台</li><li data-k="278">55 英寸监控显示屏 2 块</li><li data-k="279">监控工作站</li><li data-k="280">手机接收报警</li></ul></div>
 </div>
-<p class="band teal" style="font-size:26px"><b>定制开发：</b>心理数据中台和多角色应用，通过接口与设备和平台对接；前端、存储和平台均采用大华产品。</p>
-<aside>产品以大华为主体，分四类：出入口、视频与 AI 前端、存储与智能、平台与指挥。情绪识别摄像机也是大华产品。心理数据中台和多角色应用为定制开发，通过接口与设备和平台对接。后面六页按区域逐一介绍。</aside>
+<p class="band teal" style="font-size:26px" data-k="281"><b>定制开发：</b>心理数据中台和多角色应用需要专门开发，再和大华的设备、平台连接。</p>
+<aside data-k="282">主要设备都用大华的，分四类：出入口、摄像机、存储、平台和值班室。情绪识别摄像机也是大华的。心理数据中台和多角色应用需要专门开发，再和大华的设备连接。后面六页按区域介绍。</aside>
 </section>
 
-<section id="zone-gate"><img class="bgx" src="img/bg-tech.jpg" alt=""><p class="eyebrow">分区域产品 · 1 / 6</p><h2>门卫 / 校门</h2><div class="grid3" style="flex:1"><div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/gate-turnstile.png" alt="大华摆闸" style="mix-blend-mode:multiply"></div><div class="pin"><p class="pn">人行闸机（摆闸）</p><p class="pm">ASGB110K / ASGB120K</p><p class="pu">A 楼、Б 楼主入口各 4 个通道，共 8 个</p><ul class="ps"><li>每通道每分钟通行 20–70 人</li><li>进楼刷脸，出楼自由通行</li><li>停电或火警时可推开，保证疏散</li></ul></div></div><div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/gate-term.png" alt="大华人脸识别终端" style="mix-blend-mode:multiply"></div><div class="pin"><p class="pn">人脸识别终端</p><p class="pm">ASI6213S-PW-E1</p><p class="pu">每个通道 1 台，刷脸开闸并记录考勤</p><ul class="ps"><li>可存 3,000 张人脸照片</li><li>4.3 英寸屏，IP65 防护</li><li>宿舍入口另装 1 台，记录晚归</li></ul></div></div><div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/can-tzas.png" alt="大华 WizSense 变焦枪机" style="mix-blend-mode:multiply"></div><div class="pin"><p class="pn">出入口摄像机</p><p class="pm">WizSense 3 · IPC-HFW3449T-ZAS-IL</p><p class="pu">3 个校园出入口和 5 处楼门</p><ul class="ps"><li>400 万像素 · 2.7–13.5 mm 电动变焦</li><li>红外和暖光各 60 米，夜间看得清</li><li>识别人形，过滤误报 · IP67</li></ul></div></div></div><p class="band"><b>访客：</b>门岗电脑登记并拍照 → 门岗核实身份 → 只打开对应的一个通道 → 进出时间留存备查</p><aside>门卫这一块解决“谁进来了”。A 楼和 Б 楼主入口各装一组 4 通道摆闸，师生刷脸进楼，同时自动记录考勤；出楼不用刷脸，直接通行。没有登记的人刷不开闸机，由门岗核实。访客在门岗电脑上登记并拍照，门岗只为他打开一个通道。停电后闸机还能继续工作 60 分钟；火警时闸机自动常开，门岗也可以一键打开整组闸机，不影响疏散。</aside></section>
+<section id="zone-gate"><img class="bgx" src="img/bg-tech.jpg" alt=""><p class="eyebrow" data-k="283">分区域产品 · 1 / 6</p><h2 data-k="33">门卫 / 校门</h2><div class="grid3" style="flex:1"><div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/gate-turnstile.png" alt="大华摆闸" style="mix-blend-mode:multiply"></div><div class="pin"><p class="pn" data-k="284">人行闸机（摆闸）</p><p class="pm">ASGB110K / ASGB120K</p><p class="pu" data-k="285">A 楼、Б 楼主入口各 4 个通道，共 8 个</p><ul class="ps"><li data-k="286">每通道每分钟通行 20–70 人</li><li data-k="287">进楼刷脸，出楼自由通行</li><li data-k="288">停电或火警时可以推开</li></ul></div></div><div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/gate-term.png" alt="大华人脸识别终端" style="mix-blend-mode:multiply"></div><div class="pin"><p class="pn" data-k="230">人脸识别终端</p><p class="pm">ASI6213S-PW-E1</p><p class="pu" data-k="289">每个通道 1 台，刷脸开闸并记录考勤</p><ul class="ps"><li data-k="290">可存 3,000 张人脸照片</li><li data-k="291">4.3 英寸屏，IP65 防护</li><li data-k="292">宿舍入口另装 1 台，记录晚归</li></ul></div></div><div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/can-tzas.png" alt="大华 WizSense 变焦枪机" style="mix-blend-mode:multiply"></div><div class="pin"><p class="pn" data-k="293">出入口摄像机</p><p class="pm">WizSense 3 · IPC-HFW3449T-ZAS-IL</p><p class="pu" data-k="294">3 个校园出入口和 5 处楼门</p><ul class="ps"><li data-k="295">400 万像素 · 2.7–13.5 mm 电动变焦</li><li data-k="296">红外和暖光各 60 米，夜间看得清</li><li data-k="297">识别人形，过滤误报 · IP67</li></ul></div></div></div><p class="band" data-k="298"><b>访客：</b>先在门岗电脑登记拍照，门岗核实身份后只打开一个通道。进出时间都有记录。</p><aside data-k="299">A 楼和 Б 楼主入口各装一组闸机，每组 4 个通道。学生和老师刷脸进楼，同时记录考勤，出楼不用刷脸。没有登记的人打不开闸机，要由门岗核实。访客在门岗电脑上登记、拍照，门岗只给他开一个通道。停电后闸机还能用 60 分钟。发生火警时闸机自动打开，门岗也可以按一下按钮全部打开，不影响疏散。</aside></section>
 
 <section id="zone-perimeter">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">分区域产品 · 2 / 6</p>
-<h2>公共区域 / 周界</h2>
+<p class="eyebrow" data-k="300">分区域产品 · 2 / 6</p>
+<h2 data-k="35">公共区域 / 周界</h2>
 <div class="grid3" style="flex:1">
-<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/per-tioc.png" alt="大华 TiOC 主动威慑枪机"></div><div class="pin"><p class="pn">TiOC 声光警戒枪机</p><p class="pm" style="font-size:22px;letter-spacing:-.5px;white-space:nowrap">IPC-HFW3849T1-ZAS-PV-PRO</p><p class="pu">翻墙入侵识别，声光驱离</p><ul class="ps"><li>800 万像素 · 电动变焦</li><li>红外、暖光各 60 米</li><li>红蓝灯 + 语音，可对讲</li></ul></div></div>
-<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" style="mix-blend-mode:multiply" src="img/can-tzas.png" alt="大华 WizSense 变焦枪机"></div><div class="pin"><p class="pn">WizSense 变焦枪机</p><p class="pm">IPC-HFW3449T-ZAS-IL</p><p class="pu">楼门、内院、场地，夜间入侵报警</p><ul class="ps"><li>400 万像素 · 电动变焦</li><li>识别人形，过滤动物和树影</li><li>红外、暖光各 60 米</li></ul></div></div>
-<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/per-ptz.png" alt="大华全景跟踪球机"></div><div class="pin"><p class="pn">全景跟踪球机</p><p class="pm">SDT4E425-8P-GB-APV1</p><p class="pu">夜间有人进入体育场，自动跟踪</p><ul class="ps"><li>800 万 180° 全景 + 400 万细节</li><li>25 倍光学变焦，红外 100 米</li><li>红蓝灯 + 语音警戒</li></ul></div></div>
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/per-tioc.png" alt="大华 TiOC 主动威慑枪机"></div><div class="pin"><p class="pn" data-k="266">TiOC 声光警戒枪机</p><p class="pm" style="font-size:22px;letter-spacing:-.5px;white-space:nowrap">IPC-HFW3849T1-ZAS-PV-PRO</p><p class="pu" data-k="301">发现有人翻墙，亮灯喊话</p><ul class="ps"><li data-k="302">800 万像素 · 电动变焦</li><li data-k="303">红外、暖光各 60 米</li><li data-k="304">红蓝灯和喊话，可对讲</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" style="mix-blend-mode:multiply" src="img/can-tzas.png" alt="大华 WizSense 变焦枪机"></div><div class="pin"><p class="pn" data-k="305">WizSense 变焦枪机</p><p class="pm">IPC-HFW3449T-ZAS-IL</p><p class="pu" data-k="306">楼门、内院、场地，夜间入侵报警</p><ul class="ps"><li data-k="307">400 万像素 · 电动变焦</li><li data-k="308">识别人形，过滤动物和树影</li><li data-k="303">红外、暖光各 60 米</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/per-ptz.png" alt="大华全景跟踪球机"></div><div class="pin"><p class="pn" data-k="309">全景跟踪球机</p><p class="pm">SDT4E425-8P-GB-APV1</p><p class="pu" data-k="310">夜间有人进入体育场，自动跟踪</p><ul class="ps"><li data-k="311">800 万 180° 全景，400 万细节</li><li data-k="312">25 倍光学变焦，红外 100 米</li><li data-k="313">红蓝灯和喊话</li></ul></div></div>
 </div>
-<p class="band"><b>周界效果（大华标称）：</b>入侵识别准确率 98%，猫鸟等误报下降 92%，检测距离 60 米。有人翻墙 → 声光警戒 → 大屏弹出画面 → 安保到场</p>
-<aside>周界重点是“人”的入侵识别。四段围墙各装一台 TiOC 枪机，负责发现和声光警戒；出入口、楼门和内院用变焦枪机；体育场西侧装一台全景跟踪球机，夜间有人进入场地时自动跟踪。有人翻墙时，摄像机现场警戒，大屏弹出画面，安全负责人同时收到告警。</aside>
+<p class="band" data-k="314"><b>周界效果（大华标称）：</b>入侵识别准确率 98%，猫鸟等误报下降 92%，检测距离 60 米。有人翻墙时，摄像机亮灯喊话，大屏弹出画面，安保到场。</p>
+<aside data-k="315">四段围墙各装一台 TiOC 枪机，有人翻墙就亮灯喊话。出入口、楼门和内院用变焦枪机。体育场西侧装一台全景跟踪球机，夜里有人进入场地，它会自动跟着拍。有人翻墙时，值班室大屏弹出画面，安全负责人同时收到通知。</aside>
 </section>
 
 <section id="zone-canteen">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">分区域产品 · 3 / 6</p>
-<h2>食堂</h2>
+<p class="eyebrow" data-k="316">分区域产品 · 3 / 6</p>
+<h2 data-k="37">食堂</h2>
 <div class="grid3" style="flex:1">
-<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/can-corner.png" alt="大华墙角摄像机"></div><div class="pin"><p class="pn">墙角广角摄像机</p><p class="pm">IPC-HCBW8442P</p><p class="pu">后厨操作全程录像，非工作时间有人进入时报警</p><ul class="ps"><li>2.5 毫米广角，装在墙角，减少死角</li><li>IP67 防水防尘 · IK10+ 防暴</li><li>400 万像素，红外 10 米</li></ul></div></div>
-<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/cor-stereo.png" alt="大华双目客流摄像机"></div><div class="pin"><p class="pn">双目客流摄像机</p><p class="pm">IPC-HDW8441X-3D</p><p class="pu">统计取餐区人数，高峰拥挤时提示分流</p><ul class="ps"><li>双镜头协同，减少遮挡漏数</li><li>区域人数、排队统计</li><li>自动生成日、周、月报表</li></ul></div></div>
-<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/can-dome.png" alt="大华变焦半球摄像机"></div><div class="pin"><p class="pn">变焦半球摄像机</p><p class="pm">IPC-HDBW3449R-ZS-IL</p><p class="pu">餐厅两个对角各 1 台，全程录像</p><ul class="ps"><li>400 万像素 · 电动变焦</li><li>内置拾音，画面和声音同步留存</li><li>IP67 · IK10</li></ul></div></div>
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/can-corner.png" alt="大华墙角摄像机"></div><div class="pin"><p class="pn" data-k="317">墙角广角摄像机</p><p class="pm">IPC-HCBW8442P</p><p class="pu" data-k="318">后厨操作全程录像，非工作时间有人进入时报警</p><ul class="ps"><li data-k="319">2.5 毫米广角，装在墙角，减少死角</li><li data-k="320">IP67 防水防尘 · IK10+ 防暴</li><li data-k="321">400 万像素，红外 10 米</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/cor-stereo.png" alt="大华双目客流摄像机"></div><div class="pin"><p class="pn" data-k="322">双目客流摄像机</p><p class="pm">IPC-HDW8441X-3D</p><p class="pu" data-k="323">统计取餐区人数，高峰拥挤时提示分流</p><ul class="ps"><li data-k="324">两个镜头一起数，减少漏数</li><li data-k="325">区域人数、排队统计</li><li data-k="326">自动生成日、周、月报表</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" src="img/can-dome.png" alt="大华变焦半球摄像机"></div><div class="pin"><p class="pn" data-k="327">变焦半球摄像机</p><p class="pm">IPC-HDBW3449R-ZS-IL</p><p class="pu" data-k="328">餐厅两个对角各 1 台，全程录像</p><ul class="ps"><li data-k="307">400 万像素 · 电动变焦</li><li data-k="329">内置拾音，同时录下声音</li><li>IP67 · IK10</li></ul></div></div>
 </div>
-<p class="band"><b>联动：</b>取餐区拥挤 → 推送值班老师到场分流；非工作时间有人进入后厨 → 推送后勤负责人和安全负责人</p>
-<aside>食堂关注两件事：后厨操作可追溯，就餐高峰不拥挤。后厨墙角装一台广角摄像机，操作过程全程录像，下班后有人进入会报警；取餐区上方装一台双目客流摄像机，统计人数和排队；餐厅两个对角的半球摄像机负责全程录像。</aside>
+<p class="band" data-k="330">取餐区人太多时，通知值班老师到场疏导。下班后有人进后厨，通知后勤负责人和安全负责人。</p>
+<aside data-k="331">食堂主要管两件事。一是后厨，墙角装一台广角摄像机，做饭过程全程录像，下班后有人进去会报警。二是就餐拥挤，取餐区上方装一台客流摄像机，统计人数和排队情况。餐厅两个对角各有一台半球摄像机，全程录像。</aside>
 </section>
 
 <section id="zone-playground">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">分区域产品 · 4 / 6</p>
-<h2>操场</h2>
+<p class="eyebrow" data-k="332">分区域产品 · 4 / 6</p>
+<h2 data-k="39">操场</h2>
 <div class="grid3" style="flex:1">
-<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/per-ptz.png" alt="大华全景跟踪球机"></div><div class="pin"><p class="pn">全景跟踪球机</p><p class="pm">SDT4E425-8P-GB-APV1</p><p class="pu">体育场一屏看全，点击即可放大细节</p><ul class="ps"><li>800 万 180° 全景 + 400 万细节</li><li>25 倍光学变焦，红外 100 米</li><li>全景发现、细节镜头自动跟踪</li></ul></div></div>
-<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/cor-stereo.png" alt="大华双目立体行为分析摄像机"></div><div class="pin"><p class="pn">双目行为分析</p><p class="pm">IPC-HDW8441X-BV-3D</p><p class="pu">识别打斗、奔跑、跌倒不起</p><ul class="ps"><li>装在体育场边和操场通道</li><li>双 400 万传感器，立体视觉</li><li>IP67 · IK10 · 红外 20 米</li></ul></div></div>
-<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" style="mix-blend-mode:multiply" src="img/can-tzas.png" alt="大华 WizSense 变焦枪机"></div><div class="pin"><p class="pn">WizSense 变焦枪机</p><p class="pm">IPC-HFW3449T-ZAS-IL</p><p class="pu">体育场边和操场通道，全天录像</p><ul class="ps"><li>400 万像素 · 电动变焦</li><li>红外、暖光各 60 米</li><li>宽动态 120 dB，逆光也清楚</li></ul></div></div>
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/per-ptz.png" alt="大华全景跟踪球机"></div><div class="pin"><p class="pn" data-k="309">全景跟踪球机</p><p class="pm">SDT4E425-8P-GB-APV1</p><p class="pu" data-k="333">一个画面看到整个体育场，点击可以放大</p><ul class="ps"><li data-k="311">800 万 180° 全景，400 万细节</li><li data-k="312">25 倍光学变焦，红外 100 米</li><li data-k="334">发现有人后自动跟踪</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/cor-stereo.png" alt="大华双目立体行为分析摄像机"></div><div class="pin"><p class="pn" data-k="335">双目行为分析</p><p class="pm">IPC-HDW8441X-BV-3D</p><p class="pu" data-k="336">识别打斗、奔跑、跌倒不起</p><ul class="ps"><li data-k="337">装在体育场边和操场通道</li><li data-k="338">双 400 万传感器，立体视觉</li><li data-k="339">IP67 · IK10 · 红外 20 米</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><img class="pimg" style="mix-blend-mode:multiply" src="img/can-tzas.png" alt="大华 WizSense 变焦枪机"></div><div class="pin"><p class="pn" data-k="305">WizSense 变焦枪机</p><p class="pm">IPC-HFW3449T-ZAS-IL</p><p class="pu" data-k="340">体育场边和操场通道，全天录像</p><ul class="ps"><li data-k="307">400 万像素 · 电动变焦</li><li data-k="303">红外、暖光各 60 米</li><li data-k="341">宽动态 120 dB，逆光也清楚</li></ul></div></div>
 </div>
-<p class="band"><b>联动：</b>有人倒地不起 → 推送校医和体育老师；发生打斗 → 推送安全负责人和就近老师到场</p>
-<aside>操场面积大，用一台全景跟踪球机做总览；用行为分析摄像机看住体育场边和操场通道这两个容易发生冲突的位置；变焦枪机全天录像。夜间有人进入场地，球机自动跟踪并声光警戒。有人倒地不起会推送校医和体育老师，发生打斗会推送安全负责人和就近老师。</aside>
+<p class="band" data-k="342">有人倒地不起，通知校医和体育老师。发生打斗，通知安全负责人和附近的老师。</p>
+<aside data-k="343">操场面积大，用一台全景跟踪球机看整个场地。体育场边和操场通道比较容易发生冲突，各装一台行为分析摄像机。变焦枪机全天录像。夜里有人进入场地，球机会自动跟踪，并亮灯喊话。有人倒地不起，通知校医和体育老师；发生打斗，通知安全负责人和附近的老师。</aside>
 </section>
 
 <section id="zone-corridor">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">分区域产品 · 5 / 6</p>
-<h2>楼道 / 楼梯</h2>
+<p class="eyebrow" data-k="344">分区域产品 · 5 / 6</p>
+<h2 data-k="41">楼道 / 楼梯</h2>
 <div class="grid3" style="flex:1">
-<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/cor-stereo.png" alt="大华 WizMind 8 双目立体行为分析摄像机"></div><div class="pin"><p class="pn">双目立体行为分析</p><p class="pm">IPC-HDW8441X-BV-3D</p><p class="pu">装在楼梯间顶层，识别拥挤、奔跑、打斗、跌倒和独自滞留</p><ul class="ps"><li>双 400 万传感器</li><li>立体视觉 + 深度学习</li><li>IP67 · IK10 · 红外 20 米</li></ul></div></div>
-<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/can-dome.png" alt="大华变焦半球摄像机"></div><div class="pin"><p class="pn">变焦半球摄像机</p><p class="pm">IPC-HDBW3449R-ZS-IL</p><p class="pu">走廊和门厅全天录像，事后可查</p><ul class="ps"><li>400 万像素 · 电动变焦</li><li>内置拾音，红外 50 米</li><li>IP67 · IK10</li></ul></div></div>
-<div class="card pc rise" style="--i:2"><h3>点位分布</h3><ul class="pl"><li>A 楼：5 个楼梯间、6 处走廊和门厅</li><li>Б 楼：3 个楼梯间、2 处走廊和门厅</li><li>В 楼：2 个楼梯间、4 处走廊和门厅</li><li>衣帽间：1 处</li></ul></div>
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/cor-stereo.png" alt="大华 WizMind 8 双目立体行为分析摄像机"></div><div class="pin"><p class="pn" data-k="345">双目立体行为分析</p><p class="pm">IPC-HDW8441X-BV-3D</p><p class="pu" data-k="346">装在楼梯间顶层，识别拥挤、奔跑、打斗、跌倒和独自滞留</p><ul class="ps"><li data-k="347">双 400 万传感器</li><li data-k="348">立体视觉，判断更准</li><li data-k="339">IP67 · IK10 · 红外 20 米</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><img class="pimg" src="img/can-dome.png" alt="大华变焦半球摄像机"></div><div class="pin"><p class="pn" data-k="327">变焦半球摄像机</p><p class="pm">IPC-HDBW3449R-ZS-IL</p><p class="pu" data-k="349">走廊和门厅全天录像，事后可查</p><ul class="ps"><li data-k="307">400 万像素 · 电动变焦</li><li data-k="350">内置拾音，红外 50 米</li><li>IP67 · IK10</li></ul></div></div>
+<div class="card pc rise" style="--i:2"><img class="cph" src="img/sc-stairs.jpg" alt="楼梯间画面"><h3 data-k="351">点位分布</h3><ul class="pl"><li data-k="352">A 楼：5 个楼梯间、6 处走廊和门厅</li><li data-k="353">Б 楼：3 个楼梯间、2 处走廊和门厅</li><li data-k="354">В 楼：2 个楼梯间、4 处走廊和门厅</li><li data-k="355">衣帽间：1 处</li></ul></div>
 </div>
-<p class="band"><b>联动：</b>楼梯拥挤 → 推送值班老师到场疏导；发生打斗 → 推送学习负责人和安全负责人，大屏弹出画面</p>
-<aside>楼梯间是欺凌和踩踏的高发区，又最容易被忽视，所以 10 个楼梯间的顶层各装一台双目行为分析摄像机。它用两个镜头判断人的三维姿态，比普通摄像机更能区分打斗、跌倒和正常打闹，有人在顶层独自停留超过 5 分钟也会提醒。走廊和门厅用变焦半球摄像机全天录像。</aside>
+<p class="band" data-k="356">楼梯拥挤时，通知值班老师去疏导。发生打斗，通知学习负责人和安全负责人，大屏弹出画面。</p>
+<aside data-k="357">楼梯间容易发生欺凌和踩踏，平时又不容易看到，所以 10 个楼梯间的顶层各装一台双目行为分析摄像机。它有两个镜头，能看出人的立体姿势，比普通摄像机更容易分清是打架、跌倒还是在玩闹。有人在顶层独自停留超过 5 分钟，也会提醒。走廊和门厅用变焦半球摄像机全天录像。</aside>
 </section>
 <section id="zone-center">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">分区域产品 · 6 / 6</p>
-<h2>指挥中心 / 机房</h2>
+<p class="eyebrow" data-k="358">分区域产品 · 6 / 6</p>
+<h2 data-k="359">指挥中心 / 机房</h2>
 <div class="grid4" style="flex:1">
-<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/cc-dss.png" alt="平台服务器"></div><div class="pin"><p class="pn">综合管理平台</p><p class="pm">DSS Express V8</p><p class="pu">视频、人脸识别、报警统一联动</p><ul class="ps"><li>含 64 路视频，可扩到 256 路</li><li>门禁、录像、告警统一管理</li><li>手机端可查看画面和告警</li></ul></div></div>
-<div class="pcard rise" style="--i:1"><div class="ph"><svg viewBox="0 0 300 190" style="width:300px;height:190px" aria-hidden="true"><g fill="none" stroke="#2F6FED" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="30" y="38" width="240" height="46" rx="6" fill="#F4F8FF"/><rect x="30" y="104" width="240" height="46" rx="6" fill="#F4F8FF"/><path d="M50 61h70M50 127h70M180 61h30M180 127h30"/></g><g fill="#12A071"><circle cx="246" cy="61" r="6"/><circle cx="246" cy="127" r="6"/></g></svg></div><div class="pin"><p class="pn">网络硬盘录像机</p><p class="pm">NVR5432-EI · 2 台</p><p class="pu">录像存储与检索</p><ul class="ps"><li>每台 32 路，录像保存 30 天</li><li>AcuPick 以图搜人</li><li>备份存储每天自动备份</li></ul></div></div>
-<div class="pcard rise" style="--i:2"><div class="ph"><svg viewBox="0 0 300 190" style="width:300px;height:190px" aria-hidden="true"><g fill="none" stroke="#2F6FED" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="30" y="36" width="112" height="76" rx="6" fill="#F4F8FF"/><rect x="158" y="36" width="112" height="76" rx="6" fill="#F4F8FF"/><path d="M86 112v22M214 112v22M60 136h52M188 136h52M90 160h120"/><path d="M48 92l22-22 18 14 26-28M176 60h40M176 78h60M176 94h30" stroke-width="4"/></g></svg></div><div class="pin"><p class="pn">监控工作站</p><p class="pm">双屏操作席位</p><p class="pu">回放、导出录像，处理告警</p><ul class="ps"><li>电子地图查看点位</li><li>告警确认、派单、留痕</li><li>可与现场双向喊话</li></ul></div></div>
-<div class="pcard rise" style="--i:3"><div class="ph"><svg viewBox="0 0 300 190" style="width:300px;height:190px" aria-hidden="true"><g fill="none" stroke="#2F6FED" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="32" y="26" width="236" height="126" rx="8" fill="#F4F8FF"/><path d="M110 26v126M189 26v126M32 89h236"/><path d="M120 170h60"/></g><rect x="114" y="31" width="71" height="54" fill="#FF4848" opacity=".28"/></svg></div><div class="pin"><p class="pn">监控显示屏</p><p class="pm">55 英寸 4K · 2 块</p><p class="pu">轮巡画面和告警画面同时显示</p><ul class="ps"><li>一块 16 画面轮巡</li><li>一块显示地图，弹出告警画面</li><li>商用屏，可 24 小时开机</li></ul></div></div>
+<div class="pcard rise" style="--i:0"><div class="ph"><img class="pimg" src="img/cc-dss.png" alt="平台服务器"></div><div class="pin"><p class="pn" data-k="360">综合管理平台</p><p class="pm">DSS Express V8</p><p class="pu" data-k="361">视频、人脸识别和报警都在这里管理</p><ul class="ps"><li data-k="362">含 64 路视频，可扩到 256 路</li><li data-k="363">门禁、录像、报警一起管理</li><li data-k="364">手机端可查看画面和告警</li></ul></div></div>
+<div class="pcard rise" style="--i:1"><div class="ph"><svg viewBox="0 0 300 190" style="width:300px;height:190px" aria-hidden="true"><g fill="none" stroke="#2F6FED" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="30" y="38" width="240" height="46" rx="6" fill="#F4F8FF"/><rect x="30" y="104" width="240" height="46" rx="6" fill="#F4F8FF"/><path d="M50 61h70M50 127h70M180 61h30M180 127h30"/></g><g fill="#12A071"><circle cx="246" cy="61" r="6"/><circle cx="246" cy="127" r="6"/></g></svg></div><div class="pin"><p class="pn" data-k="365">网络硬盘录像机</p><p class="pm" data-k="366">NVR5432-EI · 2 台</p><p class="pu" data-k="367">录像存储与检索</p><ul class="ps"><li data-k="368">每台 32 路，录像保存 30 天</li><li data-k="274">AcuPick 按照片找人</li><li data-k="369">备份存储每天自动备份</li></ul></div></div>
+<div class="pcard rise" style="--i:2"><div class="ph"><svg viewBox="0 0 300 190" style="width:300px;height:190px" aria-hidden="true"><g fill="none" stroke="#2F6FED" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="30" y="36" width="112" height="76" rx="6" fill="#F4F8FF"/><rect x="158" y="36" width="112" height="76" rx="6" fill="#F4F8FF"/><path d="M86 112v22M214 112v22M60 136h52M188 136h52M90 160h120"/><path d="M48 92l22-22 18 14 26-28M176 60h40M176 78h60M176 94h30" stroke-width="4"/></g></svg></div><div class="pin"><p class="pn" data-k="279">监控工作站</p><p class="pm" data-k="370">值班员的操作电脑，双屏</p><p class="pu" data-k="371">回放、导出录像，处理告警</p><ul class="ps"><li data-k="372">电子地图查看点位</li><li data-k="373">确认报警、安排人员、保存记录</li><li data-k="374">可以和现场对讲</li></ul></div></div>
+<div class="pcard rise" style="--i:3"><div class="ph"><svg viewBox="0 0 300 190" style="width:300px;height:190px" aria-hidden="true"><g fill="none" stroke="#2F6FED" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="32" y="26" width="236" height="126" rx="8" fill="#F4F8FF"/><path d="M110 26v126M189 26v126M32 89h236"/><path d="M120 170h60"/></g><rect x="114" y="31" width="71" height="54" fill="#FF4848" opacity=".28"/></svg></div><div class="pin"><p class="pn" data-k="375">监控显示屏</p><p class="pm" data-k="376">55 英寸 4K · 2 块</p><p class="pu" data-k="377">轮巡画面和告警画面同时显示</p><ul class="ps"><li data-k="378">一块 16 画面轮巡</li><li data-k="379">一块显示地图，弹出告警画面</li><li data-k="380">商用屏，可 24 小时开机</li></ul></div></div>
 </div>
-<p class="band"><b>作用：</b>所有区域的事件汇到这里，告警时大屏自动弹出现场画面。录像保存 30 天。</p>
-<aside>所有区域的事件都汇到指挥中心。DSS Express 负责统一联动，两台录像机保存 30 天录像，并支持以图搜人。值班员在工作站上处理告警，两块大屏一块轮巡、一块弹出告警画面。心理数据中台部署在同一机房，通过接口对接。</aside>
+<p class="band" data-k="381">各区域的报警都传到这里，大屏自动弹出现场画面。录像保存 30 天。</p>
+<aside data-k="382">各区域的报警都传到值班室。两台录像机保存 30 天录像，可以按照片找人。值班员在工作站上处理报警。两块大屏，一块轮流显示各处画面，一块在报警时弹出现场画面。心理数据中台也放在这个机房。</aside>
 </section>
 
 <section id="cost-tiers">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">成本控制</p>
-<h2>高配只用在关键点位</h2>
+<p class="eyebrow" data-k="383">成本控制</p>
+<h2 data-k="384">价格高的设备只装在重点位置</h2>
 <div class="grid3" style="flex:1">
-<div class="card pc rise" style="--i:0"><p class="tag">标配 · 大面积覆盖</p><h3>WizSense 性价比系列</h3><ul class="pl tight"><li>围墙：TiOC 枪机（IPC-HFW3849T1-ZAS-PV-PRO）；出入口、场地：WizSense 变焦枪机</li><li>走廊、就餐区：WizSense 半球</li><li>录像：NVR5432-EI，32 路，支持以图搜人</li><li>平台：DSS Express，64 路免费，可扩到 256 路</li></ul></div>
-<div class="card pc hl rise" style="--i:1"><p class="tag">重点位 · 少量高配</p><h3>WizMind 行为分析</h3><ul class="pl tight"><li>楼梯间、操场边：WizMind 8 系列双目，识别打斗、跌倒、滞留</li><li>体育场：全景跟踪球机 1 台</li><li>食堂：客流、后厨摄像机各 1 台</li><li>主入口：ASI6213S 人脸识别终端，刷脸考勤</li><li>只装在真正需要“看懂行为”的位置</li></ul></div>
-<div class="card pc rise" style="--i:2"><p class="tag">可选 · 按需扩展</p><h3>后续升级项</h3><ul class="pl tight"><li>LED / LCD 拼接大屏和视频矩阵</li><li>IVSS + WizSeek 文字搜人</li><li>访客一体机、一键求助柱</li><li>更多教室的情绪识别</li><li>DSS Express 扩容授权：超过 64 路时增加</li></ul></div>
+<div class="card pc rise" style="--i:0"><div class="pz"><img src="img/can-dome.png" alt="大华半球摄像机"></div><p class="tag" data-k="385">大部分位置</p><h3 data-k="386">WizSense 系列</h3><ul class="pl tight"><li data-k="387">围墙：TiOC 枪机（IPC-HFW3849T1-ZAS-PV-PRO）；出入口、场地：WizSense 变焦枪机</li><li data-k="388">走廊、就餐区：WizSense 半球</li><li data-k="389">录像：NVR5432-EI，32 路，可以按照片找人</li><li data-k="390">平台：DSS Express，64 路免费，可扩到 256 路</li></ul></div>
+<div class="card pc hl rise" style="--i:1"><div class="pz"><img src="img/cor-stereo.png" alt="大华双目摄像机"></div><p class="tag" data-k="391">少数重点位置</p><h3 data-k="392">WizMind 行为分析</h3><ul class="pl tight"><li data-k="393">楼梯间、操场边：WizMind 8 系列双目，识别打斗、跌倒、滞留</li><li data-k="394">体育场：全景跟踪球机 1 台</li><li data-k="395">食堂：客流、后厨摄像机各 1 台</li><li data-k="396">主入口：ASI6213S 人脸识别终端，刷脸考勤</li><li data-k="397">只装在需要识别打斗、跌倒等行为的位置</li></ul></div>
+<div class="card pc rise" style="--i:2"><div class="pz"><svg viewBox="0 0 300 190" style="width:300px;height:190px" aria-hidden="true"><g fill="none" stroke="#2F6FED" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="32" y="26" width="236" height="126" rx="8" fill="#F4F8FF"/><path d="M110 26v126M189 26v126M32 89h236"/><path d="M120 170h60"/></g><rect x="114" y="31" width="71" height="54" fill="#FF4848" opacity=".28"/></svg></div><p class="tag" data-k="398">以后再加</p><h3 data-k="399">可选设备</h3><ul class="pl tight"><li data-k="400">LED / LCD 拼接大屏和视频矩阵</li><li data-k="401">IVSS 和 WizSeek，用文字找人</li><li data-k="402">访客一体机、一键求助柱</li><li data-k="403">更多教室的情绪识别</li><li data-k="404">DSS Express 扩容授权：超过 64 路时增加</li></ul></div>
 </div>
-<aside>大华的 AI 摄像机分两档：WizSense 是性价比系列，自带人形识别，能过滤动物和树影误报，适合大面积铺设；WizMind 是项目级高配，带行为分析，价格更高。我们的思路是大面积用 WizSense，只在楼梯、角落这些需要识别打斗跌倒的位置用 WizMind。平台从 DSS Express 起步，64 路免费，以后增加摄像机时按需扩容，最多 256 路。</aside>
+<aside data-k="405">大华的摄像机分两档。WizSense 价格低一些，能识别人形，减少动物和树影造成的误报，大部分位置用这一档。WizMind 能识别打斗、跌倒等行为，价格更高，只装在楼梯间、操场边这些地方。平台用 DSS Express，64 路以内免费，以后摄像机多了再扩容，最多 256 路。</aside>
 </section>
 
 <section id="privacy" class="dark">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">隐私与合规</p>
-<h2>四条底线，先于技术落地</h2>
+<p class="eyebrow" data-k="406">隐私保护</p>
+<h2 data-k="407">使用情绪数据要遵守四条规定</h2>
 <div class="grid2" style="flex:1;gap:24px">
-<div class="card hl rise" style="--i:0;background:#EEF3FE;border-color:#C9D9FB;padding:36px"><h3>① 知情同意</h3><p class="txt">开学前告知学生和家长，书面同意；不同意者不纳入情绪分析</p></div>
-<div class="card hl rise" style="--i:1;background:#EEF3FE;border-color:#C9D9FB;padding:36px"><h3>② 只存标签，不存人脸</h3><p class="txt">情绪识别在设备本地完成，平台只收到情绪类别和时间</p></div>
-<div class="card hl rise" style="--i:2;background:#EEF3FE;border-color:#C9D9FB;padding:36px"><h3>③ 只用于关怀</h3><p class="txt">情绪数据不得用于处分、评优或成绩考核</p></div>
-<div class="card hl rise" style="--i:3;background:#EEF3FE;border-color:#C9D9FB;padding:36px"><h3>④ 分级权限，全程留痕</h3><p class="txt">按角色最小授权，每次查看都有记录；卫生间和宿舍房间内不装摄像头</p></div>
+<div class="card hl rise" style="--i:0;background:#EEF3FE;border-color:#C9D9FB;padding:36px"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 14l2.2 2.2L15.5 12"/></svg></div><h3 data-k="408">先取得同意</h3><p class="txt" data-k="409">开学前告诉学生和家长，签书面同意书。不同意的学生不做情绪分析</p></div>
+<div class="card hl rise" style="--i:1;background:#EEF3FE;border-color:#C9D9FB;padding:36px"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="4"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5M4 4l16 16"/></svg></div><h3 data-k="410">不保存人脸照片</h3><p class="txt" data-k="411">情绪识别在摄像机里完成，平台只收到情绪类别和时间</p></div>
+<div class="card hl rise" style="--i:2;background:#EEF3FE;border-color:#C9D9FB;padding:36px"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.5 4.2 4.2 0 0 1 19.500 10c0 5.400-7.500 10-7.500 10z"/></svg></div><h3 data-k="412">只用来帮助学生</h3><p class="txt" data-k="413">情绪数据不得用于处分、评优或成绩考核</p></div>
+<div class="card hl rise" style="--i:3;background:#EEF3FE;border-color:#C9D9FB;padding:36px"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#2F6FED" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 14.500v2"/></svg></div><h3 data-k="414">查看要有权限，也有记录</h3><p class="txt" data-k="415">每个人只能看工作需要的内容，每次查看都有记录。卫生间和宿舍房间里不装摄像头</p></div>
 </div>
-<aside>情绪数据非常敏感，所以隐私规则先于技术落地。第一，学生和家长书面同意才纳入；第二，只存情绪标签，不存人脸；第三，数据只用于关怀，不用于处分和评优；第四，按角色最小授权，每次查看都有记录。数据存放在哈萨克斯坦境内，遵守当地个人数据保护法。我们建议学校成立由校领导、心理老师和家长代表组成的数据伦理小组。</aside>
+<aside data-k="416">情绪数据很敏感，所以先定好规定再使用。第一，学生和家长书面同意才做。第二，不保存人脸照片。第三，数据只用来帮助学生，不用于处分和评优。第四，每个人只能看自己工作需要的内容，每次查看都有记录。数据存放在哈萨克斯坦境内，遵守当地的个人数据保护法。我们建议学校成立一个小组，由校领导、心理老师和家长代表参加，监督这些数据的使用。</aside>
 </section>
 
 <section id="roadmap">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">实施计划</p>
-<h2>先安全、后心理；先试点、后推广</h2>
+<p class="eyebrow" data-k="417">实施计划</p>
+<h2 data-k="418">分四期实施</h2>
 <img class="wide-shot" style="height:230px" src="img/sc-stadium.jpg" alt="全景摄像机拍摄的学校体育场">
+<div class="tl"><i></i><i></i><i></i><i></i></div>
 <div class="grid4">
-<div class="card rise" style="--i:0"><p class="tag">第 1 期 · 约 2 个月</p><h3>基础安全上线</h3><p class="txt">现场勘察；校门、周界、楼道、宿舍部署；平台与指挥中心</p></div>
-<div class="card rise" style="--i:1"><p class="tag">第 2 期 · 约 1 个月</p><h3>AI 联动</h3><p class="txt">操场、食堂 AI 能力；告警推送与联动规则；应急演练</p></div>
-<div class="card teal rise" style="--i:2"><p class="tag">第 3 期 · 约 1 学期</p><h3>心理安全试点</h3><p class="txt">先在 6 间教室试点；知情同意；建立个人基线，校准预警阈值</p></div>
-<div class="card hl rise" style="--i:3"><p class="tag">第 4 期 · 持续</p><h3>全面推广</h3><p class="txt">全校推广；对接教务、一卡通；复制到全州其他学校，接入教育厅端</p></div>
+<div class="card rise" style="--i:0"><p class="tag" data-k="419">第 1 期 · 约 2 个月</p><h3 data-k="420">安装安全设备</h3><p class="txt" data-k="421">现场勘察；校门、周界、楼道、宿舍部署；平台与指挥中心</p></div>
+<div class="card rise" style="--i:1"><p class="tag" data-k="422">第 2 期 · 约 1 个月</p><h3 data-k="423">开通自动报警</h3><p class="txt" data-k="424">操场和食堂的识别功能；报警和通知规则；应急演练</p></div>
+<div class="card teal rise" style="--i:2"><p class="tag" data-k="425">第 3 期 · 约 1 学期</p><h3 data-k="426">试用情绪识别</h3><p class="txt" data-k="427">先用 6 间教室；取得书面同意；记录学生平时情况，调整预警标准</p></div>
+<div class="card hl rise" style="--i:3"><p class="tag" data-k="428">第 4 期 · 持续</p><h3 data-k="429">推广</h3><p class="txt" data-k="430">推广到全校；连接教务系统和一卡通；再推广到州里其他学校，数据汇总到教育厅</p></div>
 </div>
-<aside>心理安全模块先试点，原因有两个：一是用本校实际环境验证情绪识别效果；二是由心理老师根据实际情况校准预警阈值。试点通过后再全校推广。第 4 期把同一套方案复制到全州其他学校，各校数据汇总到教育厅端。</aside>
+<aside data-k="431">整个项目分四期。前两期先把安全设备装好，开通自动报警。第三期在 6 间教室试用情绪识别，大约一个学期。先试用，是为了看看在本校的实际效果，也让心理老师把预警标准调合适。试用没问题，再推广到全校和州里其他学校。</aside>
 </section>
 
 <section id="outcomes" class="dark">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">建设目标</p>
-<h2>四个可衡量的目标</h2>
+<p class="eyebrow" data-k="432">建设目标</p>
+<h2 data-k="433">建成后要达到四个指标</h2>
 <div class="grid4" style="align-items:start;margin-bottom:28px">
-<div class="rise" style="--i:0;display:flex;flex-direction:column"><p class="big">100%</p><p class="lead" style="color:var(--ink)">校园出入口和楼主入口视频覆盖</p></div>
-<div class="rise" style="--i:1;display:flex;flex-direction:column"><p class="big">≤30秒</p><p class="lead" style="color:var(--ink)">高危事件告警推送到责任人</p></div>
-<div class="rise" style="--i:2;display:flex;flex-direction:column"><p class="big">≥90%</p><p class="lead" style="color:var(--ink)">周界误报下降（AI 过滤猫鸟树影）</p></div>
-<div class="rise" style="--i:3;display:flex;flex-direction:column"><p class="big" style="color:var(--teal)">100%</p><p class="lead" style="color:var(--ink)">心理预警形成闭环记录</p></div>
+<div class="rise" style="--i:0;display:flex;flex-direction:column"><p class="big">100%</p><p class="lead" style="color:var(--ink)" data-k="434">校园出入口和楼主入口都有摄像机</p></div>
+<div class="rise" style="--i:1;display:flex;flex-direction:column"><p class="big" data-k="435">≤30秒</p><p class="lead" style="color:var(--ink)" data-k="436">危险事件通知到负责人的时间</p></div>
+<div class="rise" style="--i:2;display:flex;flex-direction:column"><p class="big">≥90%</p><p class="lead" style="color:var(--ink)" data-k="437">围墙误报减少（排除猫、鸟、树影）</p></div>
+<div class="rise" style="--i:3;display:flex;flex-direction:column"><p class="big" style="color:var(--teal)">100%</p><p class="lead" style="color:var(--ink)" data-k="438">心理预警都有处理记录</p></div>
 </div>
 <img src="img/sc-iso-t.png" alt="校园三维沙盘模型" style="width:1664px;height:360px;object-fit:contain;margin:0 0 16px 0">
-<p class="lead" style="font-size:24px">以上为建设目标，以试点实测结果为准。周界误报下降目标依据大华标称值（92%）。</p>
-<aside>四个数字分别对应覆盖、速度、准确度和闭环。前三个是基础安全的指标，最后一个是心理安全的指标。这些都是目标值，最终以试点结果为准。</aside>
+<p class="lead" style="font-size:24px" data-k="439">以上是建设目标，最终看试点的实测结果。围墙误报的目标依据大华标称值（92%）。</p>
+<aside data-k="440">建成以后看四个指标。前三个是校园安全：出入口都有摄像机，危险事件 30 秒内通知到人，围墙误报减少九成。第四个是心理安全：每条预警都有处理记录。这些是目标，最后以试点的实测结果为准。</aside>
 </section>
 
 <section id="case-cover">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">建设案例</p>
-<h2>以江布尔理工学院为例</h2>
+<p class="eyebrow" data-k="441">建设案例</p>
+<h2 data-k="442">以江布尔理工学院为例</h2>
 <div style="display:grid;grid-template-columns:960px 1fr;gap:32px;flex:1">
 <img src="img/case-sat.jpg" alt="江布尔理工学院卫星图：左上是 U 形主教学楼，中间是一栋长条教学楼，右侧是体育场，左下是宿舍楼" style="width:960px;height:634px;object-fit:cover;border-radius:18px;border:2px solid #E3E8EF;box-shadow:0 10px 36px rgba(27,35,48,.12)">
 <div style="display:flex;flex-direction:column;gap:18px">
-<div class="card rise" style="--i:0;padding:26px 30px"><p class="tag">位置</p><p class="txt" style="color:var(--ink)">哈萨克斯坦塔拉兹市 Домалақ ана 街 268 号</p></div>
-<div class="card rise" style="--i:1;padding:26px 30px"><p class="tag">规模</p><p class="txt" style="color:var(--ink)">全校约 1,600 人；用地约 243 × 170 米，围墙约 812 米，3 个出入口</p></div>
-<div class="card rise" style="--i:2;padding:26px 30px"><p class="tag">建筑</p><p class="txt" style="color:var(--ink)">A 楼主教学楼（3 层，含体育馆和礼堂）、Б 楼教学实训楼（2 层）、В 楼宿舍（3 层）、体育场和运动场</p></div>
-<p class="sheet-note" style="margin:0">卫星图来源：Google 地球，影像日期 2026 年 4 月 19 日。尺寸来自学校提供的平面图。</p>
+<div class="card rise" style="--i:0;padding:26px 30px"><p class="tag" data-k="443">位置</p><p class="txt" style="color:var(--ink)" data-k="444">哈萨克斯坦塔拉兹市 Домалақ ана 街 268 号</p></div>
+<div class="card rise" style="--i:1;padding:26px 30px"><p class="tag" data-k="445">规模</p><p class="txt" style="color:var(--ink)" data-k="446">全校约 1,600 人；用地约 243 × 170 米，围墙约 812 米，3 个出入口</p></div>
+<div class="card rise" style="--i:2;padding:26px 30px"><p class="tag" data-k="447">建筑</p><p class="txt" style="color:var(--ink)" data-k="448">A 楼主教学楼（3 层，含体育馆和礼堂）、Б 楼教学实训楼（2 层）、В 楼宿舍（3 层）、体育场和运动场</p></div>
+<p class="sheet-note" style="margin:0" data-k="449">卫星图来源：Google 地球，影像日期 2026 年 4 月 19 日。尺寸来自学校提供的平面图。</p>
 </div>
 </div>
-<aside>后面几页用江布尔理工学院做一个具体的建设案例，把前面的方案落到一所真实的学校上。学校在塔拉兹市，全校约 1600 人。校园不大，约 243 乘 170 米，有三栋主要建筑：U 形的 A 楼是主教学楼，里面有体育馆和礼堂；中间长条的 Б 楼是教学实训楼；左下的 В 楼是学生宿舍。右侧是体育场。卫星图来自 Google 地球，楼的尺寸和层数来自学校提供的平面图。</aside>
+<aside data-k="450">后面几页以江布尔理工学院为例。学校在塔拉兹市，全校约 1600 人，占地约 243 乘 170 米，有三栋主要建筑。U 形的 A 楼是主教学楼，里面有体育馆和礼堂。中间长条的 Б 楼是教学实训楼。左下的 В 楼是学生宿舍。右侧是体育场。卫星图来自 Google 地球，楼的尺寸和层数来自学校提供的平面图。</aside>
 </section>
 
-<section id="case-map"><img class="bgx" src="img/bg-tech.jpg" alt=""><p class="eyebrow">建设案例 · 布点示意图</p><h2 style="margin:0 0 32px 0">室外 19 台，室内 35 台</h2><div style="display:grid;grid-template-columns:1010px 1fr;gap:32px;flex:1"><img src="img/case-map5.jpg" alt="江布尔理工学院布点图：红色圆点是校园出入口，橙色圆点是围墙声光警戒枪机，蓝色方块是楼门和场地摄像机，紫色菱形是操场行为分析摄像机，青色三角是全景跟踪球机，绿色标签是 A 楼和 Б 楼主入口的闸机" style="width:1010px;height:666px;object-fit:contain;border-radius:18px;border:2px solid #E3E8EF;box-shadow:0 10px 36px rgba(27,35,48,.12)"><div class="panel" style="padding:20px 30px"><p class="pt">图例</p><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at"><span style="color:#FF4848">●</span> 校园出入口</p><p class="ev" style="margin:0">3</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at"><span style="color:#FF9F1A">●</span> 围墙：声光警戒枪机</p><p class="ev" style="margin:0">4</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at"><span style="color:#2D8CFF">■</span> 楼门和场地</p><p class="ev" style="margin:0">9</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at"><span style="color:#8B5CF6">◆</span> 操场：行为分析</p><p class="ev" style="margin:0">2</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at"><span style="color:#00A5B5">▲</span> 体育场：全景跟踪球机</p><p class="ev" style="margin:0">1</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at"><span style="color:#12A071">⬬</span> 闸机：A 楼、Б 楼主入口</p><p class="ev" style="margin:0">8 通道</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at">室内：走廊、门厅等</p><p class="ev" style="margin:0">17</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at">室内：楼梯间行为分析</p><p class="ev" style="margin:0">10</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at">室内：食堂客流、后厨</p><p class="ev" style="margin:0">2</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at">室内：试点教室情绪识别</p><p class="ev" style="margin:0">6</p></div><p class="sheet-note" style="margin:8px 0 0 0;font-size:20px">蓝色虚线为围墙。底图来源：Google 地球。</p></div></div><aside>这是江布尔理工的布点示意图，一共 54 台摄像机。室外 19 台：红色圆点 3 台，在三个校园出入口；橙色圆点 4 台，是四段围墙中段的声光警戒枪机，夜间有人翻越时会亮灯并语音警戒；蓝色方块 9 台，在 5 处楼门、内院、Д 楼、体育场边，以及体育场和运动场之间的通道；紫色菱形 2 台，是体育场边和操场通道的行为分析摄像机，识别打斗和跌倒；青色三角 1 台，是体育场西侧的全景跟踪球机。绿色标签是 A 楼和 Б 楼主入口的闸机，各 4 个通道。室内 35 台：A 楼 24 台，其中 5 台在楼梯间、6 台在试点教室、2 台在餐厅取餐区和后厨；Б 楼 5 台，其中 3 台在楼梯间；宿舍 6 台，其中 2 台在楼梯间，其余都装在公共区域，宿舍房间内不装。紧急报警按钮 5 个，在值班室、A 楼门岗、Б 楼门岗、宿舍入口和校门门岗。</aside></section>
+<section id="case-map"><img class="bgx" src="img/bg-tech.jpg" alt=""><p class="eyebrow" data-k="451">建设案例 · 布点示意图</p><h2 style="margin:0 0 32px 0" data-k="452">摄像机位置：室外 19 台，室内 35 台</h2><div style="display:grid;grid-template-columns:1010px 1fr;gap:32px;flex:1"><img src="img/case-map5.jpg" data-kk="img/kk-case-map5.jpg" alt="江布尔理工学院布点图：红色圆点是校园出入口，橙色圆点是围墙声光警戒枪机，蓝色方块是楼门和场地摄像机，紫色菱形是操场行为分析摄像机，青色三角是全景跟踪球机，绿色标签是 A 楼和 Б 楼主入口的闸机" style="width:1010px;height:666px;object-fit:contain;border-radius:18px;border:2px solid #E3E8EF;box-shadow:0 10px 36px rgba(27,35,48,.12)"><div class="panel" style="padding:20px 30px"><p class="pt" data-k="453">图例</p><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="454"><span style="color:#FF4848">●</span> 校园出入口</p><p class="ev" style="margin:0">3</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="455"><span style="color:#FF9F1A">●</span> 围墙：声光警戒枪机</p><p class="ev" style="margin:0">4</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="456"><span style="color:#2D8CFF">■</span> 楼门和场地</p><p class="ev" style="margin:0">9</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="457"><span style="color:#8B5CF6">◆</span> 操场：行为分析</p><p class="ev" style="margin:0">2</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="458"><span style="color:#00A5B5">▲</span> 体育场：全景跟踪球机</p><p class="ev" style="margin:0">1</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="459"><span style="color:#12A071">⬬</span> 闸机：A 楼、Б 楼主入口</p><p class="ev" style="margin:0" data-k="460">8 通道</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="461">室内：走廊、门厅等</p><p class="ev" style="margin:0">17</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="462">室内：楼梯间行为分析</p><p class="ev" style="margin:0">10</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="463">室内：食堂客流、后厨</p><p class="ev" style="margin:0">2</p></div><div class="arow" style="padding-top:5px;padding-bottom:5px"><p class="at" data-k="464">室内：试点教室情绪识别</p><p class="ev" style="margin:0">6</p></div><p class="sheet-note" style="margin:8px 0 0 0;font-size:20px" data-k="465">蓝色虚线为围墙。底图来源：Google 地球。</p></div></div><aside data-k="466">这是江布尔理工的布点示意图，一共 54 台摄像机。室外 19 台：红色圆点 3 台，在三个校园出入口；橙色圆点 4 台，是四段围墙中段的声光警戒枪机，夜间有人翻越时会亮灯并语音警戒；蓝色方块 9 台，在 5 处楼门、内院、Д 楼、体育场边，以及体育场和运动场之间的通道；紫色菱形 2 台，是体育场边和操场通道的行为分析摄像机，识别打斗和跌倒；青色三角 1 台，是体育场西侧的全景跟踪球机。绿色标签是 A 楼和 Б 楼主入口的闸机，各 4 个通道。室内 35 台：A 楼 24 台，其中 5 台在楼梯间、6 台在试点教室、2 台在餐厅取餐区和后厨；Б 楼 5 台，其中 3 台在楼梯间；宿舍 6 台，其中 2 台在楼梯间，其余都装在公共区域，宿舍房间内不装。紧急报警按钮 5 个，在值班室、A 楼门岗、Б 楼门岗、宿舍入口和校门门岗。</aside></section>
 
 <section id="case-bom">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">建设案例 · 配置清单</p>
-<h2 style="margin:0 0 30px 0">54 台摄像机，核心设备一览</h2>
+<p class="eyebrow" data-k="467">建设案例 · 配置清单</p>
+<h2 style="margin:0 0 30px 0" data-k="468">主要设备清单，共 54 台摄像机</h2>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
-<table class="bom"><tr class="hd"><th style="width:38%">摄像机与安防设备</th><th style="width:46%">型号 / 规格</th><th style="width:16%;text-align:right">数量</th></tr><tr><td>WizSense 变焦半球</td><td>IPC-HDBW3449R-ZS-IL</td><td style="text-align:right">17</td></tr><tr><td>WizSense 变焦枪机</td><td>IPC-HFW3449T-ZAS-IL</td><td style="text-align:right">12</td></tr><tr><td>TiOC 声光警戒枪机</td><td>IPC-HFW3849T1-ZAS-PV-PRO</td><td style="text-align:right">4</td></tr><tr><td>双目行为分析摄像机</td><td>IPC-HDW8441X-BV-3D</td><td style="text-align:right">12</td></tr><tr><td>情绪识别摄像机</td><td>SDT4A404-4F-QA</td><td style="text-align:right">6</td></tr><tr><td>全景跟踪球机</td><td>SDT4E425-8P-GB-APV1</td><td style="text-align:right">1</td></tr><tr><td>食堂客流、后厨摄像机</td><td>HDW8441X-3D / HCBW8442P</td><td style="text-align:right">各 1</td></tr><tr><td>人行闸机（摆闸）</td><td>ASGB110K / ASGB120K</td><td style="text-align:right">8 通道</td></tr><tr><td>人脸识别终端</td><td>ASI6213S-PW-E1</td><td style="text-align:right">10</td></tr><tr><td>紧急报警按钮</td><td>信号直达接警中心</td><td style="text-align:right">5</td></tr><tr><td>疏散扬声器、声光警示器</td><td>同时启动</td><td style="text-align:right">97 / 21</td></tr></table><table class="bom"><tr class="hd"><th style="width:38%">存储、平台与网络</th><th style="width:46%">型号 / 规格</th><th style="width:16%;text-align:right">数量</th></tr><tr><td>网络硬盘录像机</td><td>NVR5432-EI（32 路）</td><td style="text-align:right">2</td></tr><tr><td>监控级硬盘</td><td>8 TB，存 30 天</td><td style="text-align:right">8</td></tr><tr><td>综合管理平台</td><td>DSS Express V8</td><td style="text-align:right">1 套</td></tr><tr><td>平台、应用服务器</td><td>各 1 台，另配备份存储</td><td style="text-align:right">2</td></tr><tr><td>监控显示屏</td><td>55 英寸 4K</td><td style="text-align:right">2</td></tr><tr><td>门岗电脑</td><td>访客登记、查看入口画面</td><td style="text-align:right">2</td></tr><tr><td>监控工作站</td><td>双屏，处理告警、回放录像</td><td style="text-align:right">1</td></tr><tr><td>核心交换机</td><td>SG4020</td><td style="text-align:right">1</td></tr><tr><td>PoE 交换机</td><td>CS4009-8ET1GT-110</td><td style="text-align:right">11</td></tr><tr><td>不间断电源</td><td>停电后继续工作 60 分钟</td><td style="text-align:right">10</td></tr><tr><td>心理中台、多角色应用</td><td>定制开发</td><td style="text-align:right">2 套</td></tr></table>
+<table class="bom"><tr class="hd"><th style="width:38%" data-k="469">摄像机与安防设备</th><th style="width:46%" data-k="470">型号 / 规格</th><th style="width:16%;text-align:right" data-k="471">数量</th></tr><tr><td data-k="472">WizSense 变焦半球</td><td>IPC-HDBW3449R-ZS-IL</td><td style="text-align:right">17</td></tr><tr><td data-k="305">WizSense 变焦枪机</td><td>IPC-HFW3449T-ZAS-IL</td><td style="text-align:right">12</td></tr><tr><td data-k="266">TiOC 声光警戒枪机</td><td>IPC-HFW3849T1-ZAS-PV-PRO</td><td style="text-align:right">4</td></tr><tr><td data-k="473">双目行为分析摄像机</td><td>IPC-HDW8441X-BV-3D</td><td style="text-align:right">12</td></tr><tr><td data-k="253">情绪识别摄像机</td><td>SDT4A404-4F-QA</td><td style="text-align:right">6</td></tr><tr><td data-k="309">全景跟踪球机</td><td>SDT4E425-8P-GB-APV1</td><td style="text-align:right">1</td></tr><tr><td data-k="269">食堂客流、后厨摄像机</td><td>HDW8441X-3D / HCBW8442P</td><td style="text-align:right" data-k="474">各 1</td></tr><tr><td data-k="284">人行闸机（摆闸）</td><td>ASGB110K / ASGB120K</td><td style="text-align:right" data-k="460">8 通道</td></tr><tr><td data-k="230">人脸识别终端</td><td>ASI6213S-PW-E1</td><td style="text-align:right">10</td></tr><tr><td data-k="475">紧急报警按钮</td><td data-k="476">信号直达接警中心</td><td style="text-align:right">5</td></tr><tr><td data-k="477">疏散扬声器、声光警示器</td><td data-k="478">同时启动</td><td style="text-align:right">97 / 21</td></tr></table><table class="bom"><tr class="hd"><th style="width:38%" data-k="479">存储、平台与网络</th><th style="width:46%" data-k="470">型号 / 规格</th><th style="width:16%;text-align:right" data-k="471">数量</th></tr><tr><td data-k="365">网络硬盘录像机</td><td data-k="480">NVR5432-EI（32 路）</td><td style="text-align:right">2</td></tr><tr><td data-k="481">监控级硬盘</td><td data-k="482">8 TB，存 30 天</td><td style="text-align:right">8</td></tr><tr><td data-k="360">综合管理平台</td><td>DSS Express V8</td><td style="text-align:right" data-k="483">1 套</td></tr><tr><td data-k="484">平台、应用服务器</td><td data-k="485">各 1 台，另配备份存储</td><td style="text-align:right">2</td></tr><tr><td data-k="375">监控显示屏</td><td data-k="486">55 英寸 4K</td><td style="text-align:right">2</td></tr><tr><td data-k="487">门岗电脑</td><td data-k="488">访客登记、查看入口画面</td><td style="text-align:right">2</td></tr><tr><td data-k="279">监控工作站</td><td data-k="489">双屏，处理告警、回放录像</td><td style="text-align:right">1</td></tr><tr><td data-k="490">核心交换机</td><td>SG4020</td><td style="text-align:right">1</td></tr><tr><td data-k="491">PoE 交换机</td><td>CS4009-8ET1GT-110</td><td style="text-align:right">11</td></tr><tr><td data-k="492">不间断电源</td><td data-k="493">停电后继续工作 60 分钟</td><td style="text-align:right">10</td></tr><tr><td data-k="494">心理中台、多角色应用</td><td data-k="495">定制开发</td><td style="text-align:right" data-k="496">2 套</td></tr></table>
 </div>
-<p class="band" style="margin-top:14px;padding:12px 28px;font-size:24px">按全校约 1,600 人、全部新建配置，不含车辆管理。</p>
-<aside>这是江布尔理工第一期的核心设备清单。左边是摄像机和安防设备：54 台摄像机，其中半球 17 台，用在走廊、门厅等室内公共区域；变焦枪机 12 台，用在出入口、楼门和场地；声光警戒枪机 4 台，装在四段围墙；行为分析摄像机 12 台，10 个楼梯间各 1 台，体育场边和操场通道各 1 台；情绪识别摄像机 6 台，先在 6 间教室试点；另有体育场全景跟踪球机、食堂客流和后厨摄像机各 1 台。闸机共 8 个通道，装在 A 楼和 Б 楼主入口；人脸终端 10 台，闸机 8 台、宿舍 1 台、备用 1 台。紧急报警按钮按下后，信号直接送到警方值班部门或保安公司。疏散广播用哈萨克语和俄语播放。右边是存储、平台和网络：录像保存 30 天，平台用 DSS Express，停电后系统还能继续工作 60 分钟。另外有一条专线，把校园视频接到警务指挥中心。心理数据中台和多角色应用是定制开发。</aside>
+<style>#case-bom .bom td,#case-bom .bom th{padding:6px 16px}</style>
+<div class="band" style="margin-top:14px;padding:12px 28px;font-size:21px;line-height:1.5"><p style="margin:0" data-k="497">按全校约 1,600 人、全部新建计算，不含车辆管理。<b>参考的哈萨克斯坦国家文件：</b></p>
+<p style="margin:0" data-k="498">1.《教育领域易受恐怖袭击设施反恐防护组织指引》，教育和科学部部长令 № 117，2022 年 3 月 30 日</p>
+<p style="margin:0" data-k="499">2.《国家视频监控系统运行规则》，国家安全委员会主席令 № 69-қе，2020 年 10 月 27 日</p>
+<p style="margin:0" data-k="500">3.《人工智能法》，哈萨克斯坦共和国法律 № 230-VIII，2025 年 11 月 17 日</p></div>
+<aside data-k="501">这是江布尔理工第一期的核心设备清单。左边是摄像机和安防设备：54 台摄像机，其中半球 17 台，用在走廊、门厅等室内公共区域；变焦枪机 12 台，用在出入口、楼门和场地；声光警戒枪机 4 台，装在四段围墙；行为分析摄像机 12 台，10 个楼梯间各 1 台，体育场边和操场通道各 1 台；情绪识别摄像机 6 台，先在 6 间教室试点；另有体育场全景跟踪球机、食堂客流和后厨摄像机各 1 台。闸机共 8 个通道，装在 A 楼和 Б 楼主入口；人脸终端 10 台，闸机 8 台、宿舍 1 台、备用 1 台。紧急报警按钮按下后，信号直接送到警方值班部门或保安公司。疏散广播用哈萨克语和俄语播放。右边是存储、平台和网络：录像保存 30 天，平台用 DSS Express，停电后系统还能继续工作 60 分钟。另外有一条专线，把校园视频接到警务指挥中心。心理数据中台和多角色应用是定制开发。这份清单参考了三份国家文件：教育设施反恐防护的第 117 号令，国家视频监控系统的第 69 号令，以及《人工智能法》。前两份对应报警按钮、疏散广播、视频监控和警方联网，第三份对应情绪识别的知情同意。</aside>
 </section>
 
 <section id="cost-new">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">费用测算 · 全部新建</p>
-<h2 style="margin:0 0 24px 0">全部新建，预计约 10,045 万坚戈</h2>
+<p class="eyebrow" data-k="502">费用测算 · 全部新建</p>
+<h2 style="margin:0 0 24px 0" data-k="503">全部新建，大约需要 10,045 万坚戈</h2>
 <div style="display:flex;gap:4px;height:22px;border-radius:11px;overflow:hidden;margin:0 0 24px 0"><div style="width:16.91%;background:var(--blue);opacity:1"></div><div style="width:25.90%;background:var(--blue);opacity:0.6"></div><div style="width:17.42%;background:var(--teal);opacity:1"></div><div style="width:39.77%;background:var(--lv-orange);opacity:1"></div></div>
-<div class="grid4"><div class="card rise" style="--i:0;border-top:6px solid var(--blue);padding:26px 28px"><h3 style="margin:0 0 8px 0">门卫系统</h3><p style="margin:0;font-size:52px;font-weight:800;line-height:1.15;color:var(--blue);white-space:nowrap">1,698<span style="font-size:24px;font-weight:600;color:var(--ink)"> 万坚戈</span></p><p class="txt" style="margin:4px 0 14px 0">占 17%</p><ul class="pl tight"><li>8 通道人行闸机、10 台人脸识别终端</li><li>门岗电脑，访客登记</li><li>报警按钮、疏散扬声器</li><li>警方视频专线、保安对讲机</li></ul></div><div class="card rise" style="--i:1;border-top:6px solid var(--blue);padding:26px 28px"><h3 style="margin:0 0 8px 0">摄像头系统</h3><p style="margin:0;font-size:52px;font-weight:800;line-height:1.15;color:var(--blue);white-space:nowrap">2,602<span style="font-size:24px;font-weight:600;color:var(--ink)"> 万坚戈</span></p><p class="txt" style="margin:4px 0 14px 0">占 26%</p><ul class="pl tight"><li>54 台摄像机和支架</li><li>2 台录像机，录像保存 30 天</li><li>交换机、机柜、弱电箱</li><li>不间断电源、防雷接地</li></ul></div><div class="card rise" style="--i:2;border-top:6px solid var(--teal);padding:26px 28px"><h3 style="margin:0 0 8px 0">平台</h3><p style="margin:0;font-size:52px;font-weight:800;line-height:1.15;color:var(--teal);white-space:nowrap">1,750<span style="font-size:24px;font-weight:600;color:var(--ink)"> 万坚戈</span></p><p class="txt" style="margin:4px 0 14px 0">占 17%</p><ul class="pl tight"><li>DSS Express 综合管理平台</li><li>多角色应用、心理数据中台</li><li>服务器、备份存储</li><li>值班室显示屏和工作站</li></ul></div><div class="card rise" style="--i:3;border-top:6px solid var(--lv-orange);padding:26px 28px"><h3 style="margin:0 0 8px 0">施工</h3><p style="margin:0;font-size:52px;font-weight:800;line-height:1.15;color:var(--lv-orange);white-space:nowrap">3,995<span style="font-size:24px;font-weight:600;color:var(--ink)"> 万坚戈</span></p><p class="txt" style="margin:4px 0 14px 0">占 40%</p><ul class="pl tight"><li>设备安装与系统调试</li><li>网线、光缆、线管和管沟</li><li>施工图和竣工图</li><li>数据录入、培训、1 年运维</li></ul></div></div>
-<p class="band" style="margin-top:24px;padding:14px 28px;font-size:24px">以江布尔理工学院为例（约 1,600 人）。按配置清单的市场价测算，不含增值税，不含互联网宽带和短信费用。</p>
-<aside>如果江布尔理工全部新建，按照配置清单的市场价测算，预计需要约 10,045 万坚戈，也就是 1 亿坚戈左右，不含增值税。费用分四部分。门卫系统约 1,698 万，包括闸机、人脸终端、访客登记、报警按钮、疏散扬声器和警方联网。摄像头系统约 2,602 万，包括 54 台摄像机、录像机、网络和供电。平台约 1,750 万，包括综合管理平台、多角色应用、心理数据中台、服务器和值班室。施工约 3,995 万，包括安装调试、线缆管沟、图纸、培训和一年运维。</aside>
+<div class="grid4"><div class="card rise" style="--i:0;border-top:6px solid var(--blue);padding:26px 28px"><h3 style="margin:0 0 8px 0" data-k="504">门卫系统</h3><p style="margin:0;font-size:52px;font-weight:800;line-height:1.15;color:var(--blue);white-space:nowrap" data-k="505">1,698<span style="font-size:24px;font-weight:600;color:var(--ink)"> 万坚戈</span></p><p class="txt" style="margin:4px 0 14px 0" data-k="506">占 17%</p><ul class="pl tight"><li data-k="507">8 通道人行闸机、10 台人脸识别终端</li><li data-k="508">门岗电脑，访客登记</li><li data-k="509">报警按钮、疏散扬声器</li><li data-k="510">警方视频专线、保安对讲机</li></ul></div><div class="card rise" style="--i:1;border-top:6px solid var(--blue);padding:26px 28px"><h3 style="margin:0 0 8px 0" data-k="511">摄像头系统</h3><p style="margin:0;font-size:52px;font-weight:800;line-height:1.15;color:var(--blue);white-space:nowrap" data-k="512">2,602<span style="font-size:24px;font-weight:600;color:var(--ink)"> 万坚戈</span></p><p class="txt" style="margin:4px 0 14px 0" data-k="513">占 26%</p><ul class="pl tight"><li data-k="514">54 台摄像机和支架</li><li data-k="515">2 台录像机，录像保存 30 天</li><li data-k="516">交换机、机柜、弱电箱</li><li data-k="517">不间断电源、防雷接地</li></ul></div><div class="card rise" style="--i:2;border-top:6px solid var(--teal);padding:26px 28px"><h3 style="margin:0 0 8px 0" data-k="518">平台</h3><p style="margin:0;font-size:52px;font-weight:800;line-height:1.15;color:var(--teal);white-space:nowrap" data-k="519">1,750<span style="font-size:24px;font-weight:600;color:var(--ink)"> 万坚戈</span></p><p class="txt" style="margin:4px 0 14px 0" data-k="506">占 17%</p><ul class="pl tight"><li data-k="277">DSS Express 综合管理平台</li><li data-k="520">多角色应用、心理数据中台</li><li data-k="521">服务器、备份存储</li><li data-k="522">值班室显示屏和工作站</li></ul></div><div class="card rise" style="--i:3;border-top:6px solid var(--lv-orange);padding:26px 28px"><h3 style="margin:0 0 8px 0" data-k="523">施工</h3><p style="margin:0;font-size:52px;font-weight:800;line-height:1.15;color:var(--lv-orange);white-space:nowrap" data-k="524">3,995<span style="font-size:24px;font-weight:600;color:var(--ink)"> 万坚戈</span></p><p class="txt" style="margin:4px 0 14px 0" data-k="525">占 40%</p><ul class="pl tight"><li data-k="526">设备安装与系统调试</li><li data-k="527">网线、光缆、线管和管沟</li><li data-k="528">施工图和竣工图</li><li data-k="529">数据录入、培训、1 年运维</li></ul></div></div>
+<p class="band" style="margin-top:24px;padding:14px 28px;font-size:24px" data-k="530">以江布尔理工学院为例（约 1,600 人）。按配置清单的市场价测算，不含增值税，不含互联网宽带和短信费用。</p>
+<aside data-k="531">如果江布尔理工全部新建，按照配置清单的市场价测算，预计需要约 10,045 万坚戈，也就是 1 亿坚戈左右，不含增值税。费用分四部分。门卫系统约 1,698 万，包括闸机、人脸终端、访客登记、报警按钮、疏散扬声器和警方联网。摄像头系统约 2,602 万，包括 54 台摄像机、录像机、网络和供电。平台约 1,750 万，包括综合管理平台、多角色应用、心理数据中台、服务器和值班室。施工约 3,995 万，包括安装调试、线缆管沟、图纸、培训和一年运维。</aside>
 </section>
 <section id="cost-upgrade">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">费用测算 · 现有基础上改造</p>
-<h2 style="margin:0 0 22px 0">大华核心产品 1,744 万 + 改造系统 700 万 = 2,444 万坚戈</h2>
+<p class="eyebrow" data-k="532">费用测算 · 现有基础上改造</p>
+<h2 style="margin:0 0 22px 0" data-k="533">大华核心产品 1,744 万 + 改造系统 700 万 = 2,444 万坚戈</h2>
 <style>#cost-upgrade .bom{font-size:23px}#cost-upgrade .bom td,#cost-upgrade .bom th{padding:6px 14px;white-space:nowrap}#cost-upgrade .r{text-align:right}#cost-upgrade .mu{color:#5B6B82}#cost-upgrade .hl2{color:var(--blue);font-weight:700}#cost-upgrade tr.sub td{font-weight:700}#cost-upgrade tr.sum td{background:var(--blue-soft);font-weight:800;font-size:26px}</style>
-<table class="bom"><tr class="hd"><th>大华产品</th><th>型号</th><th class="r">数量</th><th class="r">市场单价</th><th class="r">折扣单价</th><th class="r">市场价合计</th><th class="r">折后合计</th></tr><tr><td>情绪识别摄像机</td><td>SDT4A404-4F-QA</td><td class="r">6</td><td class="r mu">1,166,720</td><td class="r">816,704</td><td class="r mu">7,000,320</td><td class="r hl2">4,900,224</td></tr><tr><td>双目行为分析摄像机 *</td><td>IPC-HDW8441X-BV-3D</td><td class="r">12</td><td class="r mu">434,304</td><td class="r">304,013</td><td class="r mu">5,211,648</td><td class="r hl2">3,648,156</td></tr><tr><td>声光警戒枪机 *</td><td>IPC-HFW3849T1-ZAS-PV-PRO</td><td class="r">4</td><td class="r mu">230,140</td><td class="r">161,098</td><td class="r mu">920,560</td><td class="r hl2">644,392</td></tr><tr><td>全景跟踪球机</td><td>SDT4E425-8P-GB-APV1</td><td class="r">1</td><td class="r mu">544,800</td><td class="r">381,360</td><td class="r mu">544,800</td><td class="r hl2">381,360</td></tr><tr><td>食堂客流摄像机</td><td>IPC-HDW8441X-3D</td><td class="r">1</td><td class="r mu">434,304</td><td class="r">304,013</td><td class="r mu">434,304</td><td class="r hl2">304,013</td></tr><tr><td>后厨摄像机</td><td>IPC-HCBW8442P</td><td class="r">1</td><td class="r mu">539,136</td><td class="r">377,395</td><td class="r mu">539,136</td><td class="r hl2">377,395</td></tr><tr><td>摆闸边机</td><td>ASGB110K-L / ASGB110K-R</td><td class="r">4</td><td class="r mu">625,960</td><td class="r">438,172</td><td class="r mu">2,503,840</td><td class="r hl2">1,752,688</td></tr><tr><td>摆闸中间机</td><td>ASGB120K-D</td><td class="r">6</td><td class="r mu">933,320</td><td class="r">653,324</td><td class="r mu">5,599,920</td><td class="r hl2">3,919,944</td></tr><tr><td>人脸识别终端</td><td>ASI6213S-PW-E1</td><td class="r">9</td><td class="r mu">187,200</td><td class="r">131,040</td><td class="r mu">1,684,800</td><td class="r hl2">1,179,360</td></tr><tr><td>网络硬盘录像机</td><td>NVR5432-EI（32 路）</td><td class="r">1</td><td class="r mu">480,480</td><td class="r">336,336</td><td class="r mu">480,480</td><td class="r hl2">336,336</td></tr><tr class="sub"><td colspan="5">大华产品小计</td><td class="r">24,919,808</td><td class="r hl2">17,443,868</td></tr><tr class="sub"><td colspan="5">改造系统（平台软件、安装调试）</td><td class="r">7,000,000</td><td class="r hl2">7,000,000</td></tr><tr class="sum"><td colspan="5">合计（坚戈）</td><td class="r">31,919,808</td><td class="r hl2">24,443,868</td></tr></table>
-<p class="band" style="margin-top:18px;padding:12px 28px;font-size:23px">沿用学校现有的普通摄像机、网络和机房。大华产品折扣价为市场价的 7 折。以上价格不含增值税、硬盘和配件。带 * 的两款按大华同系列型号计价。</p>
-<aside>第二种方式是在现有基础上改造。学校现有的普通摄像机、网络和机房继续使用，只补大华的核心产品：门口的闸机和人脸终端，能识别情绪和行为的摄像机，围墙的声光警戒枪机，操场球机，食堂和后厨的摄像机，再加一台录像机。这些设备的市场价合计约 2,492 万坚戈，我们按市场价的 7 折供货，合计约 1,744 万坚戈，节省约 748 万。再加上改造系统 700 万，包含平台软件和安装调试，总共约 2,444 万坚戈。价格不含增值税、硬盘和配件。</aside>
+<table class="bom"><tr class="hd"><th data-k="534">大华产品</th><th data-k="535">型号</th><th class="r" data-k="471">数量</th><th class="r" data-k="536">市场单价</th><th class="r" data-k="537">折扣单价</th><th class="r" data-k="538">市场价合计</th><th class="r" data-k="539">折后合计</th></tr><tr><td data-k="253">情绪识别摄像机</td><td>SDT4A404-4F-QA</td><td class="r">6</td><td class="r mu">1,166,720</td><td class="r">816,704</td><td class="r mu">7,000,320</td><td class="r hl2">4,900,224</td></tr><tr><td data-k="540">双目行为分析摄像机 *</td><td>IPC-HDW8441X-BV-3D</td><td class="r">12</td><td class="r mu">434,304</td><td class="r">304,013</td><td class="r mu">5,211,648</td><td class="r hl2">3,648,156</td></tr><tr><td data-k="541">声光警戒枪机 *</td><td>IPC-HFW3849T1-ZAS-PV-PRO</td><td class="r">4</td><td class="r mu">230,140</td><td class="r">161,098</td><td class="r mu">920,560</td><td class="r hl2">644,392</td></tr><tr><td data-k="309">全景跟踪球机</td><td>SDT4E425-8P-GB-APV1</td><td class="r">1</td><td class="r mu">544,800</td><td class="r">381,360</td><td class="r mu">544,800</td><td class="r hl2">381,360</td></tr><tr><td data-k="542">食堂客流摄像机</td><td>IPC-HDW8441X-3D</td><td class="r">1</td><td class="r mu">434,304</td><td class="r">304,013</td><td class="r mu">434,304</td><td class="r hl2">304,013</td></tr><tr><td data-k="543">后厨摄像机</td><td>IPC-HCBW8442P</td><td class="r">1</td><td class="r mu">539,136</td><td class="r">377,395</td><td class="r mu">539,136</td><td class="r hl2">377,395</td></tr><tr><td data-k="544">摆闸边机</td><td>ASGB110K-L / ASGB110K-R</td><td class="r">4</td><td class="r mu">625,960</td><td class="r">438,172</td><td class="r mu">2,503,840</td><td class="r hl2">1,752,688</td></tr><tr><td data-k="545">摆闸中间机</td><td>ASGB120K-D</td><td class="r">6</td><td class="r mu">933,320</td><td class="r">653,324</td><td class="r mu">5,599,920</td><td class="r hl2">3,919,944</td></tr><tr><td data-k="230">人脸识别终端</td><td>ASI6213S-PW-E1</td><td class="r">9</td><td class="r mu">187,200</td><td class="r">131,040</td><td class="r mu">1,684,800</td><td class="r hl2">1,179,360</td></tr><tr><td data-k="365">网络硬盘录像机</td><td data-k="480">NVR5432-EI（32 路）</td><td class="r">1</td><td class="r mu">480,480</td><td class="r">336,336</td><td class="r mu">480,480</td><td class="r hl2">336,336</td></tr><tr class="sub"><td colspan="5" data-k="546">大华产品小计</td><td class="r">24,919,808</td><td class="r hl2">17,443,868</td></tr><tr class="sub"><td colspan="5" data-k="547">改造系统（平台软件、安装调试）</td><td class="r">7,000,000</td><td class="r hl2">7,000,000</td></tr><tr class="sum"><td colspan="5" data-k="548">合计（坚戈）</td><td class="r">31,919,808</td><td class="r hl2">24,443,868</td></tr></table>
+<p class="band" style="margin-top:18px;padding:12px 28px;font-size:23px" data-k="549">沿用学校现有的普通摄像机、网络和机房。大华产品折扣价为市场价的 7 折。以上价格不含增值税、硬盘和配件。带 * 的两款按大华同系列型号计价。</p>
+<aside data-k="550">第二种方式是在现有基础上改造。学校现有的普通摄像机、网络和机房继续使用，只补大华的核心产品：门口的闸机和人脸终端，能识别情绪和行为的摄像机，围墙的声光警戒枪机，操场球机，食堂和后厨的摄像机，再加一台录像机。这些设备的市场价合计约 2,492 万坚戈，我们按市场价的 7 折供货，合计约 1,744 万坚戈，节省约 748 万。再加上改造系统 700 万，包含平台软件和安装调试，总共约 2,444 万坚戈。价格不含增值税、硬盘和配件。</aside>
 </section>
 <section id="rollout">
 <img class="bgx" src="img/bg-tech.jpg" alt="">
-<p class="eyebrow">实施建议</p>
-<h2>先做 12 所学校：新建 6 所，改造 6 所</h2>
+<p class="eyebrow" data-k="551">实施建议</p>
+<h2 data-k="552">建议先做 12 所学校，新建和改造各 6 所</h2>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
-<div class="card rise" style="--i:0;border-top:6px solid var(--blue);padding:32px 36px"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:38px">新建</h3><p style="margin:0;font-size:30px;font-weight:700;color:var(--blue)">共 6 所</p></div><div style="display:flex;gap:16px;margin:24px 0"><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--blue)">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)">职业院校</p></div><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--blue)">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)">中学</p></div><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--blue)">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)">小学</p></div></div><ul class="pl"><li>适合没有监控，或设备已经老旧的学校</li><li>门卫系统、摄像头系统、平台和施工一次建成</li></ul></div><div class="card rise" style="--i:1;border-top:6px solid var(--teal);padding:32px 36px"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:38px">改造</h3><p style="margin:0;font-size:30px;font-weight:700;color:var(--teal)">共 6 所</p></div><div style="display:flex;gap:16px;margin:24px 0"><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--teal)">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)">职业院校</p></div><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--teal)">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)">中学</p></div><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--teal)">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)">小学</p></div></div><ul class="pl"><li>适合已有摄像机和网络，还能继续使用的学校</li><li>保留现有设备，补大华核心产品、平台软件和安装调试</li></ul></div>
+<div class="card rise" style="--i:0;border-top:6px solid var(--blue);padding:32px 36px"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:38px" data-k="553">新建</h3><p style="margin:0;font-size:30px;font-weight:700;color:var(--blue)" data-k="554">共 6 所</p></div><div style="display:flex;gap:16px;margin:24px 0"><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--blue)" data-k="555">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)" data-k="556">职业院校</p></div><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--blue)" data-k="555">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)" data-k="557">中学</p></div><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--blue)" data-k="555">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)" data-k="558">小学</p></div></div><ul class="pl"><li data-k="559">适合没有监控，或设备已经老旧的学校</li><li data-k="560">门卫系统、摄像头系统、平台一次建好</li></ul></div><div class="card rise" style="--i:1;border-top:6px solid var(--teal);padding:32px 36px"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3 style="margin:0;font-size:38px" data-k="561">改造</h3><p style="margin:0;font-size:30px;font-weight:700;color:var(--teal)" data-k="554">共 6 所</p></div><div style="display:flex;gap:16px;margin:24px 0"><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--teal)" data-k="555">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)" data-k="556">职业院校</p></div><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--teal)" data-k="555">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)" data-k="557">中学</p></div><div style="flex:1;text-align:center;padding:22px 8px;border-radius:14px;background:#fff;border:1px solid var(--line)"><p style="margin:0;font-size:60px;font-weight:800;line-height:1.1;color:var(--teal)" data-k="555">2<span style="font-size:26px;font-weight:600;color:var(--ink)"> 所</span></p><p class="txt" style="margin:6px 0 0 0;font-size:26px;color:var(--ink)" data-k="558">小学</p></div></div><ul class="pl"><li data-k="562">适合已有摄像机和网络，还能继续使用的学校</li><li data-k="563">保留现有设备，增加大华核心产品和平台软件，并安装调试</li></ul></div>
 </div>
-<p class="band" style="margin-top:28px">三类学校都有新建和改造的样板，其他学校可以对照自己的情况选择。</p>
-<aside>实施建议是先做 12 所学校。新建 6 所：职业院校、中学、小学各 2 所。改造 6 所：也是职业院校、中学、小学各 2 所。没有监控或者设备已经老旧的学校，适合新建；已有摄像机和网络、还能继续使用的学校，适合改造。这样三类学校、两种方式都有样板，以后全州推广时，其他学校可以对照选择。</aside>
+<p class="band" style="margin-top:28px" data-k="564">其他学校以后可以参考这 12 所，按自己的情况选择新建或改造。</p>
+<aside data-k="565">我们建议先做 12 所学校。新建 6 所，职业院校、中学、小学各 2 所。改造也是 6 所，职业院校、中学、小学各 2 所。没有监控或者设备已经老旧的学校，适合新建。已有摄像机和网络、还能继续用的学校，适合改造。以后在全州推广时，其他学校可以参考这 12 所来选。</aside>
 </section>
 <section id="thanks" class="dark nofoot" style="justify-content:center">
 <img class="cover-bg" src="img/bg-campus.jpg" alt="">
 <div class="cover-shade"></div>
-<p class="eyebrow">平安·心安 AI 智慧校园</p>
-<h1 class="cover-title">谢谢</h1>
-<p class="cover-sub" style="margin:0 0 40px 0">欢迎现场体验多角色演示系统</p>
+<p class="eyebrow" data-k="566">平安·心安 AI 智慧校园</p>
+<h1 class="cover-title" data-k="567">谢谢</h1>
+<p class="cover-sub" style="margin:0 0 40px 0" data-k="568">欢迎现场试用演示系统</p>
 <div class="card" style="width:1000px;padding:32px 40px">
-<p class="tag">演示系统链接</p>
+<p class="tag" data-k="569">演示系统链接</p>
 <p class="txt" style="color:var(--ink);font-size:30px;margin:0 0 20px 0"><a href="https://dlliudi49-del.github.io/smart-campus-ru/demo-zh.html" style="color:#2F6FED">https://dlliudi49-del.github.io/smart-campus-ru/demo-zh.html</a></p>
 <div style="display:flex;flex-direction:row;gap:64px">
-<div style="display:flex;flex-direction:column"><p class="tag">账号</p><p class="txt" style="color:var(--ink);font-size:34px">admin</p></div>
-<div style="display:flex;flex-direction:column"><p class="tag">密码</p><p class="txt" style="color:var(--ink);font-size:34px">admin123</p></div>
+<div style="display:flex;flex-direction:column"><p class="tag" data-k="570">账号</p><p class="txt" style="color:var(--ink);font-size:34px">admin</p></div>
+<div style="display:flex;flex-direction:column"><p class="tag" data-k="571">密码</p><p class="txt" style="color:var(--ink);font-size:34px">admin123</p></div>
 </div>
 </div>
-<p class="meta" style="bottom:99px;left:128px">系统功能可按需定期更新。演示数据均为示意。</p>
-<aside>感谢各位。演示系统可以现场打开体验：用页面上的演示账号登录后，可以切换校长、安全负责人、心理老师、学习负责人和教育厅五个视角。系统里的数据都是示意，设备数量和江布尔理工的配置清单一致。</aside>
+<p class="meta" style="bottom:99px;left:128px" data-k="572">演示系统里的数据都是示意数据。</p>
+<aside data-k="573">谢谢各位。演示系统现在就可以打开试用。用页面上的账号登录后，可以切换校长、安全负责人、心理老师、学习负责人和教育厅五个界面。里面的数据都是示意数据，设备数量和江布尔理工的配置清单一致。</aside>
 </section>
+<div id="lang"><button type="button" data-l="zh">中文</button><button type="button" data-l="kk">Қазақша</button></div>
 
 </div>
 <div id="notes"></div>
@@ -853,9 +1057,21 @@ let i=Math.max(0,Math.min(S.length-1,(parseInt(location.hash.slice(1))||1)-1));
 const stage=document.getElementById('stage'),bar=document.getElementById('bar'),notes=document.getElementById('notes');
 function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='scale('+k+') translate(-50%,-50%)';stage.style.transformOrigin='0 0';stage.style.transform='translate(-50%,-50%) scale('+k+')';stage.style.transformOrigin='center center';}
 function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));S.forEach((s,j)=>s.style.counterSet='page '+(j+1));const a=S[i].querySelector('aside');notes.textContent=a?a.textContent:'';history.replaceState(null,'','#'+(i+1));}
-addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key))show(i+1);else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key))show(i-1);else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}else if(e.key==='n'||e.key==='N'){notes.style.display=notes.style.display==='block'?'none':'block';}});
+addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('#lang')&&(e.key==='Enter'||e.key===' '))return;if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key))show(i+1);else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key))show(i-1);else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}else if(e.key==='n'||e.key==='N'){notes.style.display=notes.style.display==='block'?'none':'block';}});
 addEventListener('click',e=>{if(e.target.closest('#notes'))return;show(e.clientX<innerWidth/3?i-1:i+1);});
-addEventListener('resize',fit);fit();show(i);
+addEventListener('resize',fit);
+/* 中文 / 哈萨克语切换 */
+const KK=["Жамбыл облысының білім басқармасына", "Қауіпсіздік және тыныштық", "ЖИ негізіндегі ақылды кампус: оқу орнының қауіпсіздігі және оқушылардың көңіл күйі", "① Негізгі қауіпсіздік", "② Психологиялық қауіпсіздік", "③ Бірыңғай басқару", "2026 жылғы желтоқсан ｜ Жоба таныстырылымы ｜ Dahua жабдығы", "Сәлеметсіздер ме! Бүгін Жамбыл облысының білім басқармасына оқу орындарының қауіпсіздігі туралы жобаны таныстырамыз. Жоба екі мәселені қамтиды. Біріншісі — оқу орнының қауіпсіздігі: кіреберіс, қоршау, асхана, спорт алаңы, дәліздер және жатақхана. Екіншісі — оқушылардың психологиялық жағдайы: көмек керек оқушыны ерте байқау. Барлық дабыл мен ескерту жауапты қызметкерлерге жіберіледі. Жүйе тек адамдарға қатысты, көліктерді бақыламайды.", "Не үшін қажет", "Оқу орындарындағы үш түрлі қауіп", "Сырттан", "Бөгде адамның кіруі", "Біреудің соңынан ілесіп кіру, қоршаудан секіру, бөтен құжатпен кіру, пышақ алып кіру", "Іште", "Төбелес және жарақат", "Әлімжеттік, қуаласып құлау, баспалдақтағы кептеліс, түнде рұқсатсыз шығып кету", "Психология", "Оқушының көңіл күйі нашарлауы", "Ұзаққа созылған күйзеліс, құрбыларынан оқшаулану, өзіне зиян келтіру қаупі көбіне кеш байқалады", "Қазір бейнежазба көбіне оқиғадан кейін ғана қаралады. Бұл жүйе оқиға басталған сәтте мұғалім мен күзетке хабар береді.", "Оқу орындарындағы қауіпті үш топқа бөлуге болады. Біріншісі — бөгде адамның кіруі. Екіншісі — оқушылардың төбелесуі мен жарақат алуы. Үшіншісі — оқушылардың психологиялық жағдайы. Қазір көп жерде бейнебақылау оқиғадан кейін жазбаны қарауға ғана жарайды. Психологиялық мәселені байқау одан да қиын: мұғалімнің бақылауымен ғана анықтасақ, көбіне кеш қаламыз.", "Жалпы тұжырым", "Жоба үш бөліктен тұрады", "Негізгі қауіпсіздік", "Қақпа, асхана, спорт алаңы, жатақхана сияқты алты аймақта камера қауіпті байқаса, дабыл береді", "Психологиялық қауіпсіздік", "Эмоцияны тану, сабаққа қатысу және тест нәтижесі бойынша көмек керек оқушы анықталады, онымен психолог жұмыс істейді", "Бірыңғай басқару", "Дабыл жауапты адамға бірден барады, директор оқу орнының, басқарма облыстың жағдайын көреді", "<b>Ортақ жүйелер:</b> Dahua DSS Express басқару платформасы, психологиялық деректер платформасы, бөлек қауіпсіздік желісі", "Жоба үш бөліктен тұрады. Бірінші бөлік — негізгі қауіпсіздік, ол алты аймақты қамтиды. Екінші бөлік — психологиялық қауіпсіздік, ол психологке көмек керек оқушыны табуға көмектеседі. Үшінші бөлік — бірыңғай басқару, ол дабылды жауапты адамға жеткізеді. Үш бөлік те бір платформада және бір желіде жұмыс істейді.", "1-модуль · Негізгі қауіпсіздік", "Алты аймақта не бақыланады", "Кіреберіс / қақпа", "Бет арқылы кіру, бөгде және қара тізімдегі адамға дабыл", "Ортақ аумақ / қоршау", "Қоршаудан секірсе, камера шам жағып, дауыстап ескертеді", "Асхана", "Ас үй толық жазылады, адам көп болса, мұғалімге хабар барады", "Спорт алаңы", "Төбелес пен құлауды байқайды, камера өзі бақылайды", "Дәліз / баспалдақ", "Баспалдақтағы кептелісті, жүгіруді, төбелесті байқайды", "Жатақхана", "Бет арқылы кіріп-шығу, кеш келгендер тіркеледі", "Жатақхана суреті: Kamil Czaiński, CC BY-SA 4.0", "Алты аймақтың міндеті әртүрлі. Кіреберісте кімнің кіргені, қоршауда біреудің секіргені бақыланады. Асханада ас үйдің жұмысы жазылады және адамның көптігі қаралады. Спорт алаңында төбелес пен жарақатқа назар аударылады. Дәлізде ең маңыздысы — баспалдақ: кептеліс пен әлімжеттіктің алдын аламыз, ал дәліз толық жазылып тұрады. Жатақханада кіріп-шығу мен кеш келу тіркеледі. Оқушы жиі кешігетін болса, бұл мәлімет психологке де барады. Суреттер үлгі ретінде берілген.", "Қауіп байқалса, 30 секундта хабар барады", "1-қадам", "Байқау", "Камералар мен бет тану терминалдары тәулік бойы жұмыс істейді", "2-қадам", "Анықтау", "Төбелес, құлау, қоршаудан секіру немесе ұзақ тұрып қалу анықталады", "3-қадам", "Хабарлау", "Қауіпсіздікке және оқу ісіне жауаптылардың телефонына хабар барады", "4-қадам", "Әрекет ету", "Жақын жердегі мұғалім не күзет келеді, жазба өзі сақталады", "<b>Мысалы:</b> Түнде біреу қоршаудан секірсе, камера қызыл-көк шамын жағып, дауыстап ескертеді. 30 секунд ішінде қауіпсіздікке жауапты адамға хабар барады, кезекші бөлменің экранына сол жердің бейнесі шығады. Күзет барып тексереді, жазба сақталады.", "Бұрын жазба оқиғадан кейін қаралатын. Енді оқиға басталған бойда хабар барады. Камера байқағаннан жауапты адам хабар алғанға дейінгі уақыт — 30 секундтан аспауы керек. Өзіне зиян келтіру белгісі болса, бұл қызыл деңгей, мақсат — 10 секунд. Төменгі сол жақта түнгі камераның бейнесі көрсетілген.", "2-модуль · Психологиялық қауіпсіздік", "Көмек керек оқушыны қалай байқаймыз", "Эмоцияны тану үлгісі", "Сабыр", "Қуаныш", "Мұң", "Абдырау", "Ашу", "Эмоция түрі ғана сақталады, бет суреті сақталмайды", "Ерекше әрекет", "Жоғарғы қабаттың баспалдағында жалғыз тұрып қалу", "Қатысудың өзгеруі", "Кешігу, сабақ босату, кеш келу күрт көбейеді", "Психологиялық тест", "Тұрақты тексеру, қаупі жоғары нәтижеге назар аудару", "Көмек сұрау, хабарлау", "Оқушының өзі, досы не мұғалім хабарлайды", "Сыныптарға Dahua DH-SDT4A404-4F-QA эмоция тану камерасы орнатылады. Жүйе оқушыны <b>өзінің әдеттегі күйімен</b> ғана салыстырады, өзгеріс бірнеше күн қатар байқалса ғана ескертеді.", "Сол жақта эмоцияны тану үлгісі берілген. Камера бет әлпетіне қарап, сабыр, қуаныш, мұң, абдырау және ашудың үлесін есептейді. Бет әлпеті жеткіліксіз, сондықтан оң жақтағы төрт мәлімет те қаралады: ерекше әрекет, сабаққа қатысудың өзгеруі, психологиялық тест нәтижесі және көмек сұрау немесе хабарлау. Жүйе алдымен 2–4 апта бойы әр оқушының әдеттегі күйін біледі, кейін тек сонымен салыстырады. Кейбір оқушы жалпы аз күледі, мұндай оқушыға қате ескерту берілмейді.", "Эмоция тану камерасы: Dahua DH-SDT4A404-4F-QA", "X-Spans WizMind қос объективті камерасы", "Төбеге ілінеді, әр сыныпқа бір камера", "Нені таниды", "Бет: 6 белгі, 8 түрлі бет әлпеті", "Сабақтағы 7 әрекет: оқу-жазу, тұру, қол көтеру, тыңдау, партаға жату, телефон қарау, бұрылу", "Бетті тану және сабаққа қатысуды тіркеу", "Оқушы тұрса, камера өзі жақындатады", "Негізгі сипаттамасы", "Панорама 4 Мп + жақын көрініс 4 Мп", "4 есе оптикалық жақындату, өзі бақылау", "Starlight, ең аз жарық 0,001 лк", "PoE қоректену, бөлмеде −10…50 °C", "<b>Қолдану тәртібі:</b> алдымен сынақ сыныптарында қолданылады, нәтижесіне қарай бапталып, кейін басқа сыныптарға енгізіледі. Платформа эмоция түрі мен уақытын ғана сақтайды, бет суретін сақтамайды.", "Эмоцияны тану үшін Dahua компаниясының DH-SDT4A404-4F-QA сынып камерасы қолданылады. Жоғарғы объектив бүкіл сыныпты көреді, төменгісі бір оқушыны жақындатып көрсете алады. Камера 8 түрлі бет әлпетін және сабақтағы 7 әрекетті таниды, сабаққа қатысуды да тіркейді. Алдымен сынақ сыныптарында қолданамыз, нәтижесіне қарай баптаймыз, содан кейін ғана кеңейту туралы шешеміз. Платформа эмоция түрі мен уақытын ғана сақтайды, бет суретін сақтамайды.", "Психологиялық есеп және төрт деңгейлі ескерту", "Көңіл күй<br>индексі", "Бақылаудағы<br>оқушылар", "Аптадағы жаңа<br>ескертулер", "Шешілген<br>ескертулер", "8 аптадағы жағымсыз эмоция үлесі (емтихан кезінде өседі)", "Емтихан", "Шешімін күткен ескертулер", "A оқушы · жоғарғы баспалдақта тұрып қалу", "Қызыл", "B оқушы · тест бойынша жоғары қауіп", "Қызғылт сары", "C оқушы · 7 күн жағымсыз, сабақ босатқан", "Сары", "D оқушы · 3 күн жағымсыз эмоция", "Көк", "Көк · назарда", "3 күн қатар жағымсыз эмоция", "Тек психологке", "Сары · ескерту", "7 күн қатар, сабақ та босатқан", "Оқу ісіне жауаптыға да", "Қызғылт сары · күрделі", "Бірнеше белгі не қауіпті тест", "Тәрбие ісіне жауаптыға да", "Қызыл · шұғыл", "Биікте тұрып қалу, өзіне зиян", "10 секундта барлық жауаптыға", "Деректер үлгі ретінде берілген. Жеке оқушының жағдайын тек психолог көреді.", "Жоғарғы бөлікте психологиялық есептің көрінісі берілген, сандардың бәрі үлгі. Басшылық жалпы жағдайды көреді: мысалы, емтихан аптасында жағымсыз эмоция көбейсе, психология сабағын немесе топтық жұмыс ұйымдастыруға болады. Жеке оқушының жағдайын тек психолог көреді, аты-жөні көрсетілмейді. Төменгі бөлікте төрт деңгейлі ескерту берілген. Көк деңгейде тек психологке хабар барады. Сары деңгейде оқу ісіне жауапты адам да хабар алып, 48 сағат ішінде оқушымен сөйлеседі. Қызғылт сары деңгейде тәрбие ісіне жауапты адамға да хабарланады, 24 сағат ішінде маман әңгімелеседі. Қызыл деңгейде 10 секунд ішінде барлық жауапты адамға, соның ішінде қауіпсіздікке жауапты адамға хабар барады, олар бірден сол жерге барып, ата-анаға хабарлайды. Осылай бөлсек, ұсақ жағдайға көп адам алаңдамайды, ал маңызды жағдай назардан тыс қалмайды.", "Ескерту келгеннен кейін не істеледі", "Анықтау", "Жүйе ескертеді не біреу хабарлайды", "Тексеру", "Психолог қарап, растайды не алып тастайды", "Көмек", "Әңгіме, кеңес, ата-анамен байланыс не маманға жіберу", "Бақылау", "2–4 апта бойы жағдайы жақсарғаны қаралады", "Аяқтау", "Жақсарса, жабылады, жақсармаса, деңгейі көтеріледі", "Соңғы шешімді психолог қабылдайды", "Әр ескертуді психолог растайды, жүйе оқушы туралы қорытынды шығармайды", "Ескерту келгеннен кейін онымен біреу жұмыс істеуі керек. Алдымен психолог тексереді, қате болса, бірден алып тастайды. Расталса, әңгіме, кеңес немесе ата-анамен байланыс ұйымдастырып, тағы 2–4 апта бақылайды. Әр қадам жазылып отырады, сондықтан оқу орны қанша ескерту шешілгенін көре алады.", "3-модуль · Бірыңғай басқару", "Бес рөл: кім не көреді, не істейді", "Директор", "Жалпы есеп пен тікелей бейнені көреді, тапсырма да береді", "Қауіпсіздікке жауапты", "Төбелес, қоршаудан секіру дабылын алып, күзет жібереді", "Психолог", "Ескертулер мен жеке істерді көреді, оқушымен жұмыс істейді", "Оқу ісіне жауапты", "Өз топтарының қатысуын көреді, оқушымен сөйлеседі", "Білім басқармасы", "Облыс бойынша жиынтық дерек пен жоба барысын көреді", "Дабыл жауапты адамға барады. Кезекші бөлмеде бүкіл аумақ картадан көрінеді, дабыл түссе, экранға сол жердің бейнесі өзі шығады. Жүйені бес топ қолданады. Директор жалпы есепті, тікелей бейнені көреді, дабылды да өңдей алады. Қауіпсіздікке жауапты адам оқиғалар мен сол жердің бейнесін көреді. Жеке оқушының психологиялық жағдайын тек психолог көреді. Оқу ісіне жауапты адам өз топтарын ғана көреді: жүйе кіммен сөйлесу керегін айтады, бірақ эмоция деректерін көрсетпейді. Білім басқармасы тек жиынтық деректерді көреді. Ата-аналарға бөлек бет жоқ, қажет болса, оқу орны өзі хабарласады.", "Директорға апта сайын келетін есеп (үлгі)", "Аптадағы қауіпсіздік дабылдары", "22 с", "Орташа хабарлау уақыты", "Шешілген дабылдар үлесі", "Аптадағы жаңа психологиялық ескертулер", "Аптадағы дабылдар, аймақ бойынша", "Қақпа", "Қоршау", "Дәліз", "Есеп апта және ай сайын өзі жасалып, директордың телефонына келеді. Онда тек жалпы деректер бар, жеке оқушының психологиялық жағдайы жоқ.", "Директор апта және ай сайын өзі жасалған есепті алады, беттегі сандар — үлгі. Есепте дабыл саны, хабарлау уақыты, шешілген дабылдар үлесі және әр аймақтағы дабыл саны бар. Мысалы, дәлізде дабыл көп болса, үзілісте сол жерге кезекші мұғалім көбірек қойылады. Психологиялық ескертулердің саны да бар, бірақ жеке оқушы туралы мәлімет жоқ. Жиынтық деректер күн сайын білім басқармасына өзі жіберіледі, бұл туралы кейінгі бетте айтамыз.", "Директор есебі · 1 / 2", "Директор әр жазбаны өзі тексере алады", "Жүйенің көрінісі, деректер үлгі. Аймақ пен күй бойынша сүзуге, «баспалдақ», «төбелес» деген сөздермен іздеуге болады.", "Бұл — директор көретін оқиғалар тізімі. Әр жазбада сурет, уақыт, аймақ, оқиға, деңгей, хабарлау уақыты және күйі бар. Директор аймақ пен күй бойынша сүзе алады немесе бірден іздейді, ешкімнен дерек сұраудың қажеті жоқ. Сол жақтағы мәзірден бүгінгі маңызды істерді, апталық есепті, тікелей басқаруды, бейнебақылауды және жабдық күйін көруге болады. Жеке оқушының психологиялық жағдайын директор көрмейді.", "Директор есебі · 2 / 2", "Жазбада сурет пен барлық әрекет көрінеді", "Жүйенің көрінісі, сурет үлгі. Кім қашан хабар алды, не істеді — бәрі жазылған.", "Жазбаны ашқанда сол жақта оқиға болған жердің суреті, орны, уақыты және камерасы, оң жақта істелген әрекеттер көрінеді. Мысал — жоғарғы қабаттың баспалдағында жалғыз тұрып қалу. 13:36:27-де камера адамның ұзақ жалғыз тұрғанын байқады, 9 секундтан кейін қауіпсіздікке жауапты адамға, оқу ісіне жауапты адамға және психологке хабар барды. Күзет 2 минут ішінде келіп, оқушыны ертіп кетті. Жарты сағаттан кейін психолог алғаш рет сөйлесті, қазір жұмыс жалғасып жатыр. Сурет үлгі ретінде берілген. Нақты жүйеде директор оқиғаға дейінгі және кейінгі жазбаны, тікелей бейнені де көре алады.", "Рөл беті · Қауіпсіздікке жауапты", "Қауіпсіздікке жауапты адам көретін бет", "Жүйенің көрінісі, деректер үлгі. Оқиғалар, жабдық күйі, тікелей бейне мен жазба көрінеді, эмоция деректері мен психологиялық іс көрінбейді.", "Бұл — қауіпсіздікке жауапты адам күн сайын ашатын бірінші бет. Ең жоғарыда шешетін істер тұр, шұғылы бірінші. Ортасында бүгінгі дабыл саны, тапсырма күткендері, өңделіп жатқандары және орташа хабарлау уақыты. Төменде сол жақта аумақ картасы: дабылы шешілмеген аймақ қызыл болып жыпылықтайды. Оң жақта бүгінгі барлық дабыл. Тікелей бейне мен толық жазбаны тек қауіпсіздікке жауапты адам мен директор көреді. Оқушының эмоция деректері мен психологиялық ісі бұл адамға көрінбейді, тек қызыл деңгейде хабар келеді.", "Рөл беті · Психолог", "Психолог көретін бет", "Жүйенің көрінісі, деректер үлгі, оқушының аты-жөні көрсетілмейді. Жеке оқушының жағдайын тек психолог көреді.", "Бұл — психологтің бірінші беті. Ең жоғарыда бүгін жұмыс істейтін оқушылар тұр, шұғылы бірінші, аты-жөні көрсетілмейді. Ортасында көңіл күй индексі, бақылаудағы оқушылар, аптадағы жаңа ескертулер және шешілгендердің үлесі. Төменде әр оқушымен жұмыс қай қадамға жеткені көрінеді. Ескерту қате болса, психолог алып тастайды, жағдай ауыр болса, деңгейін көтереді, сөйлескеннен кейін нәтижесін жазып, бақылауды жалғастырады. Жеке оқушының психологиялық жағдайын бүкіл жүйеде тек психолог көреді.", "Рөл беті · Оқу ісіне жауапты", "Оқу ісіне жауапты адам көретін бет", "Жүйенің көрінісі, деректер үлгі. Тек өз топтары көрінеді. Жүйе кіммен сөйлесу керегін айтады, эмоция деректері мен психологиялық істі көрсетпейді.", "Бұл — оқу ісіне жауапты адамның бірінші беті. Ең жоғарыда осы аптада сөйлесетін оқушылар мен назар аударатын топтар, бәрінің мерзімі бар. Ортасында бөлімнің қатысу пайызы, кешігу, сабақ босату және аяқталмаған әңгіме саны. Төменде әр топтың қатысуы және соңғы 7 күндегі кешігу мен сабақ босату. Бұл адам тек өз топтарын көреді. Жүйе кіммен, қай уақытқа дейін сөйлесу керегін айтады, бірақ эмоция деректері мен психологиялық істі көрсетпейді.", "Білім басқармасы көретін бет", "Жүйенің көрінісі, деректер үлгі. Оқу орындары тек жиынтық дерек жібереді, басқарма жеке оқушының дерегін де, тікелей бейнені де көрмейді.", "Бұл — білім басқармасы көретін бет, жоба бүкіл облысқа тарағаннан кейінгі көрініс. Әр оқу орны өз платформасын қолданады және күн сайын жиынтық деректі өзі жібереді. Ең жоғарыда назар аудару керек оқу орындары тұр: шешілген дабыл үлесі 95 пайыздан төмен болса, тізімге өзі шығады. Ортасында қосылған оқу орындары, қамтылған оқушылар, айдағы дабыл саны және орташа шешілу үлесі. Төменде аудандар мен оқу орындарының жағдайы. Басқарма жеке оқушының дерегін де, тікелей бейнені де көрмейді.", "Жүйенің құрылымы", "Жабдық, платформа және адамдар қалай бірге жұмыс істейді", "① Кіреберіс", "Турникет · бет тану терминалы · кіреберіс камерасы", "② Қоршау / ортақ аумақ", "TiOC ескертетін камера · панорамалық камера", "③ Дәліз / асхана / жатақхана", "Әрекетті талдау · адам санау · бет тану терминалы", "④ Эмоция тану камерасы", "Dahua DH-SDT4A404-4F-QA, сыныпта", "Dahua DSS Express басқару платформасы", "① Бейне, бет тану және дабыл қосылады", "② Жазбаны қарау, сурет бойынша адам іздеу", "③ Ереже бойынша дабыл беріп, жауаптыға хабарлау", "Психологиялық деректер платформасы", "Әдеттегі күймен салыстыру · төрт деңгей · бақылау", "Сол жерде әрекет ету", "Шам мен дауыс · жақын адам барады", "Кезекші бөлме экраны", "55 дюймдік екі экран, дабыл бейнесі өзі шығады", "Дәлелді сақтау", "Жазба, сурет және әрекеттер бірге сақталады", "Телефонға хабар", "Қауіпсіздікке, оқу ісіне жауапты · психолог", "Кіру жазбасы", "Кіру дабылы", "Оқиға", "Эмоция", "Тұрып қалу, кеш келу", "Шам, дыбыс", "Бейне", "Жазба", "Хабар", "Бұл сызба жабдық, платформа және адамдар қалай бірге жұмыс істейтінін көрсетеді. Сол жақта Dahua жабдығы, аймақ бойынша төрт топ. Ортасында Dahua DSS Express платформасы: барлық дабыл осында келіп, белгіленген ереже бойынша өңделеді. Оң жақта нәтиже: сол жерде шам мен дауыс, экрандағы бейне, жазбаны сақтау және телефонға хабар. Көк сызық — оқу орнының қауіпсіздігі, жасыл сызық — психологиялық қауіпсіздік. Баспалдақта тұрып қалу мен жатақханаға кеш келу туралы жазба психологиялық платформаға да барады. Мысалы, оқушы бірнеше күн қатар кеш келсе, платформа оқу ісіне жауапты адамға хабарлайды, психологиялық платформа кешігуді оның көңіл күйінің өзгеруімен бірге қарайды, шартқа сай келсе, психологке ескертеді. Психологиялық деректер платформасы Dahua өнімі емес, ол арнайы жасалады.", "Жұмыс тәртібі", "Жиі кездесетін алты жағдайда не істеледі", "Жағдай", "Анықтайтын жабдық", "Платформа не істейді", "Сол жерде не істеледі", "Кімге хабарланады", "Бөгде не қара тізімдегі адам", "Бет тану терминалы", "Салыстырып, дабыл береді", "Күзет келіп тексереді", "Түнде қоршаудан секіру", "TiOC қоршау камерасы", "Қатені сүзіп, бейнені шығарады", "Камера шам мен дауыспен ескертеді", "Қауіпсіздікке жауапты, экран", "Төбелес / жүгіру", "WizMind қос объективті", "Бейнені шығарып, жазбаны сақтайды", "Жақын мұғалім барады", "Қауіпсіздікке және оқу ісіне жауапты", "Құлап, тұрмау", "Тұрмағанын растап, орнын көрсетеді", "Медбике барады", "Медбике, дене шынықтыру мұғалімі", "Жатақханаға кеш келу / келмеу", "Жатақханадағы бет тану терминалы", "Тіркеп, психологиялық платформаға жібереді", "Жатақхана кезекшісі тексереді", "Оқу ісіне және қауіпсіздікке жауапты", "Ұзаққа созылған жағымсыз эмоция", "Эмоция тану камерасы", "Психологиялық платформа деңгейін анықтайды", "Әрекет жасалмайды, оқушы мазаланбайды", "Алдымен психологке, ауыр болса, басқаларға да", "Мұнда жиі кездесетін алты жағдай берілген. Алғашқы бесеуі — оқу орнының қауіпсіздігі, оларды Dahua жабдығы мен платформасы өңдейді. Соңғысы — оқушының көңіл күйі ұзақ уақыт түсіп жүруі. Бұл жағдайда тек психологке хабар барады, оқушыны мазаламау үшін сол жерде ешқандай әрекет жасалмайды. Жатақханаға кеш келу екі жаққа да қатысты: ол қауіпсіздік мәселесі, әрі оқушының жағдайы нашар екенін білдіруі мүмкін.", "Жабдық таңдау", "Негізгі жабдық — Dahua өнімдері", "Кіреберіс", "Турникет, 8 өту жолы", "Бет тану терминалы (ASI6213S)", "Кіреберістегі вариофокалды камера", "Келушілерді тіркейтін компьютер", "Камералар", "TiOC шам-дыбыспен ескертетін камера", "WizMind 8 әрекет талдайтын камера", "X-Spans панорамалық камера", "Асханада адам санау, ас үй камерасы", "Эмоция тану: DH-SDT4A404-4F-QA", "Сақтау", "NVR5432-EI жазу құрылғысы, 2 дана", "Жазба 30 күн сақталады", "AcuPick: сурет бойынша адам іздеу", "Күн сайынғы резервтік көшірме", "Платформа, кезекші бөлме", "DSS Express басқару платформасы", "55 дюймдік 2 экран", "Бақылау компьютері", "Дабылды телефонға алу", "<b>Арнайы жасалады:</b> психологиялық деректер платформасы мен рөлдік қолданба бөлек жасалып, Dahua жабдығымен және платформасымен қосылады.", "Негізгі жабдықтың бәрі — Dahua өнімдері, төрт топқа бөлінеді: кіреберіс, камералар, сақтау, платформа және кезекші бөлме. Эмоция тану камерасы да Dahua өнімі. Психологиялық деректер платформасы мен рөлдік қолданба арнайы жасалып, Dahua жабдығымен қосылады. Келесі алты бетте әр аймақты бөлек көрсетеміз.", "Аймақ жабдығы · 1 / 6", "Турникет (қанатты)", "А және Б корпусының кіреберісінде 4 жолдан, барлығы 8", "Әр жолдан минутына 20–70 адам өтеді", "Кіргенде бет танылады, шығу еркін", "Ток сөнсе не өрт болса, итеріп ашуға болады", "Әр жолға 1 дана, бет арқылы ашылып, қатысу тіркеледі", "3 000 бет суретін сақтай алады", "4,3 дюймдік экран, IP65 қорғаныс", "Жатақханаға тағы 1 дана, кеш келу тіркеледі", "Кіреберіс камерасы", "Аумақтың 3 кіреберісі және 5 есік", "4 Мп · 2,7–13,5 мм электрлі вариофокал", "ИҚ және жылы жарық 60 м, түнде анық көреді", "Адамды таниды, қате дабыл аз · IP67", "<b>Келушілер:</b> алдымен компьютерде тіркеліп, суретке түседі, күзет жеке басын тексерген соң бір жолды ғана ашады. Кіру мен шығу уақыты жазылады.", "А және Б корпусының негізгі кіреберісіне бір-бір топ турникет қойылады, әр топта 4 жол бар. Оқушылар мен мұғалімдер ғимаратқа бет арқылы кіреді, сол кезде қатысу да тіркеледі, шыққанда бет көрсету қажет емес. Тіркелмеген адамға турникет ашылмайды, оны күзет тексереді. Келуші компьютерде тіркеліп, суретке түседі, күзет оған бір жолды ғана ашады. Ток сөнгеннен кейін турникет тағы 60 минут жұмыс істейді. Өрт болса, турникет өзі ашылады, күзет те бір батырмамен бәрін аша алады, сондықтан адамдарды шығаруға кедергі болмайды.", "Аймақ жабдығы · 2 / 6", "Қоршаудан секіргенді байқап, шам жағып ескертеді", "8 Мп · электрлі вариофокал", "ИҚ және жылы жарық 60 м", "Қызыл-көк шам, дауыс, екіжақты байланыс", "WizSense вариофокалды камера", "Есік, ішкі аула, алаң, түнгі кіру дабылы", "4 Мп · электрлі вариофокал", "Адамды таниды, жануар мен ағашты елемейді", "Панорамалық бақылау камерасы", "Түнде стадионға кірген адамды өзі бақылайды", "180° панорама 8 Мп, жақын көрініс 4 Мп", "25 есе оптикалық жақындату, ИҚ 100 м", "Қызыл-көк шам және дауыс", "<b>Қоршаудағы көрсеткіш (Dahua дерегі):</b> кіруді анықтау дәлдігі 98%, мысық, құс сияқты қате дабыл 92% азаяды, қашықтығы 60 м. Біреу секірсе, камера ескертеді, экранға бейне шығады, күзет барады.", "Қоршаудың төрт жағына бір-бір TiOC камера қойылады, біреу секірсе, шам жағып, дауыстап ескертеді. Кіреберісте, есіктерде және ішкі аулада вариофокалды камера тұрады. Стадионның батыс жағына бір панорамалық камера қойылады, түнде алаңға кірген адамды өзі бақылап отырады. Біреу қоршаудан секірсе, кезекші бөлменің экранына бейне шығады, қауіпсіздікке жауапты адамға да сол кезде хабар барады.", "Аймақ жабдығы · 3 / 6", "Бұрыштық кең бұрышты камера", "Ас үй жұмысы толық жазылады, жұмыстан тыс уақытта кірсе, дабыл береді", "2,5 мм кең бұрыш, бұрышқа қойылады", "IP67 су мен шаңнан · IK10+ соққыдан қорғаныс", "4 Мп, ИҚ 10 м", "Адам санайтын қос объективті камера", "Тамақ алатын жердегі адамды санайды, көп болса, ескертеді", "Екі объектив бірге санайды, қате аз", "Аймақтағы адам саны, кезек есебі", "Күндік, апталық, айлық есеп өзі жасалады", "Вариофокалды күмбезді камера", "Асхананың қарама-қарсы екі бұрышында 1 данадан", "Микрофоны бар, дыбыс та жазылады", "Тамақ алатын жерде адам көп болса, кезекші мұғалімге хабар барады. Жұмыстан кейін ас үйге біреу кірсе, шаруашылыққа және қауіпсіздікке жауаптыларға хабарланады.", "Асханада екі мәселе бар. Біріншісі — ас үй: бұрышқа кең бұрышты камера қойылады, тамақ дайындау толық жазылады, жұмыстан кейін біреу кірсе, дабыл береді. Екіншісі — адамның көптігі: тамақ алатын жердің үстіне адам санайтын камера қойылып, адам саны мен кезек есептеледі. Асхананың қарама-қарсы екі бұрышында күмбезді камера бар, ол толық жазып отырады.", "Аймақ жабдығы · 4 / 6", "Бүкіл стадион бір бейнеде, басып жақындатуға болады", "Адамды байқаса, өзі бақылайды", "Әрекет талдайтын қос объективті камера", "Төбелесті, жүгіруді, құлап тұрмауды таниды", "Стадион шеті мен спорт алаңының өтпесінде", "Екі 4 Мп сенсор, көлемді көру", "IP67 · IK10 · ИҚ 20 м", "Стадион шеті мен өтпе, тәулік бойы жазады", "WDR 120 дБ, күнге қарсы да анық", "Біреу құлап, тұрмаса, медбике мен дене шынықтыру мұғаліміне хабар барады. Төбелес болса, қауіпсіздікке жауапты адам мен жақын мұғалімге хабарланады.", "Спорт алаңы үлкен, сондықтан бір панорамалық камера бүкіл алаңды көреді. Стадионның шеті мен өтпеде жанжал жиі болуы мүмкін, сондықтан екеуіне де әрекет талдайтын камера қойылады. Вариофокалды камера тәулік бойы жазады. Түнде алаңға біреу кірсе, панорамалық камера өзі бақылап, шам жағып, дауыстап ескертеді. Біреу құлап, тұрмаса, медбике мен дене шынықтыру мұғаліміне, төбелес болса, қауіпсіздікке жауапты адам мен жақын мұғалімге хабар барады.", "Аймақ жабдығы · 5 / 6", "Әрекетті көлемді талдайтын камера", "Баспалдақтың жоғарғы қабатында: кептеліс, жүгіру, төбелес, құлау, жалғыз тұрып қалу", "Екі 4 Мп сенсор", "Көлемді көру, дәлірек анықтайды", "Дәліз бен фойені тәулік бойы жазады", "Микрофон бар, ИҚ 50 м", "Камералардың орны", "А корпусы: 5 баспалдақ, 6 дәліз бен фойе", "Б корпусы: 3 баспалдақ, 2 дәліз бен фойе", "В корпусы: 2 баспалдақ, 4 дәліз бен фойе", "Киім ілетін бөлме: 1", "Баспалдақта адам көп болса, кезекші мұғалімге хабар барады. Төбелес болса, оқу ісіне және қауіпсіздікке жауаптыларға хабарланып, экранға бейне шығады.", "Баспалдақта әлімжеттік пен кептеліс жиі болады, ал ол жер көзге көп түспейді. Сондықтан 10 баспалдақтың жоғарғы қабатына бір-бір әрекет талдайтын камера қойылады. Оның екі объективі бар, адамның қалпын көлемді көреді, сондықтан төбелесті, құлауды және ойнап жүргенді кәдімгі камерадан жақсы ажыратады. Біреу жоғарғы қабатта 5 минуттан артық жалғыз тұрса, ол туралы да ескертеді. Дәліз бен фойені вариофокалды күмбезді камера тәулік бойы жазады.", "Аймақ жабдығы · 6 / 6", "Кезекші бөлме / сервер бөлмесі", "Басқару платформасы", "Бейне, бет тану және дабыл осында басқарылады", "64 бейне арнасы бар, 256-ға дейін кеңейеді", "Кіру, жазба, дабыл бірге басқарылады", "Бейне мен дабылды телефоннан көруге болады", "Желілік бейнежазба құрылғысы", "NVR5432-EI · 2 дана", "Жазбаны сақтау және іздеу", "Әрқайсысы 32 арна, жазба 30 күн", "Күн сайын резервтік көшірме", "Кезекшінің компьютері, екі экран", "Жазбаны қарау, көшіру, дабылды өңдеу", "Камералардың орны картада", "Дабылды растау, адам жіберу, жазу", "Сол жердегі адаммен сөйлесуге болады", "Бақылау экраны", "55 дюйм 4K · 2 дана", "Кезекпен көрсету мен дабыл бейнесі қатар", "Біреуінде 16 бейне кезекпен", "Екіншісінде карта, дабыл бейнесі", "Кәсіби экран, тәулік бойы қосулы", "Барлық аймақтың дабылы осында келеді, экранға сол жердің бейнесі өзі шығады. Жазба 30 күн сақталады.", "Барлық аймақтың дабылы кезекші бөлмеге келеді. Екі жазу құрылғысы жазбаны 30 күн сақтайды, сурет бойынша адам іздеуге болады. Кезекші дабылды компьютерде өңдейді. Екі үлкен экранның бірі барлық жерді кезекпен көрсетеді, екіншісіне дабыл болғанда сол жердің бейнесі шығады. Психологиялық деректер платформасы да осы сервер бөлмесінде тұрады.", "Шығынды азайту", "Қымбат жабдық тек маңызды жерге қойылады", "Көп жерде", "WizSense сериясы", "Қоршау: TiOC камера (IPC-HFW3849T1-ZAS-PV-PRO); кіреберіс, алаң: WizSense вариофокалды камера", "Дәліз, асхана: WizSense күмбезді камера", "Жазба: NVR5432-EI, 32 арна, сурет бойынша іздеу", "Платформа: DSS Express, 64 арна тегін, 256-ға дейін кеңейеді", "Маңызды жерлерде", "WizMind әрекет талдау", "Баспалдақ, спорт алаңы: WizMind 8, төбелес, құлау, тұрып қалу", "Стадион: панорамалық камера, 1 дана", "Асхана: адам санау және ас үй камерасы, 1 данадан", "Негізгі кіреберіс: ASI6213S терминалы, қатысуды тіркеу", "Тек төбелес, құлау сияқты әрекетті тану керек жерде", "Кейін қосуға болады", "Қосымша жабдық", "LED / LCD бейнеқабырға және матрица", "IVSS және WizSeek: мәтін бойынша адам іздеу", "Келушілер терминалы, көмек шақыру бағаны", "Басқа сыныптарда эмоцияны тану", "DSS Express лицензиясын кеңейту: 64 арнадан асса", "Dahua камералары екі деңгейлі. WizSense арзандау, адамды таниды, жануар мен ағаш көлеңкесінен болатын қате дабылды азайтады, көп жерге осы қойылады. WizMind төбелес пен құлау сияқты әрекетті таниды, бағасы жоғары, сондықтан тек баспалдақ пен спорт алаңы сияқты жерлерге қойылады. Платформа — DSS Express, 64 арнаға дейін тегін, кейін камера көбейсе, 256 арнаға дейін кеңейтуге болады.", "Жеке деректерді қорғау", "Эмоция деректерін қолданудың төрт ережесі", "Алдымен келісім алынады", "Оқу жылы алдында оқушы мен ата-анаға түсіндіріліп, жазбаша келісім алынады. Келіспеген оқушыға талдау жасалмайды", "Бет суреті сақталмайды", "Эмоция камераның ішінде танылады, платформа тек эмоция түрі мен уақытын алады", "Тек оқушыға көмектесу үшін", "Эмоция деректері жазалауға, марапаттауға немесе бағалауға қолданылмайды", "Рұқсатпен ғана қаралады, бәрі жазылады", "Әркім жұмысына керегін ғана көреді, әр қарау тіркеледі. Дәретхана мен жатақхана бөлмелеріне камера қойылмайды", "Эмоция деректері өте нәзік мәселе, сондықтан алдымен ережесін бекітіп, кейін қолданамыз. Біріншіден, оқушы мен ата-ана жазбаша келіскенде ғана жасалады. Екіншіден, бет суреті сақталмайды. Үшіншіден, деректер тек оқушыға көмектесуге қолданылады, жазалауға немесе марапаттауға қолданылмайды. Төртіншіден, әркім жұмысына керегін ғана көреді, әр қарау тіркеледі. Деректер Қазақстан аумағында сақталады, дербес деректерді қорғау туралы заң сақталады. Басшылық, психолог және ата-аналар өкілі кіретін топ құрып, деректердің қолданылуын қадағалауды ұсынамыз.", "Іске асыру жоспары", "Жоба төрт кезеңмен іске асады", "1-кезең · шамамен 2 ай", "Қауіпсіздік жабдығын орнату", "Орнын тексеру; қақпа, қоршау, дәліз, жатақхана; платформа мен кезекші бөлме", "2-кезең · шамамен 1 ай", "Автоматты дабылды қосу", "Спорт алаңы мен асханадағы тану; дабыл және хабарлау ережесі; оқу-жаттығу", "3-кезең · шамамен 1 семестр", "Эмоция тануды сынау", "Алдымен 6 сынып; жазбаша келісім; әдеттегі күйді анықтап, ескерту шегін баптау", "4-кезең · тұрақты", "Кеңейту", "Бүкіл оқу орны; оқу жүйесі мен карта жүйесіне қосу; кейін облыстың басқа оқу орындары", "Жоба төрт кезеңнен тұрады. Алғашқы екі кезеңде қауіпсіздік жабдығы орнатылып, автоматты дабыл қосылады. Үшінші кезеңде 6 сыныпта эмоцияны тану сыналады, бұл шамамен бір семестр. Сынақ осы оқу орнындағы нақты нәтижені көру үшін және психолог ескерту шегін дұрыс баптауы үшін керек. Сынақ сәтті өтсе, бүкіл оқу орнына, кейін облыстың басқа оқу орындарына енгізіледі.", "Жоба мақсаты", "Жоба аяқталғанда төрт көрсеткішке жетеміз", "Барлық кіреберіс пен негізгі есікте камера бар", "≤30 с", "Қауіп туралы жауапты адамға хабарлау уақыты", "Қоршаудағы қате дабыл азаяды (мысық, құс, ағаш)", "Әр психологиялық ескерту бойынша жазба бар", "Бұл — жоба мақсаты, нақты нәтиже сынақтан кейін белгілі болады. Қоршаудағы қате дабыл бойынша мақсат Dahua дерегіне (92%) негізделген.", "Жоба аяқталғаннан кейін төрт көрсеткішке қараймыз. Алғашқы үшеуі — оқу орнының қауіпсіздігі: барлық кіреберісте камера бар, қауіп туралы 30 секундта хабар барады, қоршаудағы қате дабыл 90 пайызға азаяды. Төртіншісі — психологиялық қауіпсіздік: әр ескерту бойынша не істелгені жазылады. Бұл — мақсат, нақты нәтижені сынақ көрсетеді.", "Жоба үлгісі", "Үлгі: Жамбыл политехникалық жоғары колледжі", "Орналасуы", "Қазақстан, Тараз қаласы, Домалақ ана көшесі, 268", "Көлемі", "Шамамен 1 600 адам; аумағы 243 × 170 м, қоршауы 812 м, 3 кіреберіс", "Ғимараттары", "А корпусы — негізгі оқу корпусы (3 қабат, спортзал мен акт залы бар), Б корпусы — оқу-өндірістік (2 қабат), В корпусы — жатақхана (3 қабат), стадион мен спорт алаңы", "Спутниктік сурет: Google Earth, 2026 жылғы 19 сәуір. Өлшемдер оқу орны берген жоспардан алынды.", "Келесі беттерде Жамбыл политехникалық жоғары колледжін үлгі ретінде көрсетеміз. Колледж Тараз қаласында, шамамен 1600 адам бар, аумағы шамамен 243-ті 170 метр, үш негізгі ғимараты бар. П әрпіне ұқсас А корпусы — негізгі оқу корпусы, ішінде спортзал мен акт залы бар. Ортадағы ұзын Б корпусы — оқу-өндірістік корпус. Төменгі сол жақтағы В корпусы — жатақхана. Оң жақта стадион. Спутниктік сурет Google Earth-тен, ғимараттардың өлшемі мен қабаты оқу орны берген жоспардан алынды.", "Жоба үлгісі · Орналасу сызбасы", "Камералардың орны: сыртта 19, іште 35", "Белгілер", "<span style=\"color:#FF4848\">●</span> Аумақтың кіреберісі", "<span style=\"color:#FF9F1A\">●</span> Қоршау: ескертетін камера", "<span style=\"color:#2D8CFF\">■</span> Есіктер мен алаңдар", "<span style=\"color:#8B5CF6\">◆</span> Спорт алаңы: әрекет талдау", "<span style=\"color:#00A5B5\">▲</span> Стадион: панорамалық камера", "<span style=\"color:#12A071\">⬬</span> Турникет: А және Б кіреберісі", "8 жол", "Іште: дәліз, фойе", "Іште: баспалдақ, әрекет талдау", "Іште: асхана, ас үй", "Іште: сынақ сыныптары, эмоция", "Көк үзік сызық — қоршау. Сурет: Google Earth.", "Бұл — Жамбыл политехникалық жоғары колледжіндегі камералардың орналасу сызбасы, барлығы 54 камера. Сыртта 19 камера: қызыл дөңгелек — 3 камера, аумақтың үш кіреберісінде; қызғылт сары дөңгелек — 4 камера, қоршаудың төрт жағының ортасында, түнде біреу секірсе, шам жағып, дауыстап ескертеді; көк шаршы — 9 камера, 5 есікте, ішкі аулада, Д корпусында, стадион шетінде және стадион мен спорт алаңының арасындағы өтпеде; күлгін ромб — 2 камера, стадион шеті мен өтпедегі әрекет талдайтын камералар, төбелес пен құлауды таниды; көгілдір үшбұрыш — 1 камера, стадионның батыс жағындағы панорамалық камера. Жасыл белгі — А және Б корпусының негізгі кіреберісіндегі турникеттер, әрқайсысында 4 жол. Іште 35 камера: А корпусында 24, оның 5-еуі баспалдақта, 6-уы сынақ сыныптарында, 2-еуі асханадағы тамақ алатын жер мен ас үйде; Б корпусында 5, оның 3-еуі баспалдақта; жатақханада 6, оның 2-еуі баспалдақта, қалғаны ортақ жерлерде, жатақхана бөлмелеріне қойылмайды. Шұғыл дабыл батырмасы 5 дана: кезекші бөлмеде, А және Б корпусының күзет бекетінде, жатақхана кіреберісінде және қақпадағы күзет бекетінде.", "Жоба үлгісі · Жабдық тізімі", "Негізгі жабдық тізімі, барлығы 54 камера", "Камера және қауіпсіздік", "Үлгісі / сипаты", "Саны", "WizSense күмбезді камера", "Әрекет талдау камерасы", "1-ден", "Шұғыл дабыл батырмасы", "Сигнал күзет орталығына барады", "Дауыс зорайтқыш, шам-дыбыс", "Бірге қосылады", "Сақтау, платформа, желі", "NVR5432-EI (32 арна)", "Бақылауға арналған диск", "8 ТБ, 30 күн", "1 жинақ", "Платформа, қолданба сервері", "1-ден, резервтік сақтау бар", "55 дюйм 4K", "Күзет компьютері", "Келушіні тіркеу, кіреберіс бейнесі", "Екі экран, дабыл мен жазба", "Негізгі коммутатор", "PoE коммутатор", "Үздіксіз қорек көзі", "Ток сөнсе, 60 минут жұмыс істейді", "Психологиялық платформа, қолданба", "Арнайы жасалады", "2 жинақ", "Шамамен 1 600 адамға, толық жаңадан салуға есептелген, көлік бақылауы кірмейді. <b>Негізге алынған Қазақстан Республикасының құжаттары:</b>", "1. «Қазақстан Республикасының білім беру саласындағы қызметті жүзеге асыратын террористік тұрғыдан осал объектілерінің терроризмге қарсы қорғалуын ұйымдастыру жөніндегі нұсқаулықты бекіту туралы» БҒМ бұйрығы № 117, 30.03.2022", "2. «Ұлттық бейнемониторинг жүйесінің жұмыс істеу қағидаларын бекіту туралы» ҰҚК Төрағасының бұйрығы № 69-қе, 27.10.2020", "3. «Жасанды интеллект туралы» Қазақстан Республикасының Заңы № 230-VIII, 17.11.2025", "Бұл — Жамбыл политехникалық жоғары колледжінің бірінші кезеңіндегі негізгі жабдық тізімі. Сол жақта камералар мен қауіпсіздік жабдығы: 54 камера, оның 17-сі күмбезді, дәліз бен фойе сияқты ішкі ортақ жерлерде; 12 вариофокалды камера кіреберісте, есіктерде және алаңдарда; 4 ескертетін камера қоршаудың төрт жағында; 12 әрекет талдайтын камера: 10 баспалдақта бір-бірден, стадион шеті мен өтпеде бір-бірден; 6 эмоция тану камерасы 6 сынақ сыныбында; тағы стадиондағы панорамалық камера, асханадағы адам санайтын және ас үй камерасы бір-бірден. Турникет 8 жолды, А және Б корпусының кіреберісінде; бет тану терминалы 10 дана: 8-і турникетте, 1-і жатақханада, 1-і қосалқы. Шұғыл дабыл батырмасы басылса, сигнал бірден полицияның кезекші бөліміне немесе күзет ұйымына барады. Адамдарды шығару хабары қазақ және орыс тілінде беріледі. Оң жақта сақтау, платформа және желі: жазба 30 күн сақталады, платформа — DSS Express, ток сөнсе, жүйе тағы 60 минут жұмыс істейді. Бейнені полицияның басқару орталығына жіберетін бөлек желі де бар. Психологиялық деректер платформасы мен рөлдік қолданба арнайы жасалады. Тізім үш мемлекеттік құжатқа сүйенеді: білім беру объектілерінің терроризмге қарсы қорғалуы туралы № 117 бұйрық, Ұлттық бейнемониторинг жүйесі туралы № 69-қе бұйрық және «Жасанды интеллект туралы» Заң. Алғашқы екеуі дабыл батырмасына, хабарлау жүйесіне, бейнебақылауға және полициямен байланысқа, үшіншісі эмоция тануға келісім алуға қатысты.", "Шығын есебі · Толық жаңадан салу", "Толық жаңадан салу: шамамен 100,45 млн теңге", "Кіреберіс жүйесі", "16,98<span style=\"font-size:24px;font-weight:600;color:var(--ink)\"> млн теңге</span>", "Үлесі 17%", "8 жолды турникет, 10 бет тану терминалы", "Күзет компьютері, келушілерді тіркеу", "Дабыл батырмасы, дауыс зорайтқыш", "Полициямен бейне желісі, күзет рациясы", "Камера жүйесі", "26,02<span style=\"font-size:24px;font-weight:600;color:var(--ink)\"> млн теңге</span>", "Үлесі 26%", "54 камера және бекіткіштері", "2 жазу құрылғысы, жазба 30 күн", "Коммутатор, шкаф, қалқан", "Үздіксіз қорек көзі, найзағайдан қорғау", "Платформа", "17,50<span style=\"font-size:24px;font-weight:600;color:var(--ink)\"> млн теңге</span>", "Рөлдік қолданба, психологиялық платформа", "Серверлер, резервтік сақтау", "Кезекші бөлменің экрандары мен компьютері", "Монтаж", "39,95<span style=\"font-size:24px;font-weight:600;color:var(--ink)\"> млн теңге</span>", "Үлесі 40%", "Жабдықты орнату, жүйені баптау", "Желі мен оптикалық кабель, құбыр, ор", "Жұмыс және атқару сызбалары", "Дерек енгізу, оқыту, 1 жыл қызмет көрсету", "Жамбыл политехникалық жоғары колледжі үлгісінде (шамамен 1 600 адам). Нарықтық бағамен есептелген, ҚҚС, интернет және SMS шығыны кірмейді.", "Жамбыл политехникалық жоғары колледжінде бәрі жаңадан салынса, жабдық тізіміндегі нарықтық бағамен шамамен 100,45 миллион теңге керек, ҚҚС кірмейді. Шығын төрт бөліктен тұрады. Кіреберіс жүйесі — шамамен 16,98 миллион: турникет, бет тану терминалы, келушілерді тіркеу, дабыл батырмасы, дауыс зорайтқыш және полициямен байланыс. Камера жүйесі — шамамен 26,02 миллион: 54 камера, жазу құрылғысы, желі және қорек. Платформа — шамамен 17,5 миллион: басқару платформасы, рөлдік қолданба, психологиялық деректер платформасы, серверлер және кезекші бөлме. Монтаж — шамамен 39,95 миллион: орнату, баптау, кабель мен ор, сызбалар, оқыту және бір жылдық қызмет көрсету.", "Шығын есебі · Бар жүйені жаңарту", "Dahua жабдығы 17,44 млн + жаңарту жүйесі 7 млн = 24,44 млн теңге", "Dahua өнімі", "Үлгісі", "Нарық бағасы", "Жеңілдікпен", "Нарық, барлығы", "Жеңілдікпен, барлығы", "Әрекет талдау камерасы *", "Ескертетін камера *", "Адам санайтын камера", "Ас үй камерасы", "Турникет, шеткі блок", "Турникет, ортаңғы блок", "Dahua өнімдері, барлығы", "Жаңарту жүйесі (платформа бағдарламасы, орнату және баптау)", "Жиыны (теңге)", "Бар камералар, желі және сервер бөлмесі қолданылады. Dahua өнімдері нарық бағасының 70%-ымен беріледі. ҚҚС, диск және керек-жарақ кірмейді. * белгісі бар екі үлгі сол сериядағы Dahua үлгісінің бағасымен есептелген.", "Екінші жол — бар жүйені жаңарту. Қазіргі кәдімгі камералар, желі және сервер бөлмесі қолданыла береді, тек Dahua компаниясының негізгі өнімдері қосылады: кіреберістегі турникет пен бет тану терминалы, эмоция мен әрекетті танитын камералар, қоршаудағы ескертетін камера, спорт алаңының панорамалық камерасы, асхана мен ас үй камерасы және бір жазу құрылғысы. Бұл жабдықтың нарықтық бағасы шамамен 24,92 миллион теңге, біз нарық бағасының 70 пайызымен береміз, яғни шамамен 17,44 миллион теңге, 7,48 миллион теңге үнемделеді. Оған 7 миллион теңгелік жаңарту жүйесі қосылады, оған платформа бағдарламасы, орнату және баптау кіреді. Барлығы шамамен 24,44 миллион теңге. Бағаға ҚҚС, диск және керек-жарақ кірмейді.", "Іске асыру ұсынысы", "Алдымен 12 оқу орны: 6 жаңадан салу, 6 жаңарту", "Жаңадан салу", "Барлығы 6", "2", "Колледж", "Орта мектеп", "Бастауыш мектеп", "Бейнебақылауы жоқ не жабдығы ескірген оқу орындарына", "Кіреберіс, камера және платформа бірден салынады", "Жаңарту", "Камерасы мен желісі бар, әлі жарамды оқу орындарына", "Бар жабдық қалады, Dahua негізгі өнімдері мен платформа қосылып, орнатылып, бапталады", "Кейін басқа оқу орындары осы 12 үлгіге қарап, жаңадан салуды не жаңартуды таңдай алады.", "Алдымен 12 оқу орнынан бастауды ұсынамыз. Жаңадан салу — 6 оқу орны: колледж, орта мектеп, бастауыш мектеп, әрқайсысы 2-ден. Жаңарту да 6 оқу орны: колледж, орта мектеп, бастауыш мектеп, әрқайсысы 2-ден. Бейнебақылауы жоқ немесе жабдығы ескірген оқу орнына жаңадан салу тиімді. Камерасы мен желісі бар, әлі жарайтын оқу орнына жаңарту тиімді. Кейін облысқа кеңейткенде басқа оқу орындары осы 12 үлгіге қарап таңдай алады.", "Қауіпсіздік және тыныштық", "Рақмет!", "Демо жүйені қазір байқап көруге болады", "Демо жүйе сілтемесі", "Логин", "Құпиясөз", "Демо жүйедегі деректердің бәрі үлгі ретінде берілген.", "Назарларыңызға рақмет. Демо жүйені қазір ашып, байқап көруге болады. Беттегі логинмен кіргеннен кейін бес бетті ауыстыра аласыз: директор, қауіпсіздікке жауапты, психолог, оқу ісіне жауапты және білім басқармасы. Ондағы деректердің бәрі үлгі, жабдық саны Жамбыл политехникалық жоғары колледжінің тізімімен бірдей."];
+const TITLE={zh:document.title,kk:'Қауіпсіздік және тыныштық · ЖИ ақылды кампус'};
+const KE=[...document.querySelectorAll('[data-k]')].map(e=>[e,e.innerHTML,KK[+e.dataset.k]]);
+const KI=[...document.querySelectorAll('img[data-kk]')].map(e=>[e,e.getAttribute('src'),e.dataset.kk]);
+const KN=[...document.querySelectorAll('#stage td:not([data-k]),#stage .kv:not([data-k])')].filter(e=>/^[\d.,]+$/.test(e.textContent.trim())).map(e=>[e,e.innerHTML,e.innerHTML.replace(/,/g,'\u00a0').replace('.',',')]);
+const KA=[...document.querySelectorAll('#stage a[href$="demo-zh.html"]')].map(e=>[e,e.innerHTML,e.getAttribute('href')]);
+function setLang(l){const k=l==='kk'?2:1;KA.forEach(x=>{const q=l==='kk'?'?lang=kk':'';x[0].setAttribute('href',x[2]+q)});KE.forEach(x=>x[0].innerHTML=x[k]);KN.forEach(x=>x[0].innerHTML=x[k]);KI.forEach(x=>x[0].setAttribute('src',x[k]));
+document.documentElement.lang=l==='kk'?'kk':'zh-CN';document.title=TITLE[l];document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+const u=new URL(location.href);l==='kk'?u.searchParams.set('lang','kk'):u.searchParams.delete('lang');try{history.replaceState(null,'',u)}catch(e){}show(i);}
+document.getElementById('lang').addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('button');if(b){setLang(b.dataset.l);b.blur();}});
+fit();setLang(new URLSearchParams(location.search).get('lang')==='kk'?'kk':'zh');
 </script>
 </body>
 </html>
