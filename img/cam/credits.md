@@ -1,6 +1,6 @@
 # Image credits
 
-Scene images come from Wikimedia Commons under open licences (CC BY / CC BY-SA / CC0 / public domain). They were cropped to 16:9 and resized.
+Scene images come from Wikimedia Commons and StockSnap under open licences (CC BY / CC BY-SA / CC0 / public domain). They were cropped to 16:9 and resized.
 
 | File | Author | Licence | Source |
 |---|---|---|---|
@@ -11,6 +11,7 @@ Scene images come from Wikimedia Commons under open licences (CC BY / CC BY-SA /
 | corridor-16.jpg | Tictric | CC0 | https://commons.wikimedia.org/wiki/File:Iwaki_Izumi_Junior_High_School_interior.jpg |
 | corridor-12.jpg | Gabbyly | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:300_Corridor,_Inside.jpg |
 | stairs-1.jpg | Виталий К. 001 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B0_%D0%B2%D0%BE_%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B9_%D0%B3%D0%B8%D0%BC%D0%BD%D0%B0%D0%B7%D0%B8%D0%B8.jpg |
+| stairs-2.jpg | Alex Holyoake | CC0 | https://stocksnap.io/photo/people-alone-QKZEGFS77A |
 | canteen-1.jpg | Laliv g | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:GanShmuel_Kitchen_2022_06.jpg |
 | canteen-24.jpg | AlasdairW | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:DSCN6171_Mary_Erskine_School.jpg |
 | canteen-26.jpg | Draceane | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gymn%C3%A1zium_Bud%C4%9Bjovick%C3%A1,_j%C3%ADdelna,_2014_(04).jpg |
