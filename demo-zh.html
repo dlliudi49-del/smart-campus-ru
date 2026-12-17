@@ -668,7 +668,7 @@ function sVideo(){const v=V(),live=v.mode==='live',c=CAMS[v.wins[v.sel]],zs=[...
   <div class="seg2">${[1,4,9,16].map(n=>`<button class="${v.layout===n?'on':''}" data-act="vLayout" data-arg="${n}">${n} 画面</button>`).join('')}</div>
   <button class="btn ${v.tour?'pri':''}" data-act="vTour">${v.tour?'■ 停止轮巡':'⟳ 轮巡'}</button><span class="sp"></span><button class="btn" data-act="vSnap">📷 抓拍</button><button class="btn" data-act="vFull">⛶ 全屏上墙</button></div>
   <div class="vgrid g${v.layout}" id="vgrid">${show.map(vwin).join('')}</div>
-  ${live?'<p class="hint" style="margin:8px 0 0">单击选中窗口，再点左侧摄像机可切换画面；双击窗口放大 / 还原。画面为静态示意图，非本校实拍；图片来源与署名见「img/cam/图片来源.md」。</p>':`
+  ${live?'<p class="hint" style="margin:8px 0 0">单击选中窗口，再点左侧摄像机可切换画面；双击窗口放大 / 还原。画面为静态示意图，非本校实拍；图片来源与署名见「img/cam/credits.md」。</p>':`
   <div class="vbar" style="margin:10px 0 0"><button class="btn pri" data-act="vPlay">${v.play?'⏸ 暂停':'▶ 播放'}</button><button class="btn" data-act="vJump" data-arg="-30">« 30 秒</button><button class="btn" data-act="vJump" data-arg="30">30 秒 »</button>
    <div class="seg2">${[1,2,4,8].map(n=>`<button class="${v.speed===n?'on':''}" data-act="vSpeed" data-arg="${n}">${n}×</button>`).join('')}</div>
    <select data-chg="v.day" aria-label="日期">${[['12-01','今天 12-01'],['11-30','昨天 11-30'],['11-29','11-29'],['11-28','11-28']].map(d=>`<option value="${d[0]}" ${v.day===d[0]?'selected':''}>${d[1]}</option>`).join('')}</select>
